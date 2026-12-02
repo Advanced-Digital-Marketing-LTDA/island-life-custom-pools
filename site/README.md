@@ -23,7 +23,7 @@ The site is a port of the React/Vite design in `Kimi_Agent_Island Life Custom Po
 - `content/pages/*.json`: **every page**. The file name is the address (`custom-patios.json` is `/custom-patios/`, `home.json` is the front page) and the page is a list of sections ("blocks"). Editors reorder, add, hide and delete sections in Tina; new pages are built from the same sections.
 - `content/settings.json`: business name, logo, share image, phone, menu, footer, search/social links and the quote form copy and project choices (shown on every page).
 - `content/posts/*.json`: one file per blog article; the file name is the URL (`/blog/<file name>`), newest `date` first. `content/blog.json`: the text shared by every article (back link, contents heading, author box).
-- `tina/config.ts`: the editor schema. Every key in these files is a Tina field, so saving in Tina does not drop anything. After changing the schema run `npx tinacms build --local --skip-cloud-checks` to refresh `tina/tina-lock.json` and commit it.
+- `tina/config.ts`: the editor schema. Every key in these files is a Tina field, so saving in Tina does not drop anything. After changing the schema run `npx tinacms build --local --skip-cloud-checks` to refresh `tina/tina-lock.json` and commit it. The `tina-lock` CI job fails a pull request that leaves the lock stale.
 - Photos are chosen in Tina from `public/images/`.
 
 ### Sections
@@ -77,7 +77,7 @@ In Coolify select the Dockerfile build pack and exposed port 3000 (Coolify's def
 
 ### Editing on the live site (Tina Cloud)
 
-The editor at `/admin` is built into the image only when both `TINA_CLIENT_ID` and `TINA_TOKEN` are set as **build variables** in Coolify (also set `GITHUB_BRANCH=main`). Without them the site builds and runs with no `/admin`. Create the Tina Cloud project for this repository, add the site's address to its allowed sites, and every save in the editor is committed to `main`, which Coolify redeploys. The editor build uses `--skip-cloud-checks`, so a Tina Cloud problem cannot fail a deploy, but it can leave the editor unable to save. The token is a build argument, so keep the image on your own server. Photos picked in Tina are saved to `public/images`, which is not on the CDN: upload the file to the CDN's `public/images` folder as well.
+The editor at `/admin` is built into the image only when both `TINA_CLIENT_ID` and `TINA_TOKEN` are set as **build variables** in Coolify. Without them the site builds and runs with no `/admin`. Create the Tina Cloud project for this repository, add the site's address to its allowed sites, and every save in the editor is committed to `main`, which Coolify redeploys. The editor build uses `--skip-cloud-checks`, so a Tina Cloud problem cannot fail a deploy, but it can leave the editor unable to save. The token is a build argument, so keep the image on your own server. Photos picked in Tina are saved to `public/images`, which is not on the CDN: upload the file to the CDN's `public/images` folder as well.
 
 ### Caching and compression
 
