@@ -77,7 +77,7 @@ In Coolify select the Dockerfile build pack and exposed port 3000 (Coolify's def
 
 ### Editing on the live site (Tina Cloud)
 
-The editor at `/admin` is built into the image only when both `TINA_CLIENT_ID` and `TINA_TOKEN` are set as **build variables** in Coolify (also set `GITHUB_BRANCH=main`). Without them the site builds and runs with no `/admin`. Create the Tina Cloud project for this repository, add the site's address to its allowed sites, and every save in the editor is committed to `main`, which Coolify redeploys. The editor build uses `--skip-cloud-checks`, so a Tina Cloud problem cannot fail a deploy, but it can leave the editor unable to save. The token is a build argument, so keep the image on your own server. Photos picked in Tina are saved to `public/images`, which is not on the CDN: upload the file to the CDN's `public/images` folder as well.
+The editor at `/admin` is built into the image only when both `TINA_CLIENT_ID` and `TINA_TOKEN` are set as **build variables** in Coolify. Without them the site builds and runs with no `/admin`. Create the Tina Cloud project for this repository, add the site's address to its allowed sites, and every save in the editor is committed to `main`, which Coolify redeploys. The editor build uses `--skip-cloud-checks`, so a Tina Cloud problem cannot fail a deploy, but it can leave the editor unable to save. The token is a build argument, so keep the image on your own server. Photos picked in Tina are saved to `public/images`, which is not on the CDN: upload the file to the CDN's `public/images` folder as well.
 
 ### Caching and compression
 
