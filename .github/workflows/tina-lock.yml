@@ -26,8 +26,8 @@ jobs:
         with:
           node-version: 24.19.0
       - run: npm install --global npm@11.9.0 --ignore-scripts
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       - name: Regenerate Tina lock
-        run: npx tinacms build --local --skip-cloud-checks
+        run: ./node_modules/.bin/tinacms build --local --skip-cloud-checks
       - name: Fail if tina-lock.json was not regenerated
         run: git diff --exit-code -- tina/tina-lock.json
