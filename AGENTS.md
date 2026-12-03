@@ -4,7 +4,7 @@ This repository is the Island Life Custom Pools website (`site/`; see `README.md
 
 ## The website (`site/`)
 
-Changes go through pull requests into `main`. Do not merge or deploy unless asked. Photos and videos are on the Bunny CDN, not in Git: save new files under a new file name, use that path in the content, and say in the pull request which files need uploading. SMTP and Tina settings are Coolify variables; keep private values out of the repository. Only claim what the client's copy, reviews or the existing site already say; do not invent prices, ratings or timelines.
+Changes go through pull requests into `main`. Do not merge or deploy unless asked. Photos and videos are on the Bunny CDN, not in Git: save new files under a new file name, use that path in the content, and say in the pull request which files need uploading. SMTP and Tina settings are Coolify variables; keep private values out of the repository. Coolify controls the domain settings, including the www to non-www redirect, so do not add host redirects to the site code; ask the owner to change them in Coolify. Only claim what the client's copy, reviews or the existing site already say; do not invent prices, ratings or timelines.
 
 Before opening a pull request, from `site/` run `npm run check` and `npm run build`, then `node ../scripts/test-site.mjs` and `node ../scripts/test-blocks.mjs`. After changing the editor schema in `tina/config.ts`, refresh `tina/tina-lock.json` as `site/README.md` describes.
 
