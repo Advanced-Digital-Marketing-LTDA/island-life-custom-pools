@@ -98,6 +98,16 @@
       "detailsLinkHref": "/financing/"
     },
     {
+      "_template": "feature",
+      "image": "/images/landing-58k-lounge.webp",
+      "imageAlt": "Lounge chairs on a stone deck beside a pool, with a brick house behind",
+      "eyebrow": "$58K pool package",
+      "title": "A custom gunite pool, starting at $58,000.",
+      "text": "A 30' x 15' pool with a mini pebble finish, travertine coping, LED lighting and more, about 5–6 weeks to complete.",
+      "linkLabel": "See the $58,000 pool package",
+      "linkHref": "/58k-pool-package/"
+    },
+    {
       "_template": "reviews",
       "label": "Five-star backyard experiences",
       "title": "Hear what our clients\nhave to say.",

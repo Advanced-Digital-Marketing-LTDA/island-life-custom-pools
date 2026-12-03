@@ -230,4 +230,14 @@ if (gallery) {
   assert.match(html, /href="\/#quote"/, 'Gallery call to action should reach the home page quote form');
 }
 
+// A www address is redirected to the same path on the bare domain, so search engines see one host.
+const { wwwRedirect } = await import(new URL('server.mjs', site));
+assert.equal(wwwRedirect({ host: 'www.islandlifecustompools.com' }, '/'), 'https://islandlifecustompools.com/');
+assert.equal(wwwRedirect({ host: 'WWW.islandlifecustompools.com:443' }, '/custom-pools/?a=1'), 'https://islandlifecustompools.com/custom-pools/?a=1');
+assert.equal(wwwRedirect({ host: 'island:3000', 'x-forwarded-host': 'www.islandlifecustompools.com, proxy' }, '/58k-pool-package/'), 'https://islandlifecustompools.com/58k-pool-package/');
+assert.equal(wwwRedirect({ host: 'islandlifecustompools.com' }, '/'), null);
+assert.equal(wwwRedirect({ host: '127.0.0.1:3000' }, '/healthz'), null);
+assert.equal(wwwRedirect({ host: 'www.' }, '/'), null);
+assert.equal(wwwRedirect({}, '/'), null);
+
 console.log('site checks passed');
