@@ -54,15 +54,12 @@ RUN if [ -n "$TINA_CLIENT_ID" ] && [ -n "$TINA_TOKEN" ]; then npx tinacms build 
 
 FROM node:24.19.0-slim
 WORKDIR /app
-# server.mjs redirects www.<this host> to it.
-ARG SITE_URL=
-ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 SITE_URL=$SITE_URL
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
 COPY --from=build --chown=node:node /app/dist ./dist
 COPY --from=prod-deps --chown=node:node /app/node_modules ./node_modules
 COPY --from=build /app/package.json ./package.json
-COPY --from=source --chown=node:node /src/server.mjs ./server.mjs
 USER node
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \
   CMD node -e "fetch('http://127.0.0.1:'+process.env.PORT+'/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
-CMD ["node", "./server.mjs"]
+CMD ["node", "./dist/server/entry.mjs"]
