@@ -9,7 +9,7 @@
       "title": "Custom pool design",
       "italicTitle": "& construction.",
       "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes across the Houston area, including Tomball, Cypress, The Woodlands, and Katy, planned around your property and the way you want to live. Your own escape, right outside.",
-      "ctaLabel": "Start with a free design consult",
+      "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/freeform-pool-cabana.webp",
       "imageAlt": "Freeform pool with a rock waterfall, a spa, and a cedar cabana",
@@ -31,8 +31,8 @@
     },
     {
       "_template": "feature",
-      "image": "/images/freeform-pool-bubblers.webp",
-      "imageAlt": "Freeform pool with a stamped-concrete shelf and bubbling jets",
+      "image": "/images/gallery-sunset-spa.webp",
+      "imageAlt": "Raised stone spa next to a purple-lit pool at sunset, with an umbrella and lounge chairs on the far deck",
       "eyebrow": "See it before we build it",
       "title": "From first conversation to first swim.",
       "text": "Your free design consult leads into a custom 3D design, followed by excavation, structure, and start-up. Throughout the process, the goal stays simple: a beautiful, coordinated outdoor space and clear communication about what comes next.",
@@ -50,23 +50,23 @@
       "ctaHref": "#quote",
       "steps": [
         {
-          "title": "Free design consultation.",
+          "title": "Free design consultation",
           "description": "We talk through your property, your priorities, and the next steps."
         },
         {
-          "title": "Custom 3D design.",
+          "title": "Custom 3D design",
           "description": "We model your pool and outdoor space in 3D, so you can see the design before construction begins."
         },
         {
-          "title": "Excavation.",
+          "title": "Excavation",
           "description": "Construction begins with excavation of your pool site."
         },
         {
-          "title": "Structure.",
+          "title": "Structure",
           "description": "The pool structure goes in, along with the features planned in your design."
         },
         {
-          "title": "Start-up.",
+          "title": "Start-up",
           "description": "We keep you informed through the build, then walk you through start-up when your pool is ready."
         }
       ]

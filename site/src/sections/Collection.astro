@@ -2,23 +2,25 @@
 import { responsive } from '../lib/assets';
 import Icon from '../components/Icon.astro';
 
-interface Item { layout?: string; title?: string; category?: string; description?: string; image?: string; alt?: string; href?: string; linkLabel?: string; position?: string }
+interface Item { title?: string; category?: string; description?: string; image?: string; alt?: string; href?: string; linkLabel?: string; position?: string }
 interface Props {
   label?: string; title?: string; titleEm?: string; intro?: string; linkLabel?: string; linkHref?: string; photos?: Item[];
   compact?: boolean; anchor?: string; headingId: string;
 }
 // A photo's group comes from the page it links to, so the chips never drift from the site's own sections.
-const groups: Record<string, string> = { '/custom-pools/': 'Pools', '/custom-patios/': 'Patios', '/outdoor-kitchens/': 'Outdoor kitchens' };
+const groups: Record<string, string> = { '/custom-pools/': 'Pools', '/custom-patios/': 'Patios', '/outdoor-kitchens/': 'Outdoor kitchens & bars' };
 const groupOf = (item: Item) => groups[item.href || ''] || '';
 const { label = '', title = '', titleEm = '', intro = '', linkLabel = '', linkHref = '', photos = [], compact = false, anchor, headingId } = Astro.props;
 const chips = compact ? [] : Object.values(groups).filter((name) => photos.some((item) => groupOf(item) === name));
+// Every photo is the same size: one uniform grid, cropped to 4:3 (never stretched). The full, uncropped photo opens in the lightbox.
+const sizes = compact ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 560px) 50vw, 100vw';
 ---
 <section class:list={['gallery-collection', 'section', { 'gallery-collection--compact': compact }]} id={anchor || undefined} aria-labelledby={headingId}>
   <div class="page-shell">
     <div class="gallery-collection__intro">
-      <p class="section-label">{label}</p>
+      {label && <p class="section-label">{label}</p>}
       <h2 id={headingId}>{title}{' '}<em>{titleEm}</em></h2>
-      <p>{intro}{linkLabel && linkHref && <>{' '}<a href={linkHref}>{linkLabel}</a></>}</p>
+      {(intro || linkLabel) && <p>{intro}{linkLabel && linkHref && <>{' '}<a href={linkHref}>{linkLabel}</a></>}</p>}
     </div>
 
     {chips.length > 1 && (
@@ -26,33 +28,48 @@ const chips = compact ? [] : Object.values(groups).filter((name) => photos.some(
         {['All', ...chips].map((name, i) => <button type="button" class="gallery-filter__chip" data-group={i === 0 ? '' : name} aria-pressed={i === 0 ? 'true' : 'false'}>{name}</button>)}
       </div>
     )}
-    <div class="gallery-collection__grid">
-      {photos.map((item, index) => (
-        <figure class={`gallery-item gallery-item--${compact ? 'compact' : item.layout || 'wide'}`} data-group={groupOf(item)}>
-          <div class="gallery-item__image">
-            {item.image && !compact && <button type="button" class="gallery-item__open" aria-label={`View larger: ${item.title}`}><img {...responsive(item.image, "(min-width: 1024px) 60vw, 100vw")} alt={item.alt || item.description || item.title} loading="lazy" decoding="async" style={`object-position: ${item.position || 'center'};`} /></button>}
-            {item.image && compact && <img {...responsive(item.image, "(min-width: 1024px) 33vw, 100vw")} alt={item.alt || item.description || item.title} loading="lazy" decoding="async" style={`object-position: ${item.position || 'center'};`} />}
-          </div>
-          <figcaption>
-            {!compact && <span class="gallery-item__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>}
-            <div>
-              {item.category && <p class="gallery-item__category">{item.category}</p>}
-              <h3>{item.title}</h3>
-              {item.description && <p>{item.description}</p>}
-              {item.href && item.linkLabel && <a class="text-link gallery-item__link" href={item.href}>{item.linkLabel} <Icon name="arrow-up-right" size={17} strokeWidth={1.6} /></a>}
-            </div>
-          </figcaption>
-        </figure>
-      ))}
-    </div>
+    <ul class="gallery-collection__grid" role="list">
+      {photos.map((item) => {
+        const alt = item.alt || item.description || item.title;
+        const img = item.image && <img {...responsive(item.image, sizes)} alt={alt} loading="lazy" decoding="async" style={item.position ? `object-position: ${item.position};` : undefined} />;
+        return (
+          <li class="gallery-item" data-group={groupOf(item)}>
+            <figure>
+              <div class="gallery-item__image">
+                {compact ? img : (
+                  <button type="button" class="gallery-item__open" aria-label={`View full size: ${item.title}`} data-full={item.image} data-title={item.title} data-description={item.description} data-href={item.href} data-link={item.linkLabel}>{img}</button>
+                )}
+              </div>
+              <figcaption>
+                {item.category && !compact && <p class="gallery-item__category">{item.category}</p>}
+                <h3>{item.title}</h3>
+              </figcaption>
+            </figure>
+          </li>
+        );
+      })}
+    </ul>
   </div>
 </section>
 
 {!compact && (
-  <dialog class="lightbox" aria-label="Photo">
-    <button type="button" class="lightbox__close" aria-label="Close photo"><Icon name="x" size={24} strokeWidth={1.5} /></button>
-    <img alt="" />
-    <p></p>
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <div class="lightbox__frame">
+      <img class="lightbox__image" alt="" />
+      <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Previous photo"><Icon name="arrow-left" size={22} strokeWidth={1.6} /></button>
+      <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Next photo"><Icon name="arrow-right" size={22} strokeWidth={1.6} /></button>
+    </div>
+    <div class="lightbox__caption">
+      <div>
+        <p class="lightbox__title"></p>
+        <p class="lightbox__description"></p>
+      </div>
+      <div class="lightbox__meta">
+        <span class="lightbox__count" aria-live="polite"></span>
+        <a class="text-link lightbox__link" href="/" hidden><span></span> <Icon name="arrow-up-right" size={17} strokeWidth={1.6} /></a>
+      </div>
+    </div>
+    <button type="button" class="lightbox__close" aria-label="Close photo viewer"><Icon name="x" size={24} strokeWidth={1.5} /></button>
   </dialog>
 )}
 
@@ -65,19 +82,54 @@ const chips = compact ? [] : Object.values(groups).filter((name) => photos.some(
         items.forEach((item) => { item.hidden = !!chip.dataset.group && item.dataset.group !== chip.dataset.group; });
       });
     });
-    const dialog = root.parentElement?.querySelector<HTMLDialogElement>('.lightbox') ?? document.querySelector<HTMLDialogElement>('.lightbox');
+
+    const dialog = root.nextElementSibling instanceof HTMLDialogElement ? root.nextElementSibling : null;
     if (!dialog) return;
-    const image = dialog.querySelector('img')!;
-    const caption = dialog.querySelector('p')!;
+    const image = dialog.querySelector<HTMLImageElement>('.lightbox__image')!;
+    const title = dialog.querySelector<HTMLElement>('.lightbox__title')!;
+    const description = dialog.querySelector<HTMLElement>('.lightbox__description')!;
+    const count = dialog.querySelector<HTMLElement>('.lightbox__count')!;
+    const link = dialog.querySelector<HTMLAnchorElement>('.lightbox__link')!;
+    // Previous and next step through the photos the filter shows, in grid order.
+    const visible = () => Array.from(root.querySelectorAll<HTMLButtonElement>('.gallery-item:not([hidden]) .gallery-item__open'));
+    let current: HTMLButtonElement | null = null;
+
+    const show = (open: HTMLButtonElement) => {
+      current = open;
+      const list = visible();
+      const thumb = open.querySelector('img');
+      // The full-size file (no ?width), so the photo is shown at its real resolution.
+      const next = open.dataset.full || thumb?.currentSrc || '';
+      if (image.getAttribute('src') !== next) { image.classList.add('is-loading'); image.src = next; }
+      image.alt = thumb?.alt || '';
+      title.textContent = open.dataset.title || '';
+      description.textContent = open.dataset.description || '';
+      description.hidden = !open.dataset.description;
+      count.textContent = list.length > 1 ? `${list.indexOf(open) + 1} / ${list.length}` : '';
+      link.hidden = !(open.dataset.href && open.dataset.link);
+      if (!link.hidden) { link.href = open.dataset.href!; link.querySelector('span')!.textContent = open.dataset.link!; }
+    };
+    const step = (by: number) => {
+      const list = visible();
+      if (!current || list.length < 2) return;
+      show(list[(list.indexOf(current) + by + list.length) % list.length]);
+    };
+
+    // The previous photo fades out while the next one loads, so a caption never sits under the wrong photo.
+    image.addEventListener('load', () => image.classList.remove('is-loading'));
+    image.addEventListener('error', () => image.classList.remove('is-loading'));
     root.querySelectorAll<HTMLButtonElement>('.gallery-item__open').forEach((open) => {
-      open.addEventListener('click', () => {
-        const source = open.querySelector('img')!;
-        image.src = source.src;
-        image.alt = source.alt;
-        caption.textContent = open.closest('figure')?.querySelector('h3')?.textContent ?? '';
-        dialog.showModal();
-      });
+      open.addEventListener('click', () => { show(open); dialog.showModal(); });
     });
-    dialog.addEventListener('click', (event) => { if (event.target !== image) dialog.close(); });
+    dialog.querySelector('.lightbox__nav--prev')!.addEventListener('click', () => step(-1));
+    dialog.querySelector('.lightbox__nav--next')!.addEventListener('click', () => step(1));
+    dialog.querySelector('.lightbox__close')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') { event.preventDefault(); step(-1); }
+      if (event.key === 'ArrowRight') { event.preventDefault(); step(1); }
+    });
+    // A click on the dark backdrop closes it; clicks on the photo, caption and controls do not.
+    dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+    dialog.addEventListener('close', () => current?.focus());
   });
 </script>

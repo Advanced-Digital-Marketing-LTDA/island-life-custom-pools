@@ -74,7 +74,7 @@
       "services": [
         {
           "id": "pools",
-          "title": "Custom Pool & Spa",
+          "title": "Custom pool & spa",
           "description": "Your yard. Your routine. Your escape. A custom pool and spa designed for the way you live, not pulled from a catalog.",
           "href": "/custom-pools/"
         },
@@ -86,7 +86,7 @@
         },
         {
           "id": "outdoor-kitchens",
-          "title": "Outdoor Kitchen",
+          "title": "Outdoor kitchen",
           "description": "The heart of the home, now outside. A custom outdoor kitchen designed to fit your backyard and the way you entertain.",
           "href": "/outdoor-kitchens/"
         }

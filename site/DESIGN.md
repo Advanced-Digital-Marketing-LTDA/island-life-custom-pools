@@ -25,11 +25,19 @@ Tokens live in `:root` in `src/styles/index.css`. The brand palette comes from t
 
 ## Typography
 - Display and UI: Michroma, 400 only (self-hosted). Body paragraphs: Montserrat.
-- Heading sizes come from `--fs-h1`, `--fs-h2` and `--fs-h3` in `index.css`; headings use `text-wrap: balance`. Do not hard-code a clamp per section.
+- One type scale for every page, in `index.css`: `--fs-h1` (44px desktop, 28px phone) for page titles, `--fs-h2` (34 / 24px) for section headings, `--fs-h3` (22 / 19px) for item titles (services, steps, questions, gallery photos, blog cards, article sub-headings), each with its own line height (`--lh-h1/2/3`). Running text is `--fs-body` (16px, 17px from 1024px) at `--lh-body`. Headings use `text-wrap: balance`. No section sets its own size or clamp.
+- Capitalization: sentence case everywhere. Page titles and section headings written as sentences end with a period (or "?" / "!"), and one that introduces a list ends with a colon; name-only headings ("Service areas", "Google Guaranteed") and item titles (h3) have no period.
+
+## Spacing and layout
+- One spacing system, in `index.css`: `--section-y` (72px desktop, 48px phone) above and below every section; `--space-heading` between a heading and its text; `--space-action` before a button; `--space-block` between a section's introduction and its content. Two sections on the same paper background in a row drop the second one's top padding, so the gap stays single.
+- Page heroes sit under the fixed header with one gap (`--header-h` + 32px) and end with `--section-y`; they are not full-screen.
+- Every section uses the same `.page-shell` width, and copy, buttons and links start on the heading's left edge (no indented columns).
+- One button placement: under the heading and copy, left-aligned, with a secondary text link beside it.
 
 ## Shape and surfaces
-- One button system: 52px tall, 0.35em radius, same type everywhere. Dark Blue with white text on light surfaces (`.button--dark`), Brand Yellow with navy text on dark or blue surfaces (`.button--light`). Secondary actions are underlined text links.
+- One button system: 52px tall, at least 19rem wide (header and phone-bar buttons excepted), 0.35em radius, same type everywhere. Every quote button says "Request a free quote". Dark Blue with white text on light surfaces (`.button--dark`), Brand Yellow with navy text on dark or blue surfaces (`.button--light`). Secondary actions are underlined text links.
 - Form fields are boxed with a 3:1 border so they read as inputs on a phone.
+- Photos: every photo inside a section is a 4:3 frame cropped with `object-fit: cover` (never stretched); only the hero video and the design film are full-bleed 16:9. The gallery is one uniform grid of same-size 4:3 tiles (three columns on desktop, two on tablet, one on phone) and each tile opens the full photo in a lightbox with previous / next. Only photos without weathered fences, clutter or distracting backgrounds are shown, and a photo is labeled by what it shows (a counter with a fridge and no grill is an "Outdoor bar", not a kitchen).
 
 ## Motion
 Hover and focus transitions only, 150 ms. The hero video autoplays only when allowed (not under reduced motion or data saver), with a visible pause control. The service panel image eases a 2% zoom on hover.

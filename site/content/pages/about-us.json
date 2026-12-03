@@ -33,9 +33,9 @@
     {
       "_template": "spotlight",
       "title": "Experience the island life",
-      "titleEm": "across Greater Houston, every day",
-      "image": "/images/loungers-umbrellas-dusk.webp",
-      "imageAlt": "Lounge chairs and striped umbrellas on a stone-edged pool deck at dusk",
+      "titleEm": "across Greater Houston, every day.",
+      "image": "/images/gallery-patio-dining.webp",
+      "imageAlt": "Round metal dining table under a large umbrella on a covered stone patio, with the pool and a lake beyond",
       "text": "When you work with Island Life Custom Pools, our team crafts an outdoor space you can be proud of. We work closely with you to create the perfect home away from home in your backyard. We’re pleased to offer a generous discount for the military, first responders, and teachers.",
       "buttonLabel": "Request a free quote",
       "buttonHref": "#quote"
@@ -51,15 +51,15 @@
       "ctaHref": "#quote",
       "steps": [
         {
-          "title": "Tell us about your project.",
+          "title": "Tell us about your project",
           "description": "Complete the quote form with your contact details, location, and what you would like to build."
         },
         {
-          "title": "We’ll reach out.",
+          "title": "We’ll reach out",
           "description": "Our team will contact you to learn more and answer your initial questions."
         },
         {
-          "title": "Meet for your free design consult.",
+          "title": "Meet for your free design consult",
           "description": "We’ll discuss your property, priorities, and next steps during your complimentary consultation."
         }
       ]
