@@ -1,5 +1,6 @@
 ---
 import { lcpImage } from '../lib/lcpImage';
+import { fixedWidth } from '../lib/assets';
 import Icon from '../components/Icon.astro';
 import CallLink from '../components/CallLink.astro';
 import { escapeHtml, reviewUrl } from '../lib/content';
@@ -55,7 +56,7 @@ const poster = video && (videoPoster || image) ? (await lcpImage(videoPoster || 
       <ul class="page-shell" aria-label="Why homeowners choose Island Life Custom Pools">
         {trust.map((item) => (
           <li>
-            {item.image && <img class="hero__trust-badge" src={item.image} alt={item.imageAlt || ''} width="146" height="141" />}
+            {item.image && <img class="hero__trust-badge" {...fixedWidth(item.image, 48, 146)} alt={item.imageAlt || ''} width="146" height="141" />}
             {item.icon && <span class="hero__trust-icon" aria-hidden="true"><Icon name={item.icon as any} size={20} strokeWidth={1.5} /></span>}
             {item.review && reviewUrl ? (
               <a class="hero__trust-link" href={reviewUrl} target="_blank" rel="noopener">
