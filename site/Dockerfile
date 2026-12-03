@@ -54,7 +54,9 @@ RUN if [ -n "$TINA_CLIENT_ID" ] && [ -n "$TINA_TOKEN" ]; then npx tinacms build 
 
 FROM node:24.19.0-slim
 WORKDIR /app
-ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
+# server.mjs redirects www.<this host> to it.
+ARG SITE_URL=
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000 SITE_URL=$SITE_URL
 COPY --from=build --chown=node:node /app/dist ./dist
 COPY --from=prod-deps --chown=node:node /app/node_modules ./node_modules
 COPY --from=build /app/package.json ./package.json
