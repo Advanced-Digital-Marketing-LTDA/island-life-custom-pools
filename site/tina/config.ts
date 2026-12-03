@@ -132,11 +132,6 @@ const templates = [
     { type: 'boolean', name: 'compact', label: 'Compact row', description: 'Three photos side by side with just a title each, for a short preview on a page like the home page.' },
     str('label', 'Small heading'), ...heading(), text('intro', 'Introduction'), str('linkLabel', 'Link label (end of the introduction)'), href('linkHref', 'Link'),
     items('photos', 'Gallery items', 'title', [
-      {
-        type: 'string', name: 'layout', label: 'Position',
-        description: 'How the photo sits in the grid. Alternate wide or feature photos with pairs of portrait, portrait-offset, landscape-left and landscape-right photos to keep the rhythm.',
-        options: ['feature', 'wide', 'portrait', 'portrait-offset', 'landscape-left', 'landscape-right'],
-      },
       str('title', 'Title'), str('category', 'Tags'), text('description', 'Caption', 'Shown under the title. Also the photo\'s alt text when "Alt text" is empty.'),
       text('alt', 'Alt text', 'What the photo shows, for people who cannot see it. Describe only what is in the picture.'), image('image', 'Photo'),
       str('href', 'Page this photo links to (optional)', 'For example "/custom-pools/".'), str('linkLabel', 'Link label', 'For example "See custom pools". Shown under the caption when there is a link.'),

@@ -60,9 +60,23 @@
     --surface-dark: var(--primitive-navy);
     --text-on-dark: var(--brand-sand);
     --accent-earth: var(--brand-blue);
-    --fs-h1: clamp(30px, 3.4vw, 50px);
-    --fs-h2: clamp(26px, 3vw, 42px);
-    --fs-h3: clamp(20px, 2vw, 26px);
+    /* One type scale for the whole site. Michroma is a very wide face, so the sizes stay moderate:
+       desktop 44 / 34 / 22px, phone 28 / 24 / 19px. Every heading uses these; no section sets its own size. */
+    --fs-h1: clamp(28px, 18px + 1.8vw, 44px);
+    --fs-h2: clamp(24px, 15px + 1.3vw, 34px);
+    --fs-h3: clamp(19px, 15px + 0.45vw, 22px);
+    --lh-h1: 1.1;
+    --lh-h2: 1.15;
+    --lh-h3: 1.25;
+    --fs-body: 16px;
+    --lh-body: 1.7;
+    /* One spacing system: the space above and below every section, between a heading and its text,
+       before a button, and between a section's introduction and its content (grid, list, form). */
+    --section-y: clamp(48px, 32px + 2.8vw, 72px);
+    --space-heading: 20px;
+    --space-action: 32px;
+    --space-block: clamp(32px, 20px + 2vw, 48px);
+    --header-h: 92px;
     --type-label: 1rem;
     --type-detail: 1rem;
     --tracking-label: 0.05em;
@@ -90,6 +104,10 @@
     --input: 188 45% 81%;
     --ring: 204 98% 50%;
     --radius: 0.3rem;
+  }
+
+  @media (min-width: 1024px) {
+    :root { --fs-body: 17px; --space-heading: 24px; --header-h: 106px; }
   }
 
   * { box-sizing: border-box; }

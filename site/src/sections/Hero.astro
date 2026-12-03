@@ -33,7 +33,8 @@ const poster = video && (videoPoster || image) ? (await lcpImage(videoPoster || 
   <div class="hero__content page-shell" style="transform: translate3d(0px, 0px, 0px); opacity: 1;">
     <p class="hero__kicker">{kicker}</p>
     <h1 id={headingId} class="hero__title">
-      <span>{line1}</span>{' '}
+      {/* A no-break space keeps the last word of the first part with the next, so a line never opens with "&". */}
+      <span>{line1}</span>{'\u00a0'}
       <span><em>{line2}</em></span>{' '}
       <span>{line3}</span>
     </h1>
