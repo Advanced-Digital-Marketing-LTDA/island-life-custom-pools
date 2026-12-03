@@ -1,7 +1,8 @@
 ---
 import { settings } from '../lib/content';
+import { fixedWidth } from '../lib/assets';
 
 interface Props { compact?: boolean }
 const { compact = false } = Astro.props;
 ---
-<span class:list={['brand', { 'brand--compact': compact }]}><img src={settings.logo} alt={settings.name} width="262" height="166" /></span>
+<span class:list={['brand', { 'brand--compact': compact }]}><img {...fixedWidth(settings.logo, 150, 262)} alt={settings.name} width="262" height="166" /></span>

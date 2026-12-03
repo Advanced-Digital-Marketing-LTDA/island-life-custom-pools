@@ -18,3 +18,11 @@ export function responsive(src: string, sizes = '100vw') {
   if (!src.startsWith(assetBase + '/images/') || !src.endsWith('.webp')) return { src };
   return { src, srcset: widths.map((w) => `${src}?width=${w}&quality=70 ${w}w`).join(', '), sizes };
 }
+
+// For a CDN picture always shown at one small size (a badge or a logo): a copy at that width for 1x screens, one at twice it
+// for 2x, and the original for sharper screens. When the original is narrower than twice the width, it serves 2x and up.
+export function fixedWidth(src: string, cssWidth: number, naturalWidth = Infinity) {
+  if (!src.startsWith(assetBase + '/images/') || !src.endsWith('.webp')) return { src };
+  const doubled = cssWidth * 2 < naturalWidth ? `${src}?width=${cssWidth * 2} 2x, ${src} 3x` : `${src} 2x`;
+  return { src, srcset: `${src}?width=${cssWidth} 1x, ${doubled}` };
+}

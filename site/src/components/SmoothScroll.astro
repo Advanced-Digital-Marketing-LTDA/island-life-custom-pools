@@ -1,21 +1,24 @@
 <script>
-  import Lenis from 'lenis';
+  import type Lenis from 'lenis';
 
   const smoothScrollOptions = { duration: 1.05, smoothWheel: true };
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  // Lenis only smooths mouse-wheel and trackpad scrolling. Phones and tablets scroll natively either way, and the CSS
+  // `scroll-behavior: smooth` + `scroll-padding-top` already eases anchor links there, so they never download or run it.
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 
-  function start(reduceMotion: boolean) {
-    const lenis = reduceMotion ? null : new Lenis(smoothScrollOptions);
+  function start(LenisClass: typeof Lenis) {
+    const lenis = new LenisClass(smoothScrollOptions);
     let frame = 0;
 
     const raf = (time: number) => {
-      lenis?.raf(time);
+      lenis.raf(time);
       frame = requestAnimationFrame(raf);
     };
-    if (lenis) frame = requestAnimationFrame(raf);
+    frame = requestAnimationFrame(raf);
 
     const onAnchorClick = (event: MouseEvent) => {
-      if (!lenis || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const anchor = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
       if (!anchor) return;
       const selector = anchor.getAttribute('href');
@@ -31,14 +34,22 @@
     return () => {
       cancelAnimationFrame(frame);
       document.removeEventListener('click', onAnchorClick);
-      lenis?.destroy();
+      lenis.destroy();
     };
   }
 
-  // Like the React effect, restart when the visitor flips their reduced-motion setting.
-  let stop = start(reducedMotion.matches);
-  reducedMotion.addEventListener('change', () => {
+  let stop = () => {};
+  let generation = 0;
+  // Restart when the visitor flips their reduced-motion setting or switches input (a convertible laptop).
+  async function restart() {
+    const current = ++generation;
     stop();
-    stop = start(reducedMotion.matches);
-  });
+    stop = () => {};
+    if (reducedMotion.matches || !finePointer.matches) return;
+    const { default: LenisClass } = await import('lenis');
+    if (current === generation) stop = start(LenisClass);
+  }
+  restart();
+  reducedMotion.addEventListener('change', restart);
+  finePointer.addEventListener('change', restart);
 </script>
