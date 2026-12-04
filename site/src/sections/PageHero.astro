@@ -35,8 +35,10 @@ const heroImage = image ? await lcpImage(image, "(min-width: 1024px) 50vw, 100vw
     </figure>
   </div>
   {scrollHref && (
-    <a class="inner-hero__scroll" href={scrollHref}>
-      {scrollLabel} <Icon name="arrow-down" size={17} />
-    </a>
+    <div class="page-shell">
+      <a class="inner-hero__scroll" href={scrollHref}>
+        {scrollLabel} <Icon name="arrow-down" size={17} />
+      </a>
+    </div>
   )}
 </section>
