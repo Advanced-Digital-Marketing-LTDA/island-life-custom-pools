@@ -3,7 +3,7 @@ import '../styles/index.css';
 import '../styles/app.css';
 import SmoothScroll from '../components/SmoothScroll.astro';
 import MobileBar from '../components/MobileBar.astro';
-import { settings, pages, mapUrl } from '../lib/content';
+import { settings, pages, mapUrl, placeOf } from '../lib/content';
 import { services } from '../lib/services';
 import michromaFont from '../assets/fonts/michroma-regular.woff2?url';
 import montserratFont from '../assets/fonts/montserrat-regular.woff2?url';
@@ -34,7 +34,7 @@ const ld = {
   } : {}),
   description: businessDescription,
   alternateName: 'Island Life Pools',
-  areaServed: [{ '@type': 'AdministrativeArea', name: 'Greater Houston, TX' }, ...settings.footer.areas.map((area) => ({ '@type': 'City', name: `${area.name}, TX` }))],
+  areaServed: [{ '@type': 'AdministrativeArea', name: 'Greater Houston, TX' }, ...settings.footer.areas.map(placeOf)],
   ...(settings.foundingDate ? { foundingDate: settings.foundingDate } : {}),
   ...(settings.awards.length ? { award: settings.awards } : {}),
   hasOfferCatalog: {

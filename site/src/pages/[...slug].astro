@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Blocks from '../components/Blocks.astro';
 import Footer from '../sections/Footer.astro';
-import { pages, settings } from '../lib/content';
+import { pages, placeOf, settings } from '../lib/content';
 import { clearsHeader, overlayBlocks, quoteBlocks } from '../lib/blocks';
 import { services } from '../lib/services';
 import { lcpImage } from '../lib/lcpImage';
@@ -37,7 +37,7 @@ if (service) extraLd.push({
   '@context': 'https://schema.org', '@type': 'Service',
   name: service.name, serviceType: service.name, url: pageUrl, description: page.seoDescription,
   provider: { '@id': `${Astro.site?.href}#business` },
-  areaServed: settings.footer.areas.map((area) => ({ '@type': 'City', name: `${area.name}, TX` })),
+  areaServed: settings.footer.areas.map(placeOf),
 });
 // A city page describes the pool design and construction service for that city.
 const city = settings.footer.areas.find((area) => area.href === `/${page.slug}/`);
@@ -45,7 +45,7 @@ if (city) extraLd.push({
   '@context': 'https://schema.org', '@type': 'Service',
   name: `Custom pool builder in ${city.name}`, serviceType: services[0].name, url: pageUrl, description: page.seoDescription,
   provider: { '@id': `${Astro.site?.href}#business` },
-  areaServed: { '@type': 'City', name: `${city.name}, TX` },
+  areaServed: placeOf(city),
 });
 if (!page.slug) extraLd.push({
   '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${Astro.site?.href}#website`,

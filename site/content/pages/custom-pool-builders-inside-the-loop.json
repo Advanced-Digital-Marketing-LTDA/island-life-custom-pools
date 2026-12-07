@@ -1,0 +1,118 @@
+{
+  "seoTitle": "Custom Pool Builder Inside the Loop, Houston, TX | Island Life",
+  "seoDescription": "Custom pool builder for homes inside the Loop in Houston, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Pool builder inside the Loop",
+      "title": "Custom pool builder",
+      "italicTitle": "inside the Loop, Houston.",
+      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes inside the Loop in Houston, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "#quote",
+      "image": "/images/gallery-patio-dining.webp",
+      "imageAlt": "Round metal dining table under a large umbrella on a covered stone patio, with the pool and a lake beyond.",
+      "scrollLabel": "",
+      "scrollHref": ""
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "Pool builder inside the Loop",
+      "title": "Your pool, planned with your yard.",
+      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your home inside the Loop.",
+      "checklist": [
+        "Pool and spa design planned around your inside-the-Loop property",
+        "Water features and lighting",
+        "Patios and patio covers planned with the pool",
+        "Outdoor kitchens, fire pits, and fireplaces"
+      ]
+    },
+    {
+      "_template": "feature",
+      "image": "/images/fireplace-kitchen-stone.webp",
+      "imageAlt": "Stone fireplace beside built-in outdoor kitchen cabinets and a firewood niche",
+      "eyebrow": "See it before we build it",
+      "title": "Planned in 3D, then built.",
+      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
+      "linkLabel": "Request a free design consult",
+      "linkHref": "#quote"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Pool permits inside the Loop",
+          "lines": [
+            "Most homes inside the Loop are in the City of Houston, so a new pool needs a City of Houston residential pool permit under Chapter 43 of the city code. Plans are filed online through iPermits and ProjectDox.",
+            "Plan review takes about 15 business days, and the permit is valid for 6 months. The Houston Health Department inspects the pool separately.",
+            "West University Place sits inside the Loop but is its own city, with its own permit office."
+          ]
+        },
+        {
+          "title": "Pools on floodplain lots",
+          "lines": [
+            "In the City of Houston, a lot in a mapped floodplain needs a separate floodplain permit for the pool. The application includes:",
+            "- A mitigation plan",
+            "- A topographic survey",
+            "- Pool cross sections",
+            "- A conveyance analysis, when the lot is in a conveyance zone",
+            "Inspections include elevation certificates and a Pre-Fill Mitigation Certificate before the pool is filled."
+          ]
+        },
+        {
+          "title": "Deed restrictions",
+          "lines": [
+            "Many Houston neighborhoods have recorded deed restrictions. They are private agreements that bind every owner in the subdivision, and they can limit how a property is used.",
+            "Copies come from the county clerk. For homes inside the Loop, that is the Harris County Clerk."
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "label": "Inside-the-Loop pool questions",
+      "title": "Before you build",
+      "titleEm": "a custom pool.",
+      "questions": [
+        {
+          "question": "Do you build custom pools inside the Loop?",
+          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes inside the Loop in Houston, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Downtown Houston is about 31 miles from Tomball, where we are based.",
+          "linkLabel": "See custom pool design",
+          "linkHref": "/custom-pools/"
+        },
+        {
+          "question": "Do I need a permit for a pool inside the Loop?",
+          "answer": "Yes. Homes in the City of Houston need a residential pool permit under Chapter 43, filed through iPermits and ProjectDox. Review takes about 15 business days, the permit is valid for 6 months, and the Houston Health Department inspects the pool separately. West University Place issues its own permits.",
+          "linkLabel": "See the City of Houston pool permit",
+          "linkHref": "https://www.houstonpermittingcenter.org/hpwcode1141"
+        },
+        {
+          "question": "What if my lot is in the floodplain?",
+          "answer": "In the City of Houston, the pool needs a separate floodplain permit. It calls for a mitigation plan, a topographic survey and pool cross sections, plus a conveyance analysis in a conveyance zone. A Pre-Fill Mitigation Certificate comes before the pool is filled.",
+          "linkLabel": "See the floodplain pool permit",
+          "linkHref": "https://www.houstonpermittingcenter.org/hpwfmo1026"
+        },
+        {
+          "question": "Do deed restrictions affect my pool?",
+          "answer": "They can. Deed restrictions are private agreements recorded for a subdivision, and they bind every owner in it. Copies come from the Harris County Clerk, so check yours before the design starts.",
+          "linkLabel": "Read about Houston deed restrictions",
+          "linkHref": "https://www.houstontx.gov/planning/Neighborhood/deed_restr.html"
+        },
+        {
+          "question": "How much does a pool cost inside the Loop?",
+          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
+          "linkLabel": "See financing options",
+          "linkHref": "/financing/"
+        }
+      ],
+      "cta": "Request a free quote",
+      "ctaHref": "#quote"
+    },
+    {
+      "_template": "quoteForm",
+      "anchor": "quote"
+    }
+  ]
+}

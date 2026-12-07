@@ -14,7 +14,7 @@ export const settings = withAssetUrls({
   awards: (rawSettings.awards ?? []) as string[],
   foundingDate: rawSettings.foundingDate ?? '',
   ogImage: rawSettings.ogImage || '/images/og-share.jpg',
-  footer: { ...rawSettings.footer, credits: (rawSettings.footer?.credits ?? []) as { label: string; href?: string }[], nav: rawSettings.footer?.nav ?? [], areas: (rawSettings.footer?.areas ?? []) as { name: string; href?: string }[], areasNote: rawSettings.footer?.areasNote ?? '', hours: rawSettings.footer?.hours ?? [] },
+  footer: { ...rawSettings.footer, credits: (rawSettings.footer?.credits ?? []) as { label: string; href?: string }[], nav: rawSettings.footer?.nav ?? [], areas: (rawSettings.footer?.areas ?? []) as { name: string; city?: string; href?: string }[], areasNote: rawSettings.footer?.areasNote ?? '', hours: rawSettings.footer?.hours ?? [] },
   quote: { ...rawSettings.quote, interests: rawSettings.quote?.interests ?? [], errorText: rawSettings.quote?.errorText ?? '' },
 });
 export const blog = { ...rawBlog, author: rawBlog.author ?? ({} as Partial<typeof rawBlog.author>) };
@@ -89,3 +89,8 @@ export const mapUrl = place ? `https://www.google.com/maps/search/?api=1&query=$
 
 export const escapeHtml = (text: string) =>
   text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// An area inside a city (such as "Inside the Loop" in Houston) is a place within that city, not a city of its own.
+export const placeOf = (area: { name: string; city?: string }) => area.city
+  ? { '@type': 'Place', name: `${area.name}, ${area.city}, TX`, containedInPlace: { '@type': 'City', name: `${area.city}, TX` } }
+  : { '@type': 'City', name: `${area.name}, TX` };
