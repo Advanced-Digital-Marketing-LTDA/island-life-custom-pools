@@ -53,7 +53,7 @@
         {
           "title": "Pools on floodplain lots",
           "lines": [
-            "A lot in a mapped floodplain needs a separate City of Houston floodplain permit for the pool. The application includes:",
+            "In the City of Houston, a lot in a mapped floodplain needs a separate floodplain permit for the pool. The application includes:",
             "- A mitigation plan",
             "- A topographic survey",
             "- Pool cross sections",
@@ -84,7 +84,7 @@
         },
         {
           "question": "What if my lot is in the floodplain?",
-          "answer": "The pool needs a separate City of Houston floodplain permit. It calls for a mitigation plan, a topographic survey and pool cross sections, plus a conveyance analysis in a conveyance zone. A Pre-Fill Mitigation Certificate comes before the pool is filled.",
+          "answer": "In the City of Houston, the pool needs a separate floodplain permit. It calls for a mitigation plan, a topographic survey and pool cross sections, plus a conveyance analysis in a conveyance zone. A Pre-Fill Mitigation Certificate comes before the pool is filled.",
           "linkLabel": "See the floodplain pool permit",
           "linkHref": "https://www.houstonpermittingcenter.org/hpwfmo1026"
         },
