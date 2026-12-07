@@ -319,6 +319,10 @@
 .process-step__number { padding-top: 4px; color: var(--primitive-taupe); font-size: var(--type-label); letter-spacing: var(--tracking-label); font-variant-numeric: tabular-nums; }
 .process-step h3 { font-size: var(--fs-h3); letter-spacing: 0; line-height: var(--lh-h3); }
 .process-step p { max-width: 540px; margin-top: 12px; font-size: var(--fs-body); line-height: var(--lh-body); }
+/* Tiles layout: the steps sit under the heading as a grid of numbered tiles. */
+.process--tiles .process__steps { display: grid; gap: 16px; border-top: 0; }
+.process--tiles .process-step { grid-template-columns: minmax(0, 1fr); gap: 16px; align-content: start; border: 1px solid var(--primitive-line); border-radius: var(--radius); background: var(--primitive-paper-light); padding: 28px 24px; }
+.process--tiles .process-step__number { padding-top: 0; }
 
 .investment { --text-on-dark: var(--brand-ink); background: var(--brand-sand); color: var(--text-on-dark); }
 .investment__grid { display: grid; gap: 40px; }
@@ -510,6 +514,8 @@
 }
 
 @media (min-width: 768px) {
+  .process--tiles .process__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process--tiles .process-step:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .page-shell { width: calc(100% - 64px); }
   .form-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .estimate-form__submit { flex-direction: row; align-items: center; justify-content: space-between; }
@@ -580,6 +586,11 @@
   .process__heading { grid-column: 1 / 6; }
   .process__steps { grid-column: 7 / 13; }
   .process-step { padding-block: 32px; }
+  .process--tiles .process__heading, .process--tiles .process__steps { grid-column: 1 / 13; }
+  .process--tiles .process__heading > p:not(.section-label) { max-width: 640px; }
+  .process--tiles .process__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .process--tiles .process-step:last-child:nth-child(odd) { grid-column: auto; }
+  .process--tiles .process-step { padding: 32px 28px; }
 
   .investment__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
   .investment__intro { grid-column: 1 / 7; }

@@ -4,11 +4,12 @@ import Lines from '../components/Lines.astro';
 
 interface Step { title?: string; description?: string }
 interface Props {
-  label?: string; title?: string; titleEm?: string; intro?: string; cta?: string; ctaHref?: string; steps?: Step[]; anchor?: string; headingId: string;
+  label?: string; title?: string; titleEm?: string; intro?: string; cta?: string; ctaHref?: string; steps?: Step[]; layout?: string; anchor?: string; headingId: string;
 }
-const { label = '', title = '', titleEm = '', intro = '', cta = '', ctaHref = '#quote', steps = [], anchor, headingId } = Astro.props;
+const { label = '', title = '', titleEm = '', intro = '', cta = '', ctaHref = '#quote', steps = [], layout = 'list', anchor, headingId } = Astro.props;
+const tiles = layout === 'tiles';
 ---
-<section class="process section" id={anchor || undefined} aria-labelledby={headingId}>
+<section class:list={['process section', { 'process--tiles': tiles }]} id={anchor || undefined} aria-labelledby={headingId}>
   <div class="page-shell process__layout">
     <div class="process__heading">
       <p class="section-label">{label}</p>

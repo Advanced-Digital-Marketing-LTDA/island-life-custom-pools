@@ -174,6 +174,13 @@ for (const area of settings.footer.areas.filter((item) => item.href)) assert.ok(
 for (const slug of ['custom-pools', 'custom-patios', 'outdoor-kitchens']) assert.ok(pageHtml(slug).includes('"@type":"Service"'), `/${slug}/ should describe its Service`);
 for (const area of settings.footer.areas.filter((item) => item.href)) assert.ok(pageHtml(area.href).includes(`"@type":"Service","name":"Custom pool builder in ${area.name}"`), `${area.href} should describe its Service`);
 assert.ok(frontHtml.includes('"@type":"WebSite"'), 'The home page should describe the WebSite');
+
+// A Steps section with layout "tiles" renders every step as a tile; one without a layout stays a list.
+const poolsHtml = pageHtml('custom-pools');
+const poolsSteps = JSON.parse(read('content/pages/custom-pools.json')).blocks.find((block) => block._template === 'process').steps;
+assert.ok(poolsHtml.includes('<section class="process section process--tiles"'), '/custom-pools/ should show its build stages as tiles');
+assert.equal(poolsHtml.split('class="process-step"').length - 1, poolsSteps.length, '/custom-pools/ should render every build stage');
+assert.ok(pageHtml('about-us').includes('<section class="process section"'), '/about-us/ should keep its steps as a list');
 for (const link of settings.social.filter((item) => !/review/i.test(item.label))) assert.ok(frontHtml.includes(`"${link.href}"`), `The business schema should list ${link.label}`);
 assert.ok(frontHtml.includes(`"streetAddress":"${settings.address.street}"`), 'The business schema should carry the address');
 for (const slug of postSlugs) {

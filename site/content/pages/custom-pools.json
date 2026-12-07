@@ -50,26 +50,43 @@
       "intro": "Every project is custom, so the details change. The sequence stays the same.",
       "cta": "Request a free quote",
       "ctaHref": "#quote",
+      "layout": "tiles",
       "steps": [
         {
-          "title": "Free design consultation",
-          "description": "We talk through your property, your priorities, and the next steps."
-        },
-        {
-          "title": "Custom 3D design",
-          "description": "We model your pool and outdoor space in 3D, so you can see the design before construction begins."
+          "title": "Stakeout",
+          "description": "We mark the exact location of your pool on your property."
         },
         {
           "title": "Excavation",
-          "description": "Construction begins with excavation of your pool site."
+          "description": "Our crew digs the hole to your pool’s dimensions, then clears the debris from the site."
         },
         {
-          "title": "Structure",
-          "description": "The pool structure goes in, along with the features planned in your design."
+          "title": "Plumbing",
+          "description": "We install the plumbing that circulates your water, including the skimmers, drains, and jets."
         },
         {
-          "title": "Start-up",
-          "description": "We keep you informed through the build, then walk you through start-up when your pool is ready."
+          "title": "Steel",
+          "description": "Reinforcing steel bars (rebar) go in to form and strengthen the pool shell."
+        },
+        {
+          "title": "Gunite",
+          "description": "Gunite is sprayed over the steel to form the concrete shell."
+        },
+        {
+          "title": "Tile & coping",
+          "description": "Tile and coping go on around the pool’s edge."
+        },
+        {
+          "title": "Decking",
+          "description": "We build the deck that surrounds your pool, the space for lounging and poolside activities."
+        },
+        {
+          "title": "Plaster",
+          "description": "The interior of the pool gets its plaster finish."
+        },
+        {
+          "title": "Pool school",
+          "description": "We fill the pool, test the plumbing and filtration, and show you how to run and care for your pool."
         }
       ]
     },

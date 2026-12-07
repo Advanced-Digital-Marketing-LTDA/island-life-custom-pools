@@ -108,6 +108,7 @@ const templates = [
   ], { ctaHref: '#quote' }),
   block('process', 'Steps', [
     str('label', 'Small heading'), ...headingLines(), text('intro', 'Introduction'), str('cta', 'Button label'), href('ctaHref', 'Button link'),
+    { type: 'string', name: 'layout', label: 'Layout (optional)', description: 'List shows the steps beside the heading. Tiles shows them as a grid of numbered tiles under it.', options: ['list', 'tiles'] },
     items('steps', 'Steps', 'title', [str('title', 'Title'), text('description', 'Description')]),
   ], { ctaHref: '#quote' }),
   block('financing', 'Financing offer', [
