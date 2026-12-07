@@ -515,6 +515,7 @@
 
 @media (min-width: 768px) {
   .process--tiles .process__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .process--tiles .process-step:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .page-shell { width: calc(100% - 64px); }
   .form-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
   .estimate-form__submit { flex-direction: row; align-items: center; justify-content: space-between; }
@@ -588,6 +589,7 @@
   .process--tiles .process__heading, .process--tiles .process__steps { grid-column: 1 / 13; }
   .process--tiles .process__heading > p:not(.section-label) { max-width: 640px; }
   .process--tiles .process__steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .process--tiles .process-step:last-child:nth-child(odd) { grid-column: auto; }
   .process--tiles .process-step { padding: 32px 28px; }
 
   .investment__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
