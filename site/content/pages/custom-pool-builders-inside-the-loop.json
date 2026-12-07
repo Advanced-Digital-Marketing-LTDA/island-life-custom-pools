@@ -77,6 +77,12 @@
       "titleEm": "a custom pool.",
       "questions": [
         {
+          "question": "Do you build custom pools inside the Loop?",
+          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes inside the Loop in Houston, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Downtown Houston is about 31 miles from Tomball, where we are based.",
+          "linkLabel": "See custom pool design",
+          "linkHref": "/custom-pools/"
+        },
+        {
           "question": "Do I need a permit for a pool inside the Loop?",
           "answer": "Yes. Homes in the City of Houston need a residential pool permit under Chapter 43, filed through iPermits and ProjectDox. Review takes about 15 business days, the permit is valid for 6 months, and the Houston Health Department inspects the pool separately. West University Place issues its own permits.",
           "linkLabel": "See the City of Houston pool permit",
