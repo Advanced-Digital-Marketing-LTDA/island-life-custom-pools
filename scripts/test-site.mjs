@@ -153,6 +153,8 @@ assert.equal([...blogIndex.matchAll(/class="blog-card"/g)].length, postSlugs.len
 
 // Old addresses go to pages that exist.
 for (const [from, to] of Object.entries(redirects)) assert.ok(outputExists(to), `${from} redirects to ${to}, which is not built`);
+// The Central Houston page moved to the inside-the-Loop page.
+assert.equal(redirects['/custom-pool-builders-central-houston'], '/custom-pool-builders-inside-the-loop/', 'The old Central Houston address should redirect to the inside-the-Loop page');
 
 // Both menus only link to pages that exist, and the current page marks itself.
 const navTargets = [...settings.nav, ...settings.footer.nav].map((item) => item.href).filter((href) => href.startsWith('/') && !href.startsWith('/#'));
@@ -173,6 +175,14 @@ for (const area of settings.footer.areas) assert.ok(frontHtml.includes(`>${escap
 for (const area of settings.footer.areas.filter((item) => item.href)) assert.ok(frontHtml.includes(`>${escapeHtml(area.name)}</a>`), `The home page should link to its ${area.name} page`);
 for (const slug of ['custom-pools', 'custom-patios', 'outdoor-kitchens']) assert.ok(pageHtml(slug).includes('"@type":"Service"'), `/${slug}/ should describe its Service`);
 for (const area of settings.footer.areas.filter((item) => item.href)) assert.ok(pageHtml(area.href).includes(`"@type":"Service","name":"Custom pool builder in ${area.name}"`), `${area.href} should describe its Service`);
+// An area inside a city is a Place within that city; every other area is a City, on its own page and in the business schema.
+for (const area of settings.footer.areas) {
+  const place = area.city
+    ? `{"@type":"Place","name":"${area.name}, ${area.city}, TX","containedInPlace":{"@type":"City","name":"${area.city}, TX"}}`
+    : `{"@type":"City","name":"${area.name}, TX"}`;
+  assert.ok(frontHtml.includes(place), `The business schema should describe ${area.name} as ${area.city ? `part of ${area.city}` : 'a city'}`);
+  if (area.href) assert.ok(pageHtml(area.href).includes(`"areaServed":${place}`), `${area.href} should serve ${area.name} as ${area.city ? `part of ${area.city}` : 'a city'}`);
+}
 assert.ok(frontHtml.includes('"@type":"WebSite"'), 'The home page should describe the WebSite');
 
 // A Steps section with layout "tiles" renders every step as a tile; one without a layout stays a list.

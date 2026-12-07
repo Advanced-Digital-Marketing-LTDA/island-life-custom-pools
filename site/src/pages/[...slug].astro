@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Header from '../components/Header.astro';
 import Blocks from '../components/Blocks.astro';
 import Footer from '../sections/Footer.astro';
-import { pages, settings } from '../lib/content';
+import { pages, placeOf, settings } from '../lib/content';
 import { clearsHeader, overlayBlocks, quoteBlocks } from '../lib/blocks';
 import { services } from '../lib/services';
 import { lcpImage } from '../lib/lcpImage';
@@ -27,10 +27,6 @@ const faqs = blocks.filter((block) => block._template === 'faq').flatMap((block)
 const hasQuote = blocks.some((block) => quoteBlocks.includes(block._template));
 // A page with its own service areas section does not repeat the list in the footer.
 const pageUrl = new URL(page.slug ? `/${page.slug}/` : '/', Astro.site).href;
-// An area inside a city (such as "Inside the Loop" in Houston) is a place within that city, not a city of its own.
-const placeOf = (area: { name: string; city?: string }) => area.city
-  ? { '@type': 'Place', name: `${area.name}, ${area.city}, TX`, containedInPlace: { '@type': 'City', name: `${area.city}, TX` } }
-  : { '@type': 'City', name: `${area.name}, TX` };
 const extraLd: object[] = [];
 if (page.slug) extraLd.push({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',

@@ -89,3 +89,8 @@ export const mapUrl = place ? `https://www.google.com/maps/search/?api=1&query=$
 
 export const escapeHtml = (text: string) =>
   text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// An area inside a city (such as "Inside the Loop" in Houston) is a place within that city, not a city of its own.
+export const placeOf = (area: { name: string; city?: string }) => area.city
+  ? { '@type': 'Place', name: `${area.name}, ${area.city}, TX`, containedInPlace: { '@type': 'City', name: `${area.city}, TX` } }
+  : { '@type': 'City', name: `${area.name}, TX` };
