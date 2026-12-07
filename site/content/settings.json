@@ -157,8 +157,9 @@
         "href": "/custom-pool-builders-bellville/"
       },
       {
-        "name": "Central Houston",
-        "href": "/custom-pool-builders-central-houston/"
+        "name": "Inside the Loop",
+        "city": "Houston",
+        "href": "/custom-pool-builders-inside-the-loop/"
       },
       {
         "name": "Cleveland"
@@ -201,9 +202,6 @@
       },
       {
         "name": "Willis"
-      },
-      {
-        "name": "Inside the Loop"
       }
     ],
     "hoursTitle": "Hours",
