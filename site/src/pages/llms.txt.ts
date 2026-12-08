@@ -12,7 +12,8 @@ export const GET: APIRoute = ({ site }) => {
     return description ? `${link}: ${description}` : link;
   };
   const listed = pages.filter((page) => !page.noindex);
-  const home = listed.find((page) => page.slug === '');
+  // content.ts fails the build without a home page, and test-site.mjs fails when its description is empty.
+  const home = pages.find((page) => page.slug === '')!;
   const isArea = (slug: string) => slug.startsWith('custom-pool-builders-');
   const isOptional = (slug: string) => slug === 'gdpr-privacy-policy';
   const pageEntry = (page: (typeof pages)[number]) => entry(page.slug ? name(page.seoTitle) || page.slug : 'Home', page.slug ? `/${page.slug}/` : '/', page.seoDescription);
@@ -26,7 +27,7 @@ export const GET: APIRoute = ({ site }) => {
   const body = [
     `# ${settings.name}`,
     '',
-    `> ${home?.seoDescription ?? ''}`,
+    `> ${home.seoDescription}`,
     '',
     `Phone: ${settings.phone}. Address: ${street}, ${city}, ${region} ${postalCode}.`,
     ...sections.flatMap(([title, lines]) => ['', `## ${title}`, '', ...(lines as string[])]),

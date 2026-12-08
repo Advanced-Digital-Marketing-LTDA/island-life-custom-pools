@@ -138,7 +138,14 @@ assert.match(read('dist/client/robots.txt'), /^Sitemap: https?:\/\/.+\/sitemap_i
 // /llms.txt maps the site for AI assistants: every indexable page and post with its own description, and nothing else.
 const llms = read('dist/client/llms.txt');
 assert.ok(llms.startsWith(`# ${settings.name}\n`), 'llms.txt should start with the business name');
-const llmsLinks = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname);
+const siteOrigin = new URL(pageSitemap.match(/<loc>([^<]+)<\/loc>/)[1]).origin;
+const llmsUrls = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href));
+for (const url of llmsUrls) assert.equal(url.origin, siteOrigin, `llms.txt links to ${url.href}, not the site's own address`);
+const llmsLinks = llmsUrls.map((url) => url.pathname);
+// Each link sits in its section: location pages under Service areas, posts under Blog, the privacy policy under Optional.
+const llmsSections = Object.fromEntries(llms.split(/^## /m).slice(1).map((part) => [part.split('\n')[0], [...part.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname)]));
+const expectedSection = (path) => (/^\/blog\/.+\//.test(path) ? 'Blog' : path.startsWith('/custom-pool-builders-') ? 'Service areas' : path === '/gdpr-privacy-policy/' ? 'Optional' : 'Main pages');
+for (const path of llmsLinks) assert.ok(llmsSections[expectedSection(path)]?.includes(path), `llms.txt should list ${path} under "${expectedSection(path)}"`);
 for (const page of pages) {
   const path = page.path ? `/${page.path}/` : '/';
   assert.equal(llmsLinks.includes(path), !page.noindex, `llms.txt should ${page.noindex ? 'leave out' : 'list'} ${path}`);
