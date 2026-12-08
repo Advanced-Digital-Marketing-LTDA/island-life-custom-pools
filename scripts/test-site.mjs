@@ -144,7 +144,12 @@ for (const url of llmsUrls) assert.equal(url.origin, siteOrigin, `llms.txt links
 const llmsLinks = llmsUrls.map((url) => url.pathname);
 // Each link sits in its section: location pages under Service areas, posts under Blog, the privacy policy under Optional.
 const llmsSections = Object.fromEntries(llms.split(/^## /m).slice(1).map((part) => [part.split('\n')[0], [...part.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname)]));
-const expectedSection = (path) => (/^\/blog\/.+\//.test(path) ? 'Blog' : path.startsWith('/custom-pool-builders-') ? 'Service areas' : path === '/gdpr-privacy-policy/' ? 'Optional' : 'Main pages');
+const expectedSection = (path) => {
+  if (/^\/blog\/.+\//.test(path)) return 'Blog';
+  if (path.startsWith('/custom-pool-builders-')) return 'Service areas';
+  if (path === '/gdpr-privacy-policy/') return 'Optional';
+  return 'Main pages';
+};
 for (const path of llmsLinks) assert.ok(llmsSections[expectedSection(path)]?.includes(path), `llms.txt should list ${path} under "${expectedSection(path)}"`);
 for (const page of pages) {
   const path = page.path ? `/${page.path}/` : '/';
