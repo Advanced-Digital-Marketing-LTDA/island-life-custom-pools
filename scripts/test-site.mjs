@@ -142,9 +142,16 @@ const llmsLinks = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href])
 for (const page of pages) {
   const path = page.path ? `/${page.path}/` : '/';
   assert.equal(llmsLinks.includes(path), !page.noindex, `llms.txt should ${page.noindex ? 'leave out' : 'list'} ${path}`);
-  if (!page.noindex && page.seoDescription) assert.ok(llms.includes(`${path}): ${page.seoDescription}`), `llms.txt is missing the description of ${path}`);
+  if (page.noindex) continue;
+  assert.ok(page.seoDescription, `${path} needs an SEO description for llms.txt`);
+  assert.ok(llms.includes(`${path}): ${page.seoDescription}`), `llms.txt is missing the description of ${path}`);
 }
-for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) assert.ok(llmsLinks.includes(`/blog/${f.slice(0, -5)}/`), `llms.txt is missing the post ${f}`);
+for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
+  const path = `/blog/${f.slice(0, -5)}/`;
+  const { seoDescription } = json(`content/posts/${f}`);
+  assert.ok(seoDescription, `${path} needs an SEO description for llms.txt`);
+  assert.ok(llms.includes(`${path}): ${seoDescription}`), `llms.txt is missing the post ${path} or its description`);
+}
 for (const path of llmsLinks) assert.ok(path.startsWith('/blog/') ? existsSync(new URL(`dist/client${path}index.html`, site)) : outputExists(path), `llms.txt links to ${path}, which was not built`);
 
 // Posts, and the 404 page.
