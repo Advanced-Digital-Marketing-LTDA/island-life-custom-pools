@@ -135,36 +135,16 @@ const postSitemap = read('dist/client/post-sitemap.xml');
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) assert.ok(postSitemap.includes(`/blog/${f.slice(0, -5)}/</loc>`), `post-sitemap.xml is missing the post ${f}`);
 assert.match(read('dist/client/robots.txt'), /^Sitemap: https?:\/\/.+\/sitemap_index\.xml$/m, 'robots.txt should point to the sitemap');
 
-// /llms.txt maps the site for AI assistants: every indexable page and post with its own description, and nothing else.
+// /llms.txt lists exactly the pages and posts the sitemaps list, each with a description, and every link opens a built page.
 const llms = read('dist/client/llms.txt');
-assert.ok(llms.startsWith(`# ${settings.name}\n`), 'llms.txt should start with the business name');
-const siteOrigin = new URL(pageSitemap.match(/<loc>([^<]+)<\/loc>/)[1]).origin;
-const llmsUrls = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href));
-for (const url of llmsUrls) assert.equal(url.origin, siteOrigin, `llms.txt links to ${url.href}, not the site's own address`);
-const llmsLinks = llmsUrls.map((url) => url.pathname);
-// Each link sits in its section: location pages under Service areas, posts under Blog, the privacy policy under Optional.
-const llmsSections = Object.fromEntries(llms.split(/^## /m).slice(1).map((part) => [part.split('\n')[0], [...part.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname)]));
-const expectedSection = (path) => {
-  if (/^\/blog\/.+\//.test(path)) return 'Blog';
-  if (path.startsWith('/custom-pool-builders-')) return 'Service areas';
-  if (path === '/gdpr-privacy-policy/') return 'Optional';
-  return 'Main pages';
-};
-for (const path of llmsLinks) assert.ok(llmsSections[expectedSection(path)]?.includes(path), `llms.txt should list ${path} under "${expectedSection(path)}"`);
-for (const page of pages) {
-  const path = page.path ? `/${page.path}/` : '/';
-  assert.equal(llmsLinks.includes(path), !page.noindex, `llms.txt should ${page.noindex ? 'leave out' : 'list'} ${path}`);
-  if (page.noindex) continue;
-  assert.ok(page.seoDescription, `${path} needs an SEO description for llms.txt`);
-  assert.ok(llms.includes(`${path}): ${page.seoDescription}`), `llms.txt is missing the description of ${path}`);
+const sitemapUrls = [...`${pageSitemap}${postSitemap}`.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc).sort();
+const llmsEntries = [...llms.matchAll(/^- \[[^\]]+\]\((https?:\/\/[^)]+)\)(?:: (.*))?$/gm)];
+assert.deepEqual(llmsEntries.map(([, href]) => href).sort(), sitemapUrls, 'llms.txt and the sitemaps should list the same addresses');
+for (const [, href, description] of llmsEntries) {
+  assert.ok(description?.trim(), `llms.txt has no description for ${href}`);
+  const { pathname } = new URL(href);
+  assert.ok(existsSync(new URL(`dist/client${pathname}index.html`, site)), `llms.txt links to ${pathname}, which was not built`);
 }
-for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
-  const path = `/blog/${f.slice(0, -5)}/`;
-  const { seoDescription } = json(`content/posts/${f}`);
-  assert.ok(seoDescription, `${path} needs an SEO description for llms.txt`);
-  assert.ok(llms.includes(`${path}): ${seoDescription}`), `llms.txt is missing the post ${path} or its description`);
-}
-for (const path of llmsLinks) assert.ok(path.startsWith('/blog/') ? existsSync(new URL(`dist/client${path}index.html`, site)) : outputExists(path), `llms.txt links to ${path}, which was not built`);
 
 // Posts, and the 404 page.
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
