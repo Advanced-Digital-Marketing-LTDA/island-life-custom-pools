@@ -135,6 +135,17 @@ const postSitemap = read('dist/client/post-sitemap.xml');
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) assert.ok(postSitemap.includes(`/blog/${f.slice(0, -5)}/</loc>`), `post-sitemap.xml is missing the post ${f}`);
 assert.match(read('dist/client/robots.txt'), /^Sitemap: https?:\/\/.+\/sitemap_index\.xml$/m, 'robots.txt should point to the sitemap');
 
+// /llms.txt lists exactly the pages and posts the sitemaps list, each with a description, and every link opens a built page.
+const llms = read('dist/client/llms.txt');
+const sitemapUrls = [...`${pageSitemap}${postSitemap}`.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc).sort((a, b) => a.localeCompare(b));
+const llmsEntries = [...llms.matchAll(/^- \[[^\]]+\]\((https?:\/\/[^)]+)\)(?:: (.*))?$/gm)];
+assert.deepEqual(llmsEntries.map(([, href]) => href).sort((a, b) => a.localeCompare(b)), sitemapUrls, 'llms.txt and the sitemaps should list the same addresses');
+for (const [, href, description] of llmsEntries) {
+  assert.ok(description?.trim(), `llms.txt has no description for ${href}`);
+  const { pathname } = new URL(href);
+  assert.ok(existsSync(new URL(`dist/client${pathname}index.html`, site)), `llms.txt links to ${pathname}, which was not built`);
+}
+
 // Posts, and the 404 page.
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
   const slug = f.slice(0, -5);
