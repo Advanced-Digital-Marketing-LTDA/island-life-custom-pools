@@ -140,7 +140,7 @@ const llms = read('dist/client/llms.txt');
 assert.ok(llms.startsWith(`# ${settings.name}\n`), 'llms.txt should start with the business name');
 const llmsLinks = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname);
 for (const page of pages) {
-  const path = `/${page.path ? `${page.path}/` : ''}`;
+  const path = page.path ? `/${page.path}/` : '/';
   assert.equal(llmsLinks.includes(path), !page.noindex, `llms.txt should ${page.noindex ? 'leave out' : 'list'} ${path}`);
   if (!page.noindex && page.seoDescription) assert.ok(llms.includes(`${path}): ${page.seoDescription}`), `llms.txt is missing the description of ${path}`);
 }

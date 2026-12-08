@@ -7,7 +7,10 @@ import { pages, posts, settings } from '../lib/content';
 export const GET: APIRoute = ({ site }) => {
   const origin = site!.href.replace(/\/$/, '');
   const name = (seoTitle: string) => seoTitle.split(' | ')[0].trim();
-  const entry = (title: string, path: string, description: string) => `- [${title}](${origin}${path})${description ? `: ${description}` : ''}`;
+  const entry = (title: string, path: string, description: string) => {
+    const link = `- [${title}](${origin}${path})`;
+    return description ? `${link}: ${description}` : link;
+  };
   const listed = pages.filter((page) => !page.noindex);
   const home = listed.find((page) => page.slug === '');
   const isArea = (slug: string) => slug.startsWith('custom-pool-builders-');
