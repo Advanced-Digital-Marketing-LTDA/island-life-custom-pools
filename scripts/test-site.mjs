@@ -137,9 +137,9 @@ assert.match(read('dist/client/robots.txt'), /^Sitemap: https?:\/\/.+\/sitemap_i
 
 // /llms.txt lists exactly the pages and posts the sitemaps list, each with a description, and every link opens a built page.
 const llms = read('dist/client/llms.txt');
-const sitemapUrls = [...`${pageSitemap}${postSitemap}`.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc).sort();
+const sitemapUrls = [...`${pageSitemap}${postSitemap}`.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc]) => loc).sort((a, b) => a.localeCompare(b));
 const llmsEntries = [...llms.matchAll(/^- \[[^\]]+\]\((https?:\/\/[^)]+)\)(?:: (.*))?$/gm)];
-assert.deepEqual(llmsEntries.map(([, href]) => href).sort(), sitemapUrls, 'llms.txt and the sitemaps should list the same addresses');
+assert.deepEqual(llmsEntries.map(([, href]) => href).sort((a, b) => a.localeCompare(b)), sitemapUrls, 'llms.txt and the sitemaps should list the same addresses');
 for (const [, href, description] of llmsEntries) {
   assert.ok(description?.trim(), `llms.txt has no description for ${href}`);
   const { pathname } = new URL(href);
