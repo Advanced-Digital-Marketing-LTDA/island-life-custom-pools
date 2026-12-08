@@ -135,6 +135,18 @@ const postSitemap = read('dist/client/post-sitemap.xml');
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) assert.ok(postSitemap.includes(`/blog/${f.slice(0, -5)}/</loc>`), `post-sitemap.xml is missing the post ${f}`);
 assert.match(read('dist/client/robots.txt'), /^Sitemap: https?:\/\/.+\/sitemap_index\.xml$/m, 'robots.txt should point to the sitemap');
 
+// /llms.txt maps the site for AI assistants: every indexable page and post with its own description, and nothing else.
+const llms = read('dist/client/llms.txt');
+assert.ok(llms.startsWith(`# ${settings.name}\n`), 'llms.txt should start with the business name');
+const llmsLinks = [...llms.matchAll(/\]\((https?:\/\/[^)]+)\)/g)].map(([, href]) => new URL(href).pathname);
+for (const page of pages) {
+  const path = `/${page.path ? `${page.path}/` : ''}`;
+  assert.equal(llmsLinks.includes(path), !page.noindex, `llms.txt should ${page.noindex ? 'leave out' : 'list'} ${path}`);
+  if (!page.noindex && page.seoDescription) assert.ok(llms.includes(`${path}): ${page.seoDescription}`), `llms.txt is missing the description of ${path}`);
+}
+for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) assert.ok(llmsLinks.includes(`/blog/${f.slice(0, -5)}/`), `llms.txt is missing the post ${f}`);
+for (const path of llmsLinks) assert.ok(path.startsWith('/blog/') ? existsSync(new URL(`dist/client${path}index.html`, site)) : outputExists(path), `llms.txt links to ${path}, which was not built`);
+
 // Posts, and the 404 page.
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
   const slug = f.slice(0, -5);
