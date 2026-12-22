@@ -120,8 +120,8 @@
         {
           "question": "Can I see my Conroe pool before it’s built?",
           "answer": "Yes. Your free design consult leads to a 3D model of your pool and backyard, so you can make changes before we dig.",
-          "linkLabel": "See finished pools in our gallery",
-          "linkHref": "/gallery/"
+          "linkLabel": "See the 3D design software in action",
+          "linkHref": "/gallery/#3d-design"
         }
       ],
       "cta": "Request a free quote",
