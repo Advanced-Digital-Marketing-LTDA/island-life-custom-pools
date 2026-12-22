@@ -37,8 +37,8 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Around the pool,",
-      "titleEm": "night and day.",
+      "title": "Round spa, pavilion,",
+      "titleEm": "and outdoor kitchen.",
       "intro": "See the pavilion, the spa, and the view from the covered patio.",
       "linkLabel": "See outdoor kitchens",
       "linkHref": "/outdoor-kitchens/",
@@ -51,14 +51,14 @@
           "alt": "Curved pool lit purple with two bright bubblers, a round spa, and a lit pavilion at night"
         },
         {
-          "title": "Round spa at night",
+          "title": "Round spa and pavilion",
           "category": "Spa · Pavilion · Grill",
           "description": "The spa spills into the pool beside the pavilion.",
           "image": "/images/portfolio-rock-grotto-waterslide-3.webp",
           "alt": "Round stone spa lit green beside a blue pool and a round pavilion with a built-in grill at night"
         },
         {
-          "title": "From the covered patio",
+          "title": "Covered patio and outdoor kitchen",
           "category": "Outdoor kitchen · Covered patio · Grotto",
           "description": "The counter looks out to the spa, pool, and grotto.",
           "image": "/images/portfolio-rock-grotto-waterslide-4.webp",

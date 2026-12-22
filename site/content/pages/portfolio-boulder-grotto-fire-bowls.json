@@ -37,28 +37,28 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Fire, falls,",
-      "titleEm": "and colored light.",
+      "title": "Fire bowls, waterfall,",
+      "titleEm": "and color lighting.",
       "intro": "Follow the pool from the shallow end to the grotto and back.",
       "linkLabel": "See how we build custom pools",
       "linkHref": "/custom-pools/",
       "photos": [
         {
-          "title": "Three spouts, three fire bowls",
+          "title": "Fire bowls, water spouts, and stone wall",
           "category": "Fire bowls · Water spouts · Grotto",
           "description": "The stone wall leads your eye to the waterfall.",
           "image": "/images/portfolio-boulder-grotto-fire-bowls-2.webp",
           "alt": "Pool with three fire bowls above water spouts along a stone wall, leading to a boulder waterfall under a cloudy sky"
         },
         {
-          "title": "Behind the waterfall",
+          "title": "Boulder waterfall, raised spa, and covered patio",
           "category": "Grotto · Spa · Covered patio",
           "description": "The view from the boulders back toward the patio.",
           "image": "/images/portfolio-boulder-grotto-fire-bowls-3.webp",
           "alt": "Purple-lit water falling from boulders into a pool, with a raised spa, fire bowls, and a covered patio beyond"
         },
         {
-          "title": "Grotto at sundown",
+          "title": "Pool, bubblers, and boulder waterfall",
           "category": "Pool · Bubblers · Covered patio",
           "description": "Light rises through the bubblers in the shallow end.",
           "image": "/images/portfolio-boulder-grotto-fire-bowls-4.webp",

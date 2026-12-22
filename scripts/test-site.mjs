@@ -250,12 +250,13 @@ assert.match(front, /id="mobile-menu"[^>]*aria-hidden="true"[^>]*inert/);
 for (const page of pages.filter((item) => item.slug !== 'home')) assert.ok(!(page.blocks ?? []).some((block) => block._template === 'areas'), `/${page.path} should not carry the service areas band`);
 
 // The home page puts the calculator and the quote form side by side under the hero, then the warranties, and ends with the
-// service areas. The gallery, 3D design and FAQ sections live on their own pages.
+// service areas. The gallery, 3D design and FAQ sections live on their own pages; the home page only links to portfolio projects.
 const homeBlocks = pages.find((page) => page.slug === 'home').blocks.filter((block) => !block.hidden);
 assert.equal(homeBlocks[1]?._template, 'calculatorQuote', 'The calculator and quote form belong directly under the hero');
 assert.equal(homeBlocks[2]?._template, 'warranties', 'The warranty bar belongs directly under the calculator and quote form');
 assert.equal(homeBlocks.at(-1)?._template, 'areas', 'The service areas belong at the very bottom of the home page');
-for (const gone of ['faq', 'showcase', 'collection']) assert.ok(!homeBlocks.some((block) => block._template === gone), `The home page should not carry a ${gone} section`);
+for (const gone of ['faq', 'showcase']) assert.ok(!homeBlocks.some((block) => block._template === gone), `The home page should not carry a ${gone} section`);
+assert.ok(homeBlocks.filter((block) => block._template === 'collection').every((block) => block.linkCards && block.photos.every((photo) => /^\/portfolio-[a-z0-9-]+\/$/.test(photo.href))), 'Photo cards on the home page should open project pages; the photo gallery lives on its own page');
 assert.equal([...front.matchAll(/<form class="estimate-form"/g)].length, 1, 'The home page should have exactly one quote form');
 for (const item of homeBlocks.find((block) => block._template === 'warranties').items ?? []) assert.ok(front.includes(`<span>${escapeHtml(item)}</span>`), `Warranty missing from the home page: ${item}`);
 assert.ok(outputExists('faq') && pageHtml('faq').includes('"@type":"FAQPage"'), 'The FAQ page should be built with its questions described for search');

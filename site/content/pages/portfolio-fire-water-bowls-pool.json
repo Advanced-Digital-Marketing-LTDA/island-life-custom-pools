@@ -37,14 +37,14 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Views from the patio,",
-      "titleEm": "spa, and lawn.",
+      "title": "Spa, fire bowls,",
+      "titleEm": "and fire pit.",
       "intro": "See the fire bowls from each side of the yard.",
       "linkLabel": "See outdoor kitchens",
       "linkHref": "/outdoor-kitchens/",
       "photos": [
         {
-          "title": "From the granite counter",
+          "title": "Granite counter and covered patio",
           "category": "Outdoor kitchen · Patio · Fire bowls",
           "description": "The counter and patio seating look over the pool.",
           "image": "/images/portfolio-fire-water-bowls-pool-2.webp",

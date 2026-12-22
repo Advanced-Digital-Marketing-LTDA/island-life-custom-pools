@@ -37,28 +37,28 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Spanish tile",
-      "titleEm": "from every side.",
+      "title": "Spanish tile, spa,",
+      "titleEm": "and tanning ledge.",
       "intro": "See the pool lit blue, the layout from above, and the view back to the house.",
       "linkLabel": "See how we build custom pools",
       "linkHref": "/custom-pools/",
       "photos": [
         {
-          "title": "Blue lights at sunset",
+          "title": "Pool, raised spa, and sheer descents",
           "category": "Pool · Color lighting · Cabana",
           "description": "The pool and spa lights set to blue and purple.",
           "image": "/images/portfolio-spanish-tile-pool-cabana-2.webp",
           "alt": "Blue-lit pool with patterned tile, a raised spa, and sheer descents beside a covered cabana at sunset"
         },
         {
-          "title": "Layout from above",
+          "title": "Pool, corner spa, and tanning ledge",
           "category": "Pool · Spa · Drone view",
           "description": "The spa, tanning ledge, steps, and sheer descents in one view.",
           "image": "/images/portfolio-spanish-tile-pool-cabana-3.webp",
           "alt": "Rectangular pool from above with a corner spa, a tanning ledge with two bubblers, turf, and a row of stepping pavers"
         },
         {
-          "title": "Tile along the pool wall",
+          "title": "Spanish tile waterline",
           "category": "Spanish tile · Turf · Cabana",
           "description": "The tile band leads back to the spa and cabana.",
           "image": "/images/portfolio-spanish-tile-pool-cabana-4.webp",

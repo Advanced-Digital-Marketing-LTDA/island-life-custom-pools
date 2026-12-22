@@ -37,14 +37,14 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Around the pool,",
-      "titleEm": "fire pit to lounge deck.",
+      "title": "Pool, fire pit,",
+      "titleEm": "and lounge deck.",
       "intro": "See the yard from the table, the loungers, and the fire.",
       "linkLabel": "See custom patios",
       "linkHref": "/custom-patios/",
       "photos": [
         {
-          "title": "Dinner by the spa",
+          "title": "Raised spa, pool, and covered patio",
           "category": "Pool · Spa · Dining",
           "description": "The dining table, spa, and covered patio under a purple sky.",
           "image": "/images/portfolio-travertine-fire-pit-pool-2.webp",
@@ -58,7 +58,7 @@
           "alt": "White loungers and striped umbrellas on a raised travertine deck beside a pool at sunset"
         },
         {
-          "title": "Fire pit in front of the pool",
+          "title": "Travertine fire pit and pool",
           "category": "Fire pit · Bubblers · Sheer descents",
           "description": "The fire pit is lit, the bubblers are on, and water falls from the wall.",
           "image": "/images/portfolio-travertine-fire-pit-pool-4.webp",

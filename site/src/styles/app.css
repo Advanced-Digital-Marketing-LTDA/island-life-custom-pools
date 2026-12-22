@@ -889,7 +889,7 @@
   .site-header__phone { justify-content: flex-start; padding-inline: 6px; }
 }
 /* The number in words needs a wide screen: the menu is centered and would run into it. */
-@media (min-width: 1700px) { .site-header__phone span { display: inline; } }
+@media (min-width: 1820px) { .site-header__phone span { display: inline; } }
 
 /* Footer: linked cities and the profile links */
 .footer__social { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 0; padding: 0; list-style: none; }
@@ -1117,7 +1117,8 @@
 .mobile-menu__links .mobile-menu__sub a { min-height: 48px; align-items: center; border-bottom: 0; padding-left: 16px; font-family: "Montserrat", "Montserrat Fallback", sans-serif; font-size: 18px; color: var(--brand-sand); }
 .mobile-menu__sub { padding-bottom: 12px; }
 
-/* Nine menu items plus the logo, phone icon and quote button need about 1536px at full size and spacing. Narrower than that keeps the hamburger menu instead of squeezing the items together. */
+/* Ten menu items plus the logo, phone icon and quote button fit from 1536px, with the gaps growing to full size by 1636px. Narrower than that keeps the hamburger menu instead of squeezing the items together. */
+@media (min-width: 1536px) { .site-header__links { gap: clamp(14px, calc(14px + (100vw - 1536px) * 0.1), 24px); } }
 @media (min-width: 1024px) and (max-width: 1535px) {
   .site-header__links { display: none; }
   .site-header .menu-toggle { display: inline-flex; }

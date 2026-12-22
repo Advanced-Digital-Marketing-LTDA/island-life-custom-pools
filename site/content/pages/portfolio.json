@@ -11,8 +11,8 @@
       "introduction": "Step into backyards we have built, one project at a time. Each page shows you the photos and lists what went into the pool, spa, and patio.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "/#quote",
-      "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
-      "imageAlt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
+      "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
+      "imageAlt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
       "scrollLabel": "See the projects",
       "scrollHref": "#projects"
     },
@@ -28,10 +28,10 @@
       "linkHref": "/gallery/",
       "photos": [
         {
-          "title": "Lake view pool and cabana",
+          "title": "Pool and stone cabana",
           "category": "Pool · Raised spa · Cabana",
-          "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
-          "alt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
+          "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
+          "alt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
           "href": "/portfolio-lake-view-pool-cabana/"
         },
         {
@@ -42,7 +42,7 @@
           "href": "/portfolio-boulder-grotto-fire-bowls/"
         },
         {
-          "title": "Raised spa and date palms",
+          "title": "Raised spa and water wall",
           "category": "Pool · Raised spa · Water wall",
           "image": "/images/portfolio-raised-spa-date-palms-1.webp",
           "alt": "Purple-lit raised spa in front of a blue pool at dusk, with water falling from a dark stone wall between two date palms",
@@ -91,7 +91,7 @@
           "href": "/portfolio-round-spa-sheer-descents/"
         },
         {
-          "title": "Cascading spa and palms",
+          "title": "Cascading spa and pool",
           "category": "Pool · Cascading spa · Palms",
           "image": "/images/portfolio-cascading-spa-pool-1.webp",
           "alt": "Two aqua loungers facing a purple-lit pool with a raised spa, palm trees, and a covered patio at dusk",
@@ -105,7 +105,7 @@
           "href": "/portfolio-glass-tile-spa-fire-bowl/"
         },
         {
-          "title": "Country pool with fire bowls",
+          "title": "Pool with fire bowls",
           "category": "Pool · Raised spa · Fire bowls",
           "image": "/images/portfolio-oak-setting-fire-bowls-1.webp",
           "alt": "Pool with two white fire bowls on stone pillars and a raised spa, in front of oak trees and open pasture at sunset",

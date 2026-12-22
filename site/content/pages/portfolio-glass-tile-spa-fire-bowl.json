@@ -37,21 +37,21 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "From the waterline",
-      "titleEm": "to the cabana.",
+      "title": "Glass tile spa, water wall,",
+      "titleEm": "and cabana.",
       "intro": "Get close to the glass tile, then step inside the cabana.",
       "linkLabel": "See custom patios",
       "linkHref": "/custom-patios/",
       "photos": [
         {
-          "title": "Tile and stone at the waterline",
+          "title": "Glass tile spa and stone water wall",
           "category": "Glass tile · Sheer descents · Fire bowl",
           "description": "The glass tile spa on one side and falling water on the other.",
           "image": "/images/portfolio-glass-tile-spa-fire-bowl-2.webp",
           "alt": "Water-level view between an iridescent glass tile spa and a stacked stone wall with falling water, purple light, and a fire bowl"
         },
         {
-          "title": "Inside the cabana",
+          "title": "Cabana with fireplace",
           "category": "Cabana · Fireplace · TV",
           "description": "A white brick fireplace with a wood mantel and wicker seating.",
           "image": "/images/portfolio-glass-tile-spa-fire-bowl-3.webp",

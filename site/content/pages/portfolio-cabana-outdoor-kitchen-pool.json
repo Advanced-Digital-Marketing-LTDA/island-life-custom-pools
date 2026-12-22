@@ -37,8 +37,8 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "The full layout,",
-      "titleEm": "ground and air.",
+      "title": "Pool, spa,",
+      "titleEm": "and cabana.",
       "intro": "See how the house, pool, and cabana line up.",
       "linkLabel": "See outdoor kitchens",
       "linkHref": "/outdoor-kitchens/",
@@ -51,7 +51,7 @@
           "alt": "Large rectangular pool with loungers in the water, a raised spa, a cabana, and a path of large pavers under a blue sky"
         },
         {
-          "title": "Lights from above",
+          "title": "Pool, spa, and pavers",
           "category": "Pool · Spa · Drone view",
           "description": "The pool lit green and the spa lit red.",
           "image": "/images/portfolio-cabana-outdoor-kitchen-pool-3.webp",

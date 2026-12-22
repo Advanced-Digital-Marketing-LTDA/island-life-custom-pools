@@ -37,21 +37,21 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "A closer look",
-      "titleEm": "at the water.",
+      "title": "Glass tile spa, deck jets,",
+      "titleEm": "and bubblers.",
       "intro": "Walk around the spa, the jets, and the sun shelf.",
       "linkLabel": "See how we build custom pools",
       "linkHref": "/custom-pools/",
       "photos": [
         {
-          "title": "Glass tile spa from above",
+          "title": "Glass tile spa, bubblers, and stepping pavers",
           "category": "Spa · Glass tile · Pavers",
           "description": "The tiled spa, the sun shelf bubblers, and the stepping pavers in one view.",
           "image": "/images/portfolio-glass-tile-spa-deck-jets-2.webp",
           "alt": "Raised spa covered in glass tile beside a pool with bubblers and stepping pavers, seen from above"
         },
         {
-          "title": "Deck jets under a pink sky",
+          "title": "Deck jets and bubblers",
           "category": "Pool · Deck jets · Bubblers",
           "description": "The view from the far end, back toward the spa and covered patio.",
           "image": "/images/portfolio-glass-tile-spa-deck-jets-3.webp",
