@@ -12,7 +12,7 @@
       "ctaLabel": "Request a free quote",
       "ctaHref": "/#quote",
       "image": "/images/travertine-pool-loungers.webp",
-      "imageAlt": "Backyard pool with a travertine deck, lounge chairs, and an umbrella beside a brick home at dusk",
+      "imageAlt": "Pool and travertine deck",
       "scrollLabel": "See the photos",
       "scrollHref": "#gallery-collection"
     },
@@ -27,20 +27,20 @@
       "linkHref": "#3d-design",
       "photos": [
         {
-          "title": "Raised spa at sunset",
+          "title": "Raised stone spa and pool",
           "category": "Pool · Spa · Color lighting",
-          "description": "A raised spa beside a pool lit from underneath, under an orange sky.",
+          "description": "A raised stone spa beside a pool.",
           "image": "/images/gallery-sunset-spa.webp",
-          "alt": "Raised stone spa next to a purple-lit pool at sunset, with an umbrella and lounge chairs on the far deck.",
+          "alt": "Raised stone spa and pool",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
         {
-          "title": "Large covered patio",
+          "title": "Covered patio and pool",
           "category": "Covered patio · Dining",
           "description": "A deep covered patio with ceiling fans and a dining table, looking out over the yard.",
           "image": "/images/gallery-covered-patio-view.webp",
-          "alt": "Deep covered patio with two ceiling fans and a wicker dining table, open to the pool and lawn beyond.",
+          "alt": "Covered patio and pool",
           "href": "/custom-patios/",
           "linkLabel": "See custom patios & covers"
         },
@@ -49,16 +49,16 @@
           "category": "Outdoor kitchen · Fireplace · Spa",
           "description": "A lit pavilion with a built-in grill, a sink, and a stone fireplace, behind a raised spa.",
           "image": "/images/pavilion-at-night.webp",
-          "alt": "Lit pavilion with a built-in grill, a sink, a stone fireplace, and a TV, behind a raised spa and a blue-lit pool at night.",
+          "alt": "Outdoor kitchen pavilion",
           "href": "/outdoor-kitchens/",
           "linkLabel": "See outdoor kitchens"
         },
         {
-          "title": "Water blade, lit purple",
+          "title": "Water blade and pool",
           "category": "Water feature · Pool lighting",
-          "description": "A sheet of water pours off a black tile wall into a purple-lit pool.",
+          "description": "A sheet of water pours off a black tile wall into a pool.",
           "image": "/images/gallery-purple-water-blade.webp",
-          "alt": "Sheet of water pouring from a black tile wall into a pool lit purple and pink at dusk.",
+          "alt": "Water blade and pool",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
@@ -67,7 +67,7 @@
           "category": "Pool · Cabana · Patio",
           "description": "A long rectangular pool with a wide deck, and a covered cabana on the far side.",
           "image": "/images/gallery-lawn-cabana-pool.webp",
-          "alt": "Long rectangular pool with wide pale paving and a covered cabana at the far end, under a blue sky with clouds.",
+          "alt": "Pool and cabana",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
@@ -76,25 +76,25 @@
           "category": "Outdoor bar · Cabana",
           "description": "A cedar-framed cabana with an outdoor bar and four stools next to the pool.",
           "image": "/images/gallery-cedar-bar.webp",
-          "alt": "Cedar-framed cabana with a wood-clad back wall and an outdoor bar with four stools, beside the pool at dusk.",
+          "alt": "Cedar cabana outdoor bar",
           "href": "/outdoor-kitchens/",
           "linkLabel": "See outdoor kitchens"
         },
         {
-          "title": "Pool at sunset",
+          "title": "Pool and raised spa",
           "category": "Pool · Covered patio",
-          "description": "The pool at sunset, with a covered patio across the water.",
+          "description": "A pool and a raised spa with a stone-faced wall.",
           "image": "/images/gallery-sunset-reflections.webp",
-          "alt": "Pool reflecting an orange and pink sunset sky, with a stone-faced raised spa wall in the foreground and a covered patio beyond.",
+          "alt": "Pool and raised spa",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
         {
-          "title": "Patio cover and raised spa",
-          "category": "Patio cover · Fireplace · Spa",
+          "title": "Patio cover and raised pool",
+          "category": "Patio cover · Fireplace · Pool",
           "description": "A covered patio with a brick fireplace and seating, beside a stone-faced raised pool.",
           "image": "/images/patio-cover-spa.webp",
-          "alt": "Covered patio with a fireplace and seating beside a stone-faced raised pool at dusk.",
+          "alt": "Patio cover and raised pool",
           "href": "/custom-patios/",
           "linkLabel": "See custom patios & covers"
         },
@@ -102,26 +102,26 @@
           "title": "Fireplace and kitchen cabinets",
           "category": "Fireplace · Outdoor kitchen",
           "description": "A stone fireplace with a mounted TV above it, beside built-in outdoor kitchen cabinets and a firewood niche.",
-          "alt": "Stone fireplace with a mounted TV above it, beside built-in stainless cabinets and a firewood niche.",
+          "alt": "Fireplace and kitchen cabinets",
           "image": "/images/fireplace-kitchen-stone.webp",
           "href": "/outdoor-kitchens/",
           "linkLabel": "See outdoor kitchens"
         },
         {
-          "title": "Pool lit blue at dusk",
+          "title": "Pool, raised spa, and cabana",
           "category": "Pool · Spa · Cabana · Lighting",
-          "description": "A blue-lit pool with a raised spa and a covered cabana.",
+          "description": "A pool with a raised spa and a covered cabana.",
           "image": "/images/gallery-blue-pool-cabana.webp",
-          "alt": "Blue-lit pool with a raised spa and a covered cabana on the far side, beside a brick house at dusk.",
+          "alt": "Pool, raised spa, and cabana",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
         {
           "title": "Rock waterfall and slide",
           "category": "Rock waterfall · Slide · Pool lighting",
-          "description": "A rock waterfall and slide beside a pool lit magenta.",
+          "description": "A rock waterfall and slide beside a pool.",
           "image": "/images/gallery-rock-slide-glow.webp",
-          "alt": "Rock waterfall and slide beside a pool glowing magenta and purple at night.",
+          "alt": "Rock waterfall and slide",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
@@ -129,7 +129,7 @@
           "title": "Stone outdoor bar",
           "category": "Outdoor bar · Patio cover",
           "description": "A stone outdoor bar with a raised counter, a stainless refrigerator, and drawers under a cedar-framed patio cover.",
-          "alt": "Stone outdoor bar with a raised counter, a stainless refrigerator, and drawers under a cedar-framed patio cover, with the pool and lawn beyond.",
+          "alt": "Stone outdoor bar",
           "image": "/images/cedar-cabana-kitchen.webp",
           "href": "/outdoor-kitchens/",
           "linkLabel": "See outdoor kitchens"
@@ -137,18 +137,18 @@
         {
           "title": "Pool, patio, and cabana",
           "category": "Pool · Patio · Cabana",
-          "description": "The whole backyard at dusk: a pool, a patio, and a covered cabana.",
+          "description": "The whole backyard: a pool, a patio, and a covered cabana.",
           "image": "/images/gallery-estate-dusk.webp",
-          "alt": "Backyard at dusk with a green-lit rectangular pool, stepping stones across the lawn, and a covered cabana beside the house.",
+          "alt": "Pool, patio, and cabana",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
         {
-          "title": "Patio dining",
+          "title": "Covered patio, pool, and raised spa",
           "category": "Patio · Dining",
           "description": "A dining table under an umbrella on a covered patio, with the pool beyond.",
           "image": "/images/gallery-patio-dining.webp",
-          "alt": "Round metal dining table under a large umbrella on a covered stone patio, with the pool and a lake beyond.",
+          "alt": "Covered patio, pool, and raised spa",
           "href": "/custom-patios/",
           "linkLabel": "See custom patios & covers"
         },
@@ -157,16 +157,16 @@
           "category": "Water wall",
           "description": "Three sheets of water fall from a stone-faced wall into the pool.",
           "image": "/images/gallery-water-wall.webp",
-          "alt": "Three sheets of water falling from a stacked-stone wall into a pool, under a pink and purple sky.",
+          "alt": "Stone water wall",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
         {
-          "title": "Green-lit pool",
+          "title": "Pool, raised spa, and stone deck",
           "category": "Pool · Raised spa · Terrace",
-          "description": "A pool lit green, with a raised spa and a stone terrace beside the house.",
+          "description": "A pool with a raised spa and a stone deck beside the house.",
           "image": "/images/gallery-green-light-terrace.webp",
-          "alt": "Pool lit green with a raised spa and a stone terrace beside a brick house at dusk.",
+          "alt": "Pool, raised spa, and stone deck",
           "href": "/custom-pools/",
           "linkLabel": "See custom pools"
         },
@@ -175,16 +175,16 @@
           "category": "Covered patio · Fireplace",
           "description": "A large covered patio with ceiling fans, a stone fireplace, a TV, and outdoor dining.",
           "image": "/images/covered-patio-lakeside.webp",
-          "alt": "Large covered patio with ceiling fans, a stone fireplace with a TV, and an outdoor dining set.",
+          "alt": "Covered patio with fireplace",
           "href": "/custom-patios/",
           "linkLabel": "See custom patios & covers"
         },
         {
-          "title": "Backyard pool and loungers",
+          "title": "Pool and stone deck",
           "category": "Pool · Patio · Loungers",
           "description": "Lounge chairs beside the pool, with the covered patio just outside the back door.",
           "image": "/images/gallery-house-pool-loungers.webp",
-          "alt": "Lounge chairs on a stone deck beside the pool, with a brick house and covered patio behind at sunset.",
+          "alt": "Pool and stone deck",
           "href": "/custom-patios/",
           "linkLabel": "See custom patios & covers"
         }
