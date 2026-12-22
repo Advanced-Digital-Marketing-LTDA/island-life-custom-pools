@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Raised Spa Pool With Date Palms | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a raised spillover spa, a dark stone water wall, date palms lit from below, and a covered patio. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Raised spa and date palms",
+      "title": "Raised spa pool",
+      "italicTitle": "with date palms.",
+      "introduction": "We set a raised spa at the front of this pool, so water spills from one into the other. Behind them, a sheet of water drops from a dark stone wall between two date palms.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-raised-spa-date-palms-1.webp",
+      "imageAlt": "Purple-lit raised spa in front of a blue pool at dusk, with water falling from a dark stone wall between two date palms",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Dark stone, pale coping, and color after sunset.",
+      "lede": "Falling water stands out against the dark ledger stone, and pale coping runs around the pool and spa. At night you can change the color of the water, with the palms lit from below.",
+      "checklist": [
+        "Raised spa with a spillover into the pool",
+        "Sheet of falling water on a dark ledger stone wall",
+        "Sun shelf for sitting in shallow water",
+        "Color LED lights in the pool and spa",
+        "Date palms lit from below",
+        "Covered patio with ceiling fans"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "The pool and spa,",
+      "titleEm": "from day to dusk.",
+      "intro": "See how the same water looks with the lights off and on.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Still water under pink clouds",
+          "category": "Pool · Spa · Palms",
+          "description": "The pool and raised spa before the lights come on, with the palms reflected in the water.",
+          "image": "/images/portfolio-raised-spa-date-palms-2.webp",
+          "alt": "Raised spa and pool with still water reflecting two palms and pink clouds, in front of a dark stone wall"
+        },
+        {
+          "title": "Green lights in the pool",
+          "category": "Pool · Spa · Color lighting",
+          "description": "The pool lights set to green behind the purple spa.",
+          "image": "/images/portfolio-raised-spa-date-palms-3.webp",
+          "alt": "Purple-lit raised spa in front of a pool with green lights at dusk, with two palms behind a dark stone wall"
+        },
+        {
+          "title": "Beside the covered patio",
+          "category": "Pool · Spa · Covered patio",
+          "description": "The covered patio sits a few steps from the spa.",
+          "image": "/images/portfolio-raised-spa-date-palms-4.webp",
+          "alt": "Blue-lit pool and raised spa beside a brick home, a covered patio with ceiling fans, and two lounge chairs at dusk"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a raised spa",
+      "titleEm": "in your backyard?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

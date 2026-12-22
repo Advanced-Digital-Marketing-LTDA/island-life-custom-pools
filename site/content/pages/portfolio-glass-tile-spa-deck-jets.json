@@ -1,0 +1,73 @@
+{
+  "seoTitle": "Glass Tile Spa and Deck Jets | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a glass tile overflow spa, arching deck jets, sun shelf bubblers, and stepping pavers set in black rock. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Glass tile spa and deck jets",
+      "title": "Glass tile spa",
+      "italicTitle": "and deck jet pool.",
+      "introduction": "Water runs over the edge of a raised spa wrapped in glass tile, while deck jets arch into the pool beside it. You reach it all on stepping pavers set in black rock.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-glass-tile-spa-deck-jets-1.webp",
+      "imageAlt": "Bubbling glass tile spa in front of a pool with arching deck jets at sunset, beside stepping pavers in black rock and a covered patio",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Water moves in three places here.",
+      "lede": "The spa overflows, two bubblers rise from the sun shelf, and deck jets arch across the pool. Travertine coping frames the pool, and landscape lights mark the way across the yard.",
+      "checklist": [
+        "Raised overflow spa finished in glass tile",
+        "Deck jets that arch into the pool",
+        "Sun shelf with two bubblers",
+        "Travertine coping",
+        "Stepping pavers set in black rock",
+        "Landscape lighting and a covered patio"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "A closer look",
+      "titleEm": "at the water.",
+      "intro": "Walk around the spa, the jets, and the sun shelf.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Glass tile spa from above",
+          "category": "Spa · Glass tile · Pavers",
+          "description": "The tiled spa, the sun shelf bubblers, and the stepping pavers in one view.",
+          "image": "/images/portfolio-glass-tile-spa-deck-jets-2.webp",
+          "alt": "Raised spa covered in glass tile beside a pool with bubblers and stepping pavers, seen from above"
+        },
+        {
+          "title": "Deck jets under a pink sky",
+          "category": "Pool · Deck jets · Bubblers",
+          "description": "The view from the far end, back toward the spa and covered patio.",
+          "image": "/images/portfolio-glass-tile-spa-deck-jets-3.webp",
+          "alt": "Pool with arching deck jets and two bubblers on the sun shelf, with a raised spa and covered patio under a pink sky"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Picture deck jets",
+      "titleEm": "in your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

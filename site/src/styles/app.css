@@ -1212,6 +1212,11 @@
 .gallery-item__open { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .gallery-item__open:hover img, .gallery-item__open:focus-visible img { transform: scale(1.025); }
 .gallery-item__open:focus-visible { outline-offset: 3px; }
+.gallery-collection--linked .gallery-item { position: relative; }
+.gallery-item__link::after { position: absolute; inset: 0; content: ""; }
+.gallery-item__link:focus-visible { outline: none; }
+.gallery-item__link:focus-visible::after { outline: 2px solid var(--brand-blue); outline-offset: 3px; }
+.gallery-collection--linked .gallery-item:hover img, .gallery-collection--linked .gallery-item:focus-within img { transform: scale(1.025); }
 .gallery-item figcaption { margin-top: 14px; }
 .gallery-item__category { color: var(--primitive-taupe); font-size: 14px; letter-spacing: 0.02em; line-height: 1.5; }
 .gallery-item h3 { margin-top: 4px; font-size: var(--fs-h3); line-height: var(--lh-h3); text-wrap: balance; }
@@ -1246,7 +1251,7 @@
   .lightbox__caption { grid-template-columns: minmax(0, 1fr) auto; align-items: end; padding: 20px 24px 24px; }
   .lightbox__meta { flex-direction: column; align-items: flex-end; }
 }
-@media (prefers-reduced-motion: reduce) { .gallery-item__open:hover img, .gallery-item__open:focus-visible img { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .gallery-item__open:hover img, .gallery-item__open:focus-visible img, .gallery-collection--linked .gallery-item:hover img, .gallery-collection--linked .gallery-item:focus-within img { transform: none; } }
 
 /* Two sections on the same paper background in a row would stack both paddings into a double gap: the second one drops its top padding,
    so the space between them is the same single gap as everywhere else. */

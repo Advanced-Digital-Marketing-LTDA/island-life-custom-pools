@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Pool With a Travertine Fire Pit | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a raised spa, two sheer descents, a travertine lounge deck, and a built-in travertine fire pit. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Pool with a travertine fire pit",
+      "title": "Custom pool with",
+      "italicTitle": "a travertine fire pit.",
+      "introduction": "A built-in travertine fire pit sits a few steps from this pool and raised spa. At the far end, four loungers line a raised travertine deck.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-travertine-fire-pit-pool-1.webp",
+      "imageAlt": "Green-lit pool and raised spa at sunset beside a brick home, a covered patio, a dining table, and a lit fire pit",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "A spot for each part of the evening.",
+      "lede": "Dinner happens at the table beside the spa, and the fire pit is close by when the sun goes down. The covered patio has a TV and seating out of the sun, with the pool right in front.",
+      "checklist": [
+        "Raised spa beside the pool",
+        "Stacked stone wall with two sheer descents",
+        "Raised travertine deck with room for four loungers",
+        "Tanning ledge with bubblers",
+        "Built-in travertine fire pit",
+        "Covered patio with a TV"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Around the pool,",
+      "titleEm": "fire pit to lounge deck.",
+      "intro": "See the yard from the table, the loungers, and the fire.",
+      "linkLabel": "See custom patios",
+      "linkHref": "/custom-patios/",
+      "photos": [
+        {
+          "title": "Dinner by the spa",
+          "category": "Pool · Spa · Dining",
+          "description": "The dining table, spa, and covered patio under a purple sky.",
+          "image": "/images/portfolio-travertine-fire-pit-pool-2.webp",
+          "alt": "Outdoor dining table beside a raised spa and pool, with a lit covered patio and a purple sky at dusk"
+        },
+        {
+          "title": "Travertine lounge deck",
+          "category": "Pool · Travertine · Loungers",
+          "description": "The raised deck looks back toward the spa and stone wall.",
+          "image": "/images/portfolio-travertine-fire-pit-pool-3.webp",
+          "alt": "White loungers and striped umbrellas on a raised travertine deck beside a pool at sunset"
+        },
+        {
+          "title": "Fire pit in front of the pool",
+          "category": "Fire pit · Bubblers · Sheer descents",
+          "description": "The fire pit is lit, the bubblers are on, and water falls from the wall.",
+          "image": "/images/portfolio-travertine-fire-pit-pool-4.webp",
+          "alt": "Lit travertine fire pit in front of a blue-lit pool with bubblers, two sheets of falling water, and four loungers"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a fire pit",
+      "titleEm": "by your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

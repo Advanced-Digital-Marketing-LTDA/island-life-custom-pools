@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Rock Grotto Pool With Waterslide | Island Life Custom Pools",
+  "seoDescription": "See a freeform custom pool with a rock grotto, a waterslide, a round spa, fire bowls, and a pavilion with a built-in grill. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Rock grotto and waterslide",
+      "title": "Rock grotto pool",
+      "italicTitle": "with a waterslide.",
+      "introduction": "A waterslide curves down one side of this rock grotto, and a waterfall drops down the front. Boulders carry on along the edge of the freeform pool.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-rock-grotto-waterslide-1.webp",
+      "imageAlt": "Purple-lit freeform pool edged with boulders, with a rock grotto, a waterslide, a waterfall, and two fire bowls at night",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Room to play, cook, and unwind.",
+      "lede": "Kids can take the slide while someone works the grill under the round pavilion. The raised spa sits between the pavilion and the covered patio, which has a stone fireplace and a long counter.",
+      "checklist": [
+        "Rock grotto with a waterfall and waterslide",
+        "Round raised spa",
+        "Fire bowls on tiled pedestals",
+        "Sun shelf with lit bubblers",
+        "Round pavilion with a built-in grill",
+        "Covered patio and outdoor kitchen"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Around the pool,",
+      "titleEm": "night and day.",
+      "intro": "See the pavilion, the spa, and the view from the covered patio.",
+      "linkLabel": "See outdoor kitchens",
+      "linkHref": "/outdoor-kitchens/",
+      "photos": [
+        {
+          "title": "Bubblers and pavilion",
+          "category": "Pool · Bubblers · Pavilion",
+          "description": "White lights in the bubblers, with the spa and pavilion behind.",
+          "image": "/images/portfolio-rock-grotto-waterslide-2.webp",
+          "alt": "Curved pool lit purple with two bright bubblers, a round spa, and a lit pavilion at night"
+        },
+        {
+          "title": "Round spa at night",
+          "category": "Spa · Pavilion · Grill",
+          "description": "The spa spills into the pool beside the pavilion.",
+          "image": "/images/portfolio-rock-grotto-waterslide-3.webp",
+          "alt": "Round stone spa lit green beside a blue pool and a round pavilion with a built-in grill at night"
+        },
+        {
+          "title": "From the covered patio",
+          "category": "Outdoor kitchen · Covered patio · Grotto",
+          "description": "The counter looks out to the spa, pool, and grotto.",
+          "image": "/images/portfolio-rock-grotto-waterslide-4.webp",
+          "alt": "Stone island with a long counter under a covered patio, looking out to a round spa, a pool, and a rock grotto in daylight"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a slide",
+      "titleEm": "in your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Boulder Waterfall and Fire Bowls | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a boulder grotto waterfall, three fire bowls above water spouts, and a raised spa. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Boulder waterfall and fire bowls",
+      "title": "Boulder waterfall pool",
+      "italicTitle": "with fire bowls.",
+      "introduction": "Water pours over a boulder grotto at the end of this pool. Three fire bowls line one side, each above a spout that sends a stream into the water.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-boulder-grotto-fire-bowls-1.webp",
+      "imageAlt": "Pool lit purple and pink with three lit fire bowls above water spouts, a boulder waterfall, and a raised spa at dusk",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Natural boulders beside clean stonework.",
+      "lede": "The rough boulders contrast with the stacked stone wall and travertine deck. Lights inside the grotto color the falling water, and the raised spa sits close to the covered patio.",
+      "checklist": [
+        "Boulder grotto with a lit waterfall",
+        "Three fire bowls on stone pedestals",
+        "Water spouts below each fire bowl",
+        "Raised spa finished in stacked stone",
+        "Travertine deck and coping",
+        "Covered patio with stone columns"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Fire, falls,",
+      "titleEm": "and colored light.",
+      "intro": "Follow the pool from the shallow end to the grotto and back.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Three spouts, three fire bowls",
+          "category": "Fire bowls · Water spouts · Grotto",
+          "description": "The stone wall leads your eye to the waterfall.",
+          "image": "/images/portfolio-boulder-grotto-fire-bowls-2.webp",
+          "alt": "Pool with three fire bowls above water spouts along a stone wall, leading to a boulder waterfall under a cloudy sky"
+        },
+        {
+          "title": "Behind the waterfall",
+          "category": "Grotto · Spa · Covered patio",
+          "description": "The view from the boulders back toward the patio.",
+          "image": "/images/portfolio-boulder-grotto-fire-bowls-3.webp",
+          "alt": "Purple-lit water falling from boulders into a pool, with a raised spa, fire bowls, and a covered patio beyond"
+        },
+        {
+          "title": "Grotto at sundown",
+          "category": "Pool · Bubblers · Covered patio",
+          "description": "Light rises through the bubblers in the shallow end.",
+          "image": "/images/portfolio-boulder-grotto-fire-bowls-4.webp",
+          "alt": "Blue and pink pool lights with bubblers in front, a boulder waterfall behind, and a covered patio with stone columns at sunset"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a waterfall",
+      "titleEm": "in your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "seoTitle": "Custom Pool Portfolio | Island Life Custom Pools",
+  "seoDescription": "Browse custom pool projects from Island Life Custom Pools. Open each one for photos and features, from raised spas and grottos to outdoor kitchens.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Portfolio",
+      "title": "Custom pool",
+      "italicTitle": "portfolio.",
+      "introduction": "Step into backyards we have built, one project at a time. Each page shows you the photos and lists what went into the pool, spa, and patio.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
+      "imageAlt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
+      "scrollLabel": "See the projects",
+      "scrollHref": "#projects"
+    },
+    {
+      "_template": "collection",
+      "linkCards": true,
+      "anchor": "projects",
+      "label": "Our projects",
+      "title": "Find a backyard",
+      "titleEm": "you like.",
+      "intro": "Pick a project to see its features and photos. For more single photos,",
+      "linkLabel": "visit the gallery",
+      "linkHref": "/gallery/",
+      "photos": [
+        {
+          "title": "Lake view pool and cabana",
+          "category": "Pool · Raised spa · Cabana",
+          "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
+          "alt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
+          "href": "/portfolio-lake-view-pool-cabana/"
+        },
+        {
+          "title": "Boulder waterfall and fire bowls",
+          "category": "Pool · Grotto · Fire bowls",
+          "image": "/images/portfolio-boulder-grotto-fire-bowls-1.webp",
+          "alt": "Pool lit purple and pink with three lit fire bowls above water spouts, a boulder waterfall, and a raised spa at dusk",
+          "href": "/portfolio-boulder-grotto-fire-bowls/"
+        },
+        {
+          "title": "Raised spa and date palms",
+          "category": "Pool · Raised spa · Water wall",
+          "image": "/images/portfolio-raised-spa-date-palms-1.webp",
+          "alt": "Purple-lit raised spa in front of a blue pool at dusk, with water falling from a dark stone wall between two date palms",
+          "href": "/portfolio-raised-spa-date-palms/"
+        },
+        {
+          "title": "Cabana and outdoor kitchen",
+          "category": "Pool · Cabana · Outdoor kitchen",
+          "image": "/images/portfolio-cabana-outdoor-kitchen-pool-1.webp",
+          "alt": "Pool and raised tiled spa in front of a lit cabana with a built-in grill, a stone fireplace, and a TV at dusk",
+          "href": "/portfolio-cabana-outdoor-kitchen-pool/"
+        },
+        {
+          "title": "Rock grotto and waterslide",
+          "category": "Pool · Grotto · Waterslide",
+          "image": "/images/portfolio-rock-grotto-waterslide-1.webp",
+          "alt": "Purple-lit freeform pool edged with boulders, with a rock grotto, a waterslide, a waterfall, and two fire bowls at night",
+          "href": "/portfolio-rock-grotto-waterslide/"
+        },
+        {
+          "title": "Glass tile spa and deck jets",
+          "category": "Pool · Glass tile spa · Deck jets",
+          "image": "/images/portfolio-glass-tile-spa-deck-jets-1.webp",
+          "alt": "Bubbling glass tile spa in front of a pool with arching deck jets at sunset, beside stepping pavers in black rock and a covered patio",
+          "href": "/portfolio-glass-tile-spa-deck-jets/"
+        },
+        {
+          "title": "Fire bowls and stone wall",
+          "category": "Pool · Raised spa · Fire bowls",
+          "image": "/images/portfolio-fire-bowls-stone-wall-1.webp",
+          "alt": "Raised spa with pale stone coping in front of a pool with three sheets of falling water between two lit fire bowls at sunset",
+          "href": "/portfolio-fire-bowls-stone-wall/"
+        },
+        {
+          "title": "Spanish tile pool and cabana",
+          "category": "Pool · Spanish tile · Cabana",
+          "image": "/images/portfolio-spanish-tile-pool-cabana-1.webp",
+          "alt": "Teal pool with a band of patterned Spanish tile, a raised spa, bubblers, and sheer descents, beside a covered cabana and turf at sunset",
+          "href": "/portfolio-spanish-tile-pool-cabana/"
+        },
+        {
+          "title": "Round spa and sheer descents",
+          "category": "Pool · Round spa · Sheer descents",
+          "image": "/images/portfolio-round-spa-sheer-descents-1.webp",
+          "alt": "Round raised spa in front of a narrow pool with two white loungers in the water, beside a brick home and a patio with string lights",
+          "href": "/portfolio-round-spa-sheer-descents/"
+        },
+        {
+          "title": "Cascading spa and palms",
+          "category": "Pool · Cascading spa · Palms",
+          "image": "/images/portfolio-cascading-spa-pool-1.webp",
+          "alt": "Two aqua loungers facing a purple-lit pool with a raised spa, palm trees, and a covered patio at dusk",
+          "href": "/portfolio-cascading-spa-pool/"
+        },
+        {
+          "title": "Glass tile spa and fire bowl",
+          "category": "Pool · Glass tile spa · Cabana",
+          "image": "/images/portfolio-glass-tile-spa-fire-bowl-1.webp",
+          "alt": "Glass tile spa lit green beside a blue pool and a covered cabana with a chandelier, a fireplace, and a TV at night",
+          "href": "/portfolio-glass-tile-spa-fire-bowl/"
+        },
+        {
+          "title": "Country pool with fire bowls",
+          "category": "Pool · Raised spa · Fire bowls",
+          "image": "/images/portfolio-oak-setting-fire-bowls-1.webp",
+          "alt": "Pool with two white fire bowls on stone pillars and a raised spa, in front of oak trees and open pasture at sunset",
+          "href": "/portfolio-oak-setting-fire-bowls/"
+        },
+        {
+          "title": "Travertine fire pit and pool",
+          "category": "Pool · Raised spa · Fire pit",
+          "image": "/images/portfolio-travertine-fire-pit-pool-1.webp",
+          "alt": "Green-lit pool and raised spa at sunset beside a brick home, a covered patio, a dining table, and a lit fire pit",
+          "href": "/portfolio-travertine-fire-pit-pool/"
+        },
+        {
+          "title": "Fire and water bowls",
+          "category": "Pool · Travertine spa · Fire bowls",
+          "image": "/images/portfolio-fire-water-bowls-pool-1.webp",
+          "alt": "Pool with two lit fire bowls on stone pedestals, a raised travertine spa, and two loungers in the water behind a brick home",
+          "href": "/portfolio-fire-water-bowls-pool/"
+        },
+        {
+          "title": "Freeform pool and sunken lounge",
+          "category": "Pool · Round spa · Rock waterfall",
+          "image": "/images/portfolio-freeform-pool-sunken-lounge-1.webp",
+          "alt": "Freeform pool with a round raised spa, a lit rock waterfall, bubblers, and two chairs in a sunken seating area under a red sunset",
+          "href": "/portfolio-freeform-pool-sunken-lounge/"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Seen something",
+      "titleEm": "you want?",
+      "text": "Send us the project you like and tell us about your yard. A free design consult comes with your quote.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

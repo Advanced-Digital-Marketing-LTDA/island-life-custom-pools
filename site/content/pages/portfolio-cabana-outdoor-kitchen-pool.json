@@ -1,0 +1,73 @@
+{
+  "seoTitle": "Pool, Cabana and Outdoor Kitchen | Island Life Custom Pools",
+  "seoDescription": "See a custom pool and raised spa beside a cabana with an outdoor kitchen, a stone fireplace, and a TV. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Pool, cabana, and outdoor kitchen",
+      "title": "Pool, cabana",
+      "italicTitle": "& outdoor kitchen.",
+      "introduction": "The cabana in this backyard holds a built-in grill, a stone fireplace, and a TV, all facing the water. A raised spa sits between the cabana and the pool.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-cabana-outdoor-kitchen-pool-1.webp",
+      "imageAlt": "Pool and raised tiled spa in front of a lit cabana with a built-in grill, a stone fireplace, and a TV at dusk",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "The grill faces the pool.",
+      "lede": "Whoever is cooking can talk to the people in the spa. There is a place to stack firewood beside the stone fireplace, and ceiling fans keep the air moving. Large pavers cover the deck around the pool.",
+      "checklist": [
+        "Cabana with an outdoor kitchen",
+        "Stone fireplace with a wood mantel and TV",
+        "Raised spa with a tiled spillway",
+        "Sun shelf with in-water loungers",
+        "Large-format pavers",
+        "Color LED lights in the pool and spa"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "The full layout,",
+      "titleEm": "ground and air.",
+      "intro": "See how the house, pool, and cabana line up.",
+      "linkLabel": "See outdoor kitchens",
+      "linkHref": "/outdoor-kitchens/",
+      "photos": [
+        {
+          "title": "Pool, spa, and cabana",
+          "category": "Pool · Cabana · Pavers",
+          "description": "A path of large pavers runs beside the pool to the cabana.",
+          "image": "/images/portfolio-cabana-outdoor-kitchen-pool-2.webp",
+          "alt": "Large rectangular pool with loungers in the water, a raised spa, a cabana, and a path of large pavers under a blue sky"
+        },
+        {
+          "title": "Lights from above",
+          "category": "Pool · Spa · Drone view",
+          "description": "The pool lit green and the spa lit red.",
+          "image": "/images/portfolio-cabana-outdoor-kitchen-pool-3.webp",
+          "alt": "View from above of a green-lit rectangular pool and a red-lit spa, with loungers and large pavers around them"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a kitchen",
+      "titleEm": "by the pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

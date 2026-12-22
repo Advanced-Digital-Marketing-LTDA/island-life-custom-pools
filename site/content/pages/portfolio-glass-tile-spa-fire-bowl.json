@@ -1,0 +1,73 @@
+{
+  "seoTitle": "Glass Tile Spa Pool and Fire Bowl | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with an iridescent glass tile spa, sheer descents, a fire bowl, and a covered cabana with a fireplace. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Glass tile spa and fire bowl",
+      "title": "Glass tile spa",
+      "italicTitle": "with a fire bowl.",
+      "introduction": "Iridescent glass tile wraps the raised spa and catches the pool lights. Across the water, a fire bowl burns above a stacked stone wall with sheer descents.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-glass-tile-spa-fire-bowl-1.webp",
+      "imageAlt": "Glass tile spa lit green beside a blue pool and a covered cabana with a chandelier, a fireplace, and a TV at night",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Fire on one side, a cabana on the other.",
+      "lede": "The covered cabana works like an outdoor living room. It has a white brick fireplace with a wood mantel, a TV, a chandelier, and wicker seating under a wood ceiling, all facing the pool.",
+      "checklist": [
+        "Raised spa in iridescent glass tile",
+        "Stacked stone wall with sheer descents",
+        "Fire bowl beside the water",
+        "Covered cabana with a chandelier",
+        "Outdoor fireplace and TV",
+        "LED lighting and travertine"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "From the waterline",
+      "titleEm": "to the cabana.",
+      "intro": "Get close to the glass tile, then step inside the cabana.",
+      "linkLabel": "See custom patios",
+      "linkHref": "/custom-patios/",
+      "photos": [
+        {
+          "title": "Tile and stone at the waterline",
+          "category": "Glass tile · Sheer descents · Fire bowl",
+          "description": "The glass tile spa on one side and falling water on the other.",
+          "image": "/images/portfolio-glass-tile-spa-fire-bowl-2.webp",
+          "alt": "Water-level view between an iridescent glass tile spa and a stacked stone wall with falling water, purple light, and a fire bowl"
+        },
+        {
+          "title": "Inside the cabana",
+          "category": "Cabana · Fireplace · TV",
+          "description": "A white brick fireplace with a wood mantel and wicker seating.",
+          "image": "/images/portfolio-glass-tile-spa-fire-bowl-3.webp",
+          "alt": "Covered cabana with a white brick fireplace, a wood mantel, a TV, a chandelier, and wicker seating under a wood ceiling"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Ready for fire",
+      "titleEm": "beside the water?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

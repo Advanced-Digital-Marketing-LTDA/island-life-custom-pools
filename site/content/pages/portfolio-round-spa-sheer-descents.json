@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Round Spa and Sheer Descents | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a round raised spa, three sheer descents on a stacked stone wall, and a tanning ledge with in-pool loungers. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Round spa and sheer descents",
+      "title": "Round spa pool",
+      "italicTitle": "with sheer descents.",
+      "introduction": "A round raised spa spills into this pool while three sheets of water fall from a stacked stone wall. Two loungers sit in the shallow water of the tanning ledge.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-round-spa-sheer-descents-1.webp",
+      "imageAlt": "Round raised spa in front of a narrow pool with two white loungers in the water, beside a brick home and a patio with string lights",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "A round spa beside a long, narrow pool.",
+      "lede": "The curve of the spa softens the straight lines of the pool. Mature trees surround the travertine deck, and the covered patio next to it has string lights and room to eat and lounge.",
+      "checklist": [
+        "Round raised spa with a spillover",
+        "Stacked stone wall with three sheer descents",
+        "Tanning ledge with in-pool loungers",
+        "Travertine deck and coping",
+        "Color LED lights",
+        "Covered patio with string lights"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "The same yard,",
+      "titleEm": "day and night.",
+      "intro": "Compare the pool in daylight with the lights on, then see the full layout from above.",
+      "linkLabel": "See custom patios",
+      "linkHref": "/custom-patios/",
+      "photos": [
+        {
+          "title": "Three sheets of water",
+          "category": "Spa · Sheer descents · Stone wall",
+          "description": "Water falls from the stone wall while the spa bubbles in front.",
+          "image": "/images/portfolio-round-spa-sheer-descents-2.webp",
+          "alt": "Bubbling round spa lit green in front of three sheets of water falling from a stacked stone wall at dusk"
+        },
+        {
+          "title": "Patio with string lights",
+          "category": "Pool · Covered patio · Dining",
+          "description": "Dining and lounge seating under cover, next to the pool.",
+          "image": "/images/portfolio-round-spa-sheer-descents-3.webp",
+          "alt": "Green-lit pool beside a covered patio with string lights, a dining table, and lounge seating"
+        },
+        {
+          "title": "Pool layout from above",
+          "category": "Pool · Spa · Drone view",
+          "description": "The round spa, the pool, and the loungers on the tanning ledge.",
+          "image": "/images/portfolio-round-spa-sheer-descents-4.webp",
+          "alt": "Night view from above of a round purple-lit spa, a blue pool, and two white loungers in the water"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want sheer descents",
+      "titleEm": "in your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

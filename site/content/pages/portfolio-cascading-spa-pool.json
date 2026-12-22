@@ -1,0 +1,73 @@
+{
+  "seoTitle": "Cascading Spa Pool With Palms | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with a raised spa, marble-toned cascading steps, bubblers, palms, and a long covered patio. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Cascading spa and palms",
+      "title": "Cascading spa pool",
+      "italicTitle": "with palms.",
+      "introduction": "Water leaves this raised spa over a flight of narrow marble steps, then slips into the pool. Dark stone below the steps makes the pale marble stand out.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-cascading-spa-pool-1.webp",
+      "imageAlt": "Two aqua loungers facing a purple-lit pool with a raised spa, palm trees, and a covered patio at dusk",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Pale marble against dark stone.",
+      "lede": "The same two materials carry around the pool, with marble coping at the edge and dark stone on the raised wall. Palms grow behind the wall, and a long covered patio runs along the house.",
+      "checklist": [
+        "Raised spa with cascading steps",
+        "Marble coping",
+        "Raised wall in dark stone",
+        "Bubblers in the shallow end",
+        "Color lights in the pool",
+        "Palms and a long covered patio"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Still water,",
+      "titleEm": "sharp reflections.",
+      "intro": "See the spa steps up close and the pool from the patio side.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Spa steps at sunset",
+          "category": "Spa · Marble · Dark stone",
+          "description": "The cascading steps on the spa, with a palm reflected in the pool.",
+          "image": "/images/portfolio-cascading-spa-pool-2.webp",
+          "alt": "Raised spa with pale cascading steps over dark stone, beside a still pool reflecting a palm tree at sunset"
+        },
+        {
+          "title": "Pool beside the patio",
+          "category": "Pool · Spa · Covered patio",
+          "description": "The spa sits between the pool and the covered patio.",
+          "image": "/images/portfolio-cascading-spa-pool-3.webp",
+          "alt": "Dark blue pool and raised spa reflecting a brick home and a long covered patio with ceiling fans"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Like the look of",
+      "titleEm": "a cascading spa?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

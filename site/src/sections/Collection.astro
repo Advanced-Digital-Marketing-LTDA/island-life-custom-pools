@@ -5,17 +5,19 @@ import Icon from '../components/Icon.astro';
 interface Item { title?: string; category?: string; description?: string; image?: string; alt?: string; href?: string; linkLabel?: string; position?: string }
 interface Props {
   label?: string; title?: string; titleEm?: string; intro?: string; linkLabel?: string; linkHref?: string; photos?: Item[];
-  compact?: boolean; anchor?: string; headingId: string;
+  compact?: boolean; linkCards?: boolean; anchor?: string; headingId: string;
 }
 // A photo's group comes from the page it links to, so the chips never drift from the site's own sections.
 const groups: Record<string, string> = { '/custom-pools/': 'Pools', '/custom-patios/': 'Patios', '/outdoor-kitchens/': 'Outdoor kitchens & bars' };
 const groupOf = (item: Item) => groups[item.href || ''] || '';
-const { label = '', title = '', titleEm = '', intro = '', linkLabel = '', linkHref = '', photos = [], compact = false, anchor, headingId } = Astro.props;
-const chips = compact ? [] : Object.values(groups).filter((name) => photos.some((item) => groupOf(item) === name));
+const { label = '', title = '', titleEm = '', intro = '', linkLabel = '', linkHref = '', photos = [], compact = false, linkCards = false, anchor, headingId } = Astro.props;
+// Linked cards open their page. All other full-size grids open the photo in the lightbox.
+const lightbox = !compact && !linkCards;
+const chips = !lightbox ? [] : Object.values(groups).filter((name) => photos.some((item) => groupOf(item) === name));
 // Every photo is the same size: one uniform grid, cropped to 4:3 (never stretched). The full, uncropped photo opens in the lightbox.
 const sizes = compact ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 1024px) 33vw, (min-width: 560px) 50vw, 100vw';
 ---
-<section class:list={['gallery-collection', 'section', { 'gallery-collection--compact': compact }]} id={anchor || undefined} aria-labelledby={headingId}>
+<section class:list={['gallery-collection', 'section', { 'gallery-collection--compact': compact, 'gallery-collection--linked': linkCards }]} id={anchor || undefined} aria-labelledby={headingId}>
   <div class="page-shell">
     <div class="gallery-collection__intro">
       {label && <p class="section-label">{label}</p>}
@@ -36,13 +38,13 @@ const sizes = compact ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 1024px) 
           <li class="gallery-item" data-group={groupOf(item)}>
             <figure>
               <div class="gallery-item__image">
-                {compact ? img : (
+                {!lightbox ? img : (
                   <button type="button" class="gallery-item__open" aria-label={`View full size: ${item.title}`} data-full={item.image} data-title={item.title} data-description={item.description} data-href={item.href} data-link={item.linkLabel}>{img}</button>
                 )}
               </div>
               <figcaption>
                 {item.category && !compact && <p class="gallery-item__category">{item.category}</p>}
-                <h3>{item.title}</h3>
+                <h3>{linkCards && item.href ? <a class="gallery-item__link" href={item.href}>{item.title}</a> : item.title}</h3>
               </figcaption>
             </figure>
           </li>
@@ -52,7 +54,7 @@ const sizes = compact ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 1024px) 
   </div>
 </section>
 
-{!compact && (
+{lightbox && (
   <dialog class="lightbox" aria-label="Photo viewer">
     <div class="lightbox__frame">
       <img class="lightbox__image" alt="" />
