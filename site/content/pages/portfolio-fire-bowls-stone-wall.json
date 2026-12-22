@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Fire Bowls and Stone Wall Pool | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with two fire bowls, three sheer descents on a stacked stone wall, and a raised spa in blue glass tile. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Fire bowls and stone wall",
+      "title": "Custom pool with",
+      "italicTitle": "fire bowls and falls.",
+      "introduction": "Two fire bowls stand at the ends of a stacked stone wall, and three sheets of water fall between them. Across the pool, a raised spa spills over blue glass tile.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-fire-bowls-stone-wall-1.webp",
+      "imageAlt": "Raised spa with pale stone coping in front of a pool with three sheets of falling water between two lit fire bowls at sunset",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Fire and water on one wall.",
+      "lede": "The wall gives you something to watch from the spa and from the covered patio. Blue fire glass fills the bowls, close in color to the tile along the waterline, and string lights run along the fence.",
+      "checklist": [
+        "Two fire bowls on stacked stone pedestals",
+        "Stone wall with three sheer descents",
+        "Raised spa with a glass tile spillover",
+        "Blue glass tile at the waterline",
+        "Pale stone coping",
+        "String lights and tiki torches"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Fire bowls, falls,",
+      "titleEm": "and glass tile.",
+      "intro": "See the wall from the spa, the patio, and across the pool.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Spa beside the pool",
+          "category": "Spa · Glass tile · Fire bowls",
+          "description": "Blue glass tile covers the spa spillover.",
+          "image": "/images/portfolio-fire-bowls-stone-wall-2.webp",
+          "alt": "Raised spa with a blue glass tile spillover beside a pool, with two lit fire bowls and three sheets of falling water"
+        },
+        {
+          "title": "Fire bowl up close",
+          "category": "Fire bowl · Stone wall · Patio",
+          "description": "The view past the fire bowl to the covered patio.",
+          "image": "/images/portfolio-fire-bowls-stone-wall-3.webp",
+          "alt": "Lit fire bowl with blue fire glass on a stone pedestal beside a pool, with a covered patio and brick home behind"
+        },
+        {
+          "title": "Sky in the spa",
+          "category": "Spa · Stone coping · Falls",
+          "description": "The spa reflects the sunset before the fire bowls are lit.",
+          "image": "/images/portfolio-fire-bowls-stone-wall-4.webp",
+          "alt": "Still raised spa reflecting a pink sunset, in front of a pool with three sheets of falling water"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Picture fire bowls",
+      "titleEm": "beside your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

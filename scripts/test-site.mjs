@@ -110,6 +110,17 @@ for (const page of pages) {
   }
   // Gallery photos carry their own alt text.
   for (const block of visible.filter((b) => b._template === 'collection')) for (const photo of block.photos ?? []) assert.ok(html.includes(`alt="${escapeHtml(photo.alt || photo.description || photo.title)}"`), `Photo alt text missing on ${where}: ${photo.title}`);
+  // Linked cards are real links, one per photo, to pages that were built, and never open the lightbox.
+  const linkedSections = [...html.matchAll(/<section class="[^"]*gallery-collection--linked[\s\S]*?<\/section>/g)].map(([section]) => section);
+  const linkedBlocks = visible.filter((block) => block._template === 'collection' && block.linkCards);
+  if (page.slug === 'portfolio') assert.ok(linkedBlocks.some((block) => block.photos?.length), 'The portfolio page should have cards that open the project pages');
+  assert.equal(linkedSections.length, linkedBlocks.length, `Wrong number of linked photo collections on ${where}`);
+  for (const [i, block] of linkedBlocks.entries()) {
+    const cards = [...linkedSections[i].matchAll(/<a class="gallery-item__link" href="([^"]+)"/g)].map(([, href]) => href);
+    assert.deepEqual(cards, (block.photos ?? []).map((photo) => photo.href), `Every linked card on ${where} should link to its page`);
+    for (const href of cards) assert.ok(outputExists(href), `A card on ${where} links to ${href}, which was not built`);
+    assert.doesNotMatch(linkedSections[i], /gallery-item__open/, `Linked cards on ${where} should not open the lightbox`);
+  }
   // A page with an FAQ section shows every question and describes the same questions in its structured data.
   const faqBlocks = visible.filter((block) => block._template === 'faq');
   if (faqBlocks.length) {

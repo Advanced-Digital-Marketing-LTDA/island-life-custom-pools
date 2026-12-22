@@ -1,0 +1,81 @@
+{
+  "seoTitle": "Country Pool With Fire Bowls | Island Life Custom Pools",
+  "seoDescription": "See a custom pool among oak trees with a raised spa, a stepped spillway, two white fire bowls, and a sun shelf. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Country pool with fire bowls",
+      "title": "Country pool",
+      "italicTitle": "with fire bowls.",
+      "introduction": "Oaks and open pasture surround this pool. Two white fire bowls sit on stone pillars at the water’s edge, and a raised spa spills down a stepped wall.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-oak-setting-fire-bowls-1.webp",
+      "imageAlt": "Pool with two white fire bowls on stone pillars and a raised spa, in front of oak trees and open pasture at sunset",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Stone and water, with pasture beyond.",
+      "lede": "A low wood fence leaves the view open. The browns in the stacked stone and the veined travertine coping suit the oaks, and the white bowls stand out against them.",
+      "checklist": [
+        "Raised spa with a full-width stepped spillway",
+        "Two white fire bowls on stacked stone pillars",
+        "Water spouts below the fire bowls",
+        "Sun shelf with bubblers",
+        "Travertine coping",
+        "Color LED lights"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Spa, spouts,",
+      "titleEm": "and stonework.",
+      "intro": "Look closer at the materials and the moving water.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Stepped spa spillway",
+          "category": "Spa · Travertine · Stacked stone",
+          "description": "Water runs down the stepped wall into the pool.",
+          "image": "/images/portfolio-oak-setting-fire-bowls-2.webp",
+          "alt": "Raised spa in stacked stone and travertine, with water running down a wide stepped wall into the pool"
+        },
+        {
+          "title": "Sun shelf and spouts",
+          "category": "Pool · Sun shelf · Fire bowls",
+          "description": "Bubblers on the sun shelf, between the two fire bowls.",
+          "image": "/images/portfolio-oak-setting-fire-bowls-3.webp",
+          "alt": "Pool with two white fire bowls above water spouts and a sun shelf with bubblers, in front of a wood fence and oaks"
+        },
+        {
+          "title": "Fire bowl and spout",
+          "category": "Fire bowl · Stacked stone · Travertine",
+          "description": "A stream of water falls from the pillar below the bowl.",
+          "image": "/images/portfolio-oak-setting-fire-bowls-4.webp",
+          "alt": "White fire bowl with lava rock on a stacked stone pillar, with water falling into the pool below",
+          "position": "center 60%"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Building on",
+      "titleEm": "open land?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

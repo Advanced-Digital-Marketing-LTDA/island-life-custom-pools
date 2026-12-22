@@ -1,0 +1,47 @@
+{
+  "seoTitle": "Freeform Pool With Sunken Lounge | Island Life Custom Pools",
+  "seoDescription": "See a freeform custom pool with a round raised spa, a lit rock waterfall, bubblers, and a sunken seating area. Then request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Freeform pool and sunken lounge",
+      "title": "Freeform pool",
+      "italicTitle": "with a sunken lounge.",
+      "introduction": "This freeform pool curves around a sunken seating area, so you can sit low, close to the water. A round raised spa and a lit rock waterfall finish the shape.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-freeform-pool-sunken-lounge-1.webp",
+      "imageAlt": "Freeform pool with a round raised spa, a lit rock waterfall, bubblers, and two chairs in a sunken seating area under a red sunset",
+      "scrollLabel": "See the details",
+      "scrollHref": "#overview"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Seating set down beside the pool.",
+      "lede": "Two chairs fit in the sunken area, with the pool at your side. From there you can see the rock waterfall, the bubblers, and a sheet of water falling from the stone wall.",
+      "checklist": [
+        "Freeform pool shape",
+        "Sunken seating area beside the water",
+        "Round raised spa",
+        "Lit rock waterfall",
+        "Stone wall with a sheet of falling water",
+        "Bubblers in the shallow water"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want a sunken lounge",
+      "titleEm": "by your pool?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

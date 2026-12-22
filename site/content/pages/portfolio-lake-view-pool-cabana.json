@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Lake View Pool and Stone Cabana | Island Life Custom Pools",
+  "seoDescription": "See a lakeside custom pool with a raised stone spa, sheer descents, a travertine lounge deck, and a cabana with a fireplace. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Lake view pool and cabana",
+      "title": "Lake view pool",
+      "italicTitle": "with a stone cabana.",
+      "introduction": "This pool and raised spa look out over a lake. A stone cabana with a fireplace and TV stands at one side, and a raised travertine deck holds the loungers.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
+      "imageAlt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "A backyard that faces the water.",
+      "lede": "An open iron fence keeps the lake in view from the pool and the spa. The cabana has a stone fireplace and a TV, and the raised travertine deck has loungers and an umbrella.",
+      "checklist": [
+        "Raised stone spa with a spillway",
+        "Sheer descents from a stone wall",
+        "Stone cabana with a fireplace and outdoor TV",
+        "Raised travertine deck for loungers",
+        "Color lights in the pool and spa",
+        "Open view of the lake"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Pool, cabana,",
+      "titleEm": "and lake.",
+      "intro": "See the cabana up close and the whole yard in one photo.",
+      "linkLabel": "See custom patios",
+      "linkHref": "/custom-patios/",
+      "photos": [
+        {
+          "title": "Cabana beside the pool",
+          "category": "Cabana · Fireplace · TV",
+          "description": "The stone fireplace and TV face the pool.",
+          "image": "/images/portfolio-lake-view-pool-cabana-2.webp",
+          "alt": "Green-lit pool with water falling from a stone wall, beside a cabana with a stone fireplace and TV"
+        },
+        {
+          "title": "The whole backyard",
+          "category": "Pool · Spa · Travertine deck",
+          "description": "The raised lounge deck, pool, spa, and cabana together.",
+          "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
+          "alt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home"
+        },
+        {
+          "title": "Sunset over the lake",
+          "category": "Pool · Spa · Lake view",
+          "description": "The view from the pool deck at the end of the day.",
+          "image": "/images/portfolio-lake-view-pool-cabana-4.webp",
+          "alt": "Pool and raised spa with a travertine deck, looking out to a lake at sunset"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Have a view",
+      "titleEm": "to build around?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

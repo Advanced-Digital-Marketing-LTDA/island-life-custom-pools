@@ -34,6 +34,10 @@ const loaded: Page[] = Object.entries(pageFiles).map(([file, doc]) => {
   const anchors = new Set<string>(['top']);
   blocks.forEach((block, index) => {
     if (!blockNames.includes(block._template)) throw new Error(`${where}: section ${index + 1} has an unknown type "${block._template}".`);
+    if (block._template === 'collection' && block.linkCards && !block.hidden) {
+      const unlinked = ((block.photos ?? []) as { title?: string; href?: string }[]).find((photo) => !photo.href);
+      if (unlinked) throw new Error(`${where}: section ${index + 1} has "Cards open their page" on, but the photo "${unlinked.title ?? ''}" has no page link.`);
+    }
     const anchor = block.hidden ? '' : block.anchor || defaultAnchors[block._template];
     if (!anchor) return;
     if (anchors.has(anchor)) throw new Error(`${where}: the link name "${anchor}" is used by more than one section (section ${index + 1}). Link names must be unique on a page.`);

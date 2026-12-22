@@ -131,11 +131,12 @@ const templates = [
   ], { linkHref: '#quote' }),
   block('collection', 'Photo collection', [
     { type: 'boolean', name: 'compact', label: 'Compact row', description: 'Three photos side by side with just a title each, for a short preview on a page like the home page.' },
+    { type: 'boolean', name: 'linkCards', label: 'Cards open their page', description: 'Each card goes straight to the page it links to, instead of opening the photo full size. Give every photo a page link.' },
     str('label', 'Small heading'), ...heading(), text('intro', 'Introduction'), str('linkLabel', 'Link label (end of the introduction)'), href('linkHref', 'Link'),
     items('photos', 'Gallery items', 'title', [
       str('title', 'Title'), str('category', 'Tags'), text('description', 'Caption', 'Shown under the title. Also the photo\'s alt text when "Alt text" is empty.'),
       text('alt', 'Alt text', 'What the photo shows, for people who cannot see it. Describe only what is in the picture.'), image('image', 'Photo'),
-      str('href', 'Page this photo links to (optional)', 'For example "/custom-pools/".'), str('linkLabel', 'Link label', 'For example "See custom pools". Shown under the caption when there is a link.'),
+      str('href', 'Page this photo links to', 'For example "/custom-pools/". Required when "Cards open their page" is on, otherwise optional.'), str('linkLabel', 'Link label', 'For example "See custom pools". Shown under the caption in the full-size photo viewer when there is a link. Not used when "Cards open their page" is on.'),
       str('position', 'Crop focus (optional)', 'Where the crop is anchored, for example "center top" or "60% center". Defaults to the center.'),
     ]),
   ]),

@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Pool With Fire and Water Bowls | Island Life Custom Pools",
+  "seoDescription": "See a custom pool with fire and water bowls, a travertine spa with a stepped spillway, in-water loungers, and an outdoor kitchen. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Fire and water bowls",
+      "title": "Custom pool with",
+      "italicTitle": "fire and water bowls.",
+      "introduction": "Two stone pedestals stand at the edge of this pool, each with a fire bowl on top and water falling below. Across from them, a travertine spa spills down a set of narrow steps.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-fire-water-bowls-pool-1.webp",
+      "imageAlt": "Pool with two lit fire bowls on stone pedestals, a raised travertine spa, and two loungers in the water behind a brick home",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Tall trees overhead, fire at the edge.",
+      "lede": "You can see the fire bowls from the covered patio, the granite counter, and the loungers on the tanning ledge. White chairs gather around a fire pit at the other end of the deck.",
+      "checklist": [
+        "Two fire and water bowls on stacked stone pedestals",
+        "Raised travertine spa with a stepped spillway",
+        "Tanning ledge with in-water loungers",
+        "Travertine coping and deck",
+        "Outdoor kitchen with a granite counter",
+        "Covered patio with a TV and fire pit seating"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Views from the patio,",
+      "titleEm": "spa, and lawn.",
+      "intro": "See the fire bowls from each side of the yard.",
+      "linkLabel": "See outdoor kitchens",
+      "linkHref": "/outdoor-kitchens/",
+      "photos": [
+        {
+          "title": "From the granite counter",
+          "category": "Outdoor kitchen · Patio · Fire bowls",
+          "description": "The counter and patio seating look over the pool.",
+          "image": "/images/portfolio-fire-water-bowls-pool-2.webp",
+          "alt": "Granite counter and white patio chairs under a covered patio, facing a pool with two lit fire bowls"
+        },
+        {
+          "title": "Travertine spa",
+          "category": "Spa · Travertine · Fire bowls",
+          "description": "The spa, with both fire bowls lit across the pool.",
+          "image": "/images/portfolio-fire-water-bowls-pool-3.webp",
+          "alt": "Raised travertine spa in front of a pool with two lit fire bowls, white chairs, and tall trees"
+        },
+        {
+          "title": "Covered patio and fire pit",
+          "category": "Covered patio · Fire pit · Pool",
+          "description": "Seating under cover and around the fire pit.",
+          "image": "/images/portfolio-fire-water-bowls-pool-4.webp",
+          "alt": "Lit fire bowl beside a pool, with a covered patio, white chairs around a fire pit, and a brick home behind"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Want fire and water",
+      "titleEm": "in one feature?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}

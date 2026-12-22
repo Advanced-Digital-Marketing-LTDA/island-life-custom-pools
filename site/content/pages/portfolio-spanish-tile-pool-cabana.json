@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Spanish Tile Pool and Cabana | Island Life Custom Pools",
+  "seoDescription": "See a custom pool lined with patterned Spanish tile, with a raised spa, three sheer descents, a tanning ledge, and a cabana. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Spanish tile pool and cabana",
+      "title": "Spanish tile pool",
+      "italicTitle": "with a cabana.",
+      "introduction": "A band of patterned Spanish tile runs around the waterline of this pool. The raised spa sits between the tanning ledge and the wall of sheer descents, next to a covered cabana.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "/#quote",
+      "image": "/images/portfolio-spanish-tile-pool-cabana-1.webp",
+      "imageAlt": "Teal pool with a band of patterned Spanish tile, a raised spa, bubblers, and sheer descents, beside a covered cabana and turf at sunset",
+      "scrollLabel": "See more photos",
+      "scrollHref": "#photos"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "About this project",
+      "title": "Pattern at the waterline, simple lines around it.",
+      "lede": "Travertine coping and green turf keep the rest of the yard quiet, so the tile gets the attention. Stepping pavers cross the turf toward the cabana, where there is seating in the shade.",
+      "checklist": [
+        "Decorative Spanish tile at the waterline",
+        "Raised spa finished in blue tile",
+        "Three sheer descents",
+        "Tanning ledge with two bubblers",
+        "Travertine coping",
+        "Cabana, turf, and stepping pavers"
+      ],
+      "ctaLabel": "See all projects",
+      "ctaHref": "/portfolio/"
+    },
+    {
+      "_template": "collection",
+      "anchor": "photos",
+      "label": "Project photos",
+      "title": "Spanish tile",
+      "titleEm": "from every side.",
+      "intro": "See the pool lit blue, the layout from above, and the view back to the house.",
+      "linkLabel": "See how we build custom pools",
+      "linkHref": "/custom-pools/",
+      "photos": [
+        {
+          "title": "Blue lights at sunset",
+          "category": "Pool · Color lighting · Cabana",
+          "description": "The pool and spa lights set to blue and purple.",
+          "image": "/images/portfolio-spanish-tile-pool-cabana-2.webp",
+          "alt": "Blue-lit pool with patterned tile, a raised spa, and sheer descents beside a covered cabana at sunset"
+        },
+        {
+          "title": "Layout from above",
+          "category": "Pool · Spa · Drone view",
+          "description": "The spa, tanning ledge, steps, and sheer descents in one view.",
+          "image": "/images/portfolio-spanish-tile-pool-cabana-3.webp",
+          "alt": "Rectangular pool from above with a corner spa, a tanning ledge with two bubblers, turf, and a row of stepping pavers"
+        },
+        {
+          "title": "Tile along the pool wall",
+          "category": "Spanish tile · Turf · Cabana",
+          "description": "The tile band leads back to the spa and cabana.",
+          "image": "/images/portfolio-spanish-tile-pool-cabana-4.webp",
+          "alt": "Pool with patterned tile at the waterline beside a white brick home with climbing vines and a covered cabana"
+        }
+      ]
+    },
+    {
+      "_template": "callToAction",
+      "label": "Free quote",
+      "title": "Have a tile style",
+      "titleEm": "in mind?",
+      "text": "Tell us what you like about this project. A free design consult comes with your quote, and you can see your own yard in 3D before we build.",
+      "button": "Request a free quote",
+      "callLabel": "Prefer to talk?",
+      "buttonHref": "/#quote"
+    }
+  ]
+}
