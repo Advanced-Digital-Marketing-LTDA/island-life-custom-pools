@@ -5,8 +5,8 @@
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Lake view pool and cabana",
-      "title": "Lake view pool",
+      "eyebrow": "Pool and stone cabana",
+      "title": "Custom pool",
       "italicTitle": "with a stone cabana.",
       "introduction": "This pool and raised spa look out over a lake. A stone cabana with a fireplace and TV stands at one side, and a raised travertine deck holds the loungers.",
       "ctaLabel": "Request a free quote",
@@ -37,28 +37,28 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "Pool, cabana,",
-      "titleEm": "and lake.",
+      "title": "Pool, spa,",
+      "titleEm": "and cabana.",
       "intro": "See the cabana up close and the whole yard in one photo.",
       "linkLabel": "See custom patios",
       "linkHref": "/custom-patios/",
       "photos": [
         {
-          "title": "Cabana beside the pool",
+          "title": "Cabana with stone fireplace",
           "category": "Cabana · Fireplace · TV",
           "description": "The stone fireplace and TV face the pool.",
           "image": "/images/portfolio-lake-view-pool-cabana-2.webp",
           "alt": "Green-lit pool with water falling from a stone wall, beside a cabana with a stone fireplace and TV"
         },
         {
-          "title": "The whole backyard",
+          "title": "Pool, spa, cabana, and travertine deck",
           "category": "Pool · Spa · Travertine deck",
           "description": "The raised lounge deck, pool, spa, and cabana together.",
           "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
           "alt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home"
         },
         {
-          "title": "Sunset over the lake",
+          "title": "Pool, raised spa, and travertine deck",
           "category": "Pool · Spa · Lake view",
           "description": "The view from the pool deck at the end of the day.",
           "image": "/images/portfolio-lake-view-pool-cabana-4.webp",

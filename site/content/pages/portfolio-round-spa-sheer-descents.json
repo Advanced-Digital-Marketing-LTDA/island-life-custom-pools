@@ -37,28 +37,28 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "The same yard",
-      "titleEm": "after dark.",
+      "title": "Round spa, sheer descents,",
+      "titleEm": "and covered patio.",
       "intro": "See the pool and patio with the lights on, then the full layout from above.",
       "linkLabel": "See custom patios",
       "linkHref": "/custom-patios/",
       "photos": [
         {
-          "title": "Three sheets of water",
+          "title": "Round spa and sheer descents",
           "category": "Spa · Sheer descents · Stone wall",
           "description": "Water falls from the stone wall while the spa bubbles in front.",
           "image": "/images/portfolio-round-spa-sheer-descents-2.webp",
           "alt": "Bubbling round spa lit green in front of three sheets of water falling from a stacked stone wall at dusk"
         },
         {
-          "title": "Patio with string lights",
+          "title": "Covered patio and pool",
           "category": "Pool · Covered patio · Dining",
           "description": "Dining and lounge seating under cover, next to the pool.",
           "image": "/images/portfolio-round-spa-sheer-descents-3.webp",
           "alt": "Green-lit pool beside a covered patio with string lights, a dining table, and lounge seating"
         },
         {
-          "title": "Pool layout from above",
+          "title": "Pool, round spa, and tanning ledge",
           "category": "Pool · Spa · Drone view",
           "description": "The round spa, the pool, and the loungers on the tanning ledge.",
           "image": "/images/portfolio-round-spa-sheer-descents-4.webp",

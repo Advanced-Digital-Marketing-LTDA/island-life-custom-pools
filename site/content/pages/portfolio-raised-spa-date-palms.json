@@ -5,9 +5,9 @@
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Raised spa and date palms",
+      "eyebrow": "Raised spa and water wall",
       "title": "Raised spa pool",
-      "italicTitle": "with date palms.",
+      "italicTitle": "with a water wall.",
       "introduction": "We set a raised spa at the front of this pool, so water spills from one into the other. Behind them, a sheet of water drops from a dark stone wall between two date palms.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "/#quote",
@@ -37,28 +37,28 @@
       "_template": "collection",
       "anchor": "photos",
       "label": "Project photos",
-      "title": "The pool and spa,",
-      "titleEm": "from day to dusk.",
+      "title": "Pool, raised spa,",
+      "titleEm": "and covered patio.",
       "intro": "See how the same water looks with the lights off and on.",
       "linkLabel": "See how we build custom pools",
       "linkHref": "/custom-pools/",
       "photos": [
         {
-          "title": "Still water under pink clouds",
+          "title": "Pool and raised spa",
           "category": "Pool · Spa · Palms",
           "description": "The pool and raised spa before the lights come on, with the palms reflected in the water.",
           "image": "/images/portfolio-raised-spa-date-palms-2.webp",
           "alt": "Raised spa and pool with still water reflecting two palms and pink clouds, in front of a dark stone wall"
         },
         {
-          "title": "Green lights in the pool",
+          "title": "Pool and spa with color lighting",
           "category": "Pool · Spa · Color lighting",
           "description": "The pool lights set to green behind the purple spa.",
           "image": "/images/portfolio-raised-spa-date-palms-3.webp",
           "alt": "Purple-lit raised spa in front of a pool with green lights at dusk, with two palms behind a dark stone wall"
         },
         {
-          "title": "Beside the covered patio",
+          "title": "Pool, raised spa, and covered patio",
           "category": "Pool · Spa · Covered patio",
           "description": "The covered patio sits a few steps from the spa.",
           "image": "/images/portfolio-raised-spa-date-palms-4.webp",

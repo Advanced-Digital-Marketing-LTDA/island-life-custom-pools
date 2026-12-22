@@ -98,6 +98,41 @@
       "detailsLinkHref": "/financing/"
     },
     {
+      "_template": "collection",
+      "compact": true,
+      "linkCards": true,
+      "anchor": "portfolio",
+      "label": "Portfolio",
+      "title": "Backyards",
+      "titleEm": "we have built.",
+      "intro": "See the pools, spas, cabanas, and outdoor kitchens in our finished projects.",
+      "linkLabel": "See all projects",
+      "linkHref": "/portfolio/",
+      "photos": [
+        {
+          "title": "Pool and stone cabana",
+          "category": "Pool · Raised spa · Cabana",
+          "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
+          "alt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
+          "href": "/portfolio-lake-view-pool-cabana/"
+        },
+        {
+          "title": "Rock grotto and waterslide",
+          "category": "Pool · Grotto · Waterslide",
+          "image": "/images/portfolio-rock-grotto-waterslide-1.webp",
+          "alt": "Purple-lit freeform pool edged with boulders, with a rock grotto, a waterslide, a waterfall, and two fire bowls at night",
+          "href": "/portfolio-rock-grotto-waterslide/"
+        },
+        {
+          "title": "Cabana and outdoor kitchen",
+          "category": "Pool · Cabana · Outdoor kitchen",
+          "image": "/images/portfolio-cabana-outdoor-kitchen-pool-1.webp",
+          "alt": "Pool and raised tiled spa in front of a lit cabana with a built-in grill, a stone fireplace, and a TV at dusk",
+          "href": "/portfolio-cabana-outdoor-kitchen-pool/"
+        }
+      ]
+    },
+    {
       "_template": "feature",
       "image": "/images/landing-58k-lounge.webp",
       "imageAlt": "Lounge chairs on a stone deck beside a pool, with a brick house behind",
