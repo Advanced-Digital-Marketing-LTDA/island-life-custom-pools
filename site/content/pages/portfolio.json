@@ -11,8 +11,8 @@
       "introduction": "Step into backyards we have built, one project at a time. Each page shows you the photos and lists what went into the pool, spa, and patio.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "/#quote",
-      "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
-      "imageAlt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
+      "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
+      "imageAlt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
       "scrollLabel": "See the projects",
       "scrollHref": "#projects"
     },
@@ -30,8 +30,8 @@
         {
           "title": "Pool and stone cabana",
           "category": "Pool · Raised spa · Cabana",
-          "image": "/images/portfolio-lake-view-pool-cabana-1.webp",
-          "alt": "Purple-lit raised stone spa and blue pool at sunset, with loungers, an umbrella, and a lake behind an iron fence",
+          "image": "/images/portfolio-lake-view-pool-cabana-3.webp",
+          "alt": "Backyard with a raised travertine deck, loungers and an umbrella, a pool, a spa, and a cabana behind a brick home",
           "href": "/portfolio-lake-view-pool-cabana/"
         },
         {
