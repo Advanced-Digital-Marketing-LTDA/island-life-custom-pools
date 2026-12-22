@@ -1,0 +1,145 @@
+{
+  "seoTitle": "Pool Builders in Conroe, TX | Island Life Custom Pools",
+  "seoDescription": "Owner-led pool builders in Conroe, TX. Custom gunite pools from $58,000, a 3D design before we dig, and guidance through City of Conroe permits. Get a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Pool builders in Conroe",
+      "title": "Pool builders",
+      "italicTitle": "in Conroe, TX",
+      "introduction": "Custom gunite pools start at $58,000, and you see yours in a 3D design before we dig. Island Life Custom Pools builds pools, spas, patios and outdoor kitchens for homes in Conroe. We’re owner-led pool builders based in Tomball.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "#quote",
+      "image": "/images/pool-pavilion-logo-dusk.webp",
+      "imageAlt": "Backyard pool lit blue at dusk with a stone pavilion and fireplace, a TV showing the Island Life logo, and a patio dining set",
+      "scrollLabel": "",
+      "scrollHref": ""
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Pool permits and inspections in Conroe, TX",
+          "lines": [
+            "Inside Conroe city limits, the city’s Building Inspections and Permits Department issues pool permits through its online OpenGov portal. The city’s pool checklist (updated Oct 16, 2026) lists these inspections:",
+            "- Stakeout of the pool outline before digging",
+            "- Steel, before gunite",
+            "- Deck steel, before the deck pour (skipped when the deck is pavers)",
+            "- Final, which checks the alarm inside the house and the pool equipment",
+            "- Plumbing: underground, backflow, and gas test and final",
+            "- Electrical: underground, bonding ring, and final"
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "overview",
+      "anchor": "cost",
+      "label": "",
+      "title": "What a pool costs in Conroe",
+      "lede": "Custom gunite pools start at $58,000 with our pool package, which takes about 5 to 6 weeks to build. The package includes:",
+      "checklist": [
+        "A 30' x 15' gunite pool",
+        "Mini pebble finish",
+        "Travertine coping",
+        "LED lighting",
+        "Automation",
+        "400 sq ft of decking"
+      ],
+      "ctaLabel": "See the $58,000 pool package",
+      "ctaHref": "/58k-pool-package/"
+    },
+    {
+      "_template": "feature",
+      "image": "/images/cedar-cabana-kitchen.webp",
+      "imageAlt": "Stone outdoor bar with a raised counter, a stainless refrigerator, and drawers under a cedar-framed patio cover, with the pool and lawn beyond.",
+      "eyebrow": "",
+      "title": "Financing for your Conroe pool",
+      "text": "Your final price depends on size, shape, features and the rest of the backyard. We offer financing to qualified buyers. Use our payment estimator to see a monthly number before you call.",
+      "linkLabel": "See financing options",
+      "linkHref": "/financing/"
+    },
+    {
+      "_template": "process",
+      "anchor": "process",
+      "label": "Our process",
+      "title": "How a Conroe pool build works",
+      "titleEm": "",
+      "intro": "",
+      "cta": "See the build, step by step",
+      "ctaHref": "/custom-pools/#process",
+      "layout": "list",
+      "steps": [
+        {
+          "title": "Design consult",
+          "description": "Free design consult at your home."
+        },
+        {
+          "title": "3D design",
+          "description": "3D design of your pool and backyard."
+        },
+        {
+          "title": "Permitting",
+          "description": "Permitting with the City of Conroe (or your county) and your HOA."
+        },
+        {
+          "title": "Build",
+          "description": "Build, with weekly updates from the owner and crew lead."
+        },
+        {
+          "title": "Walkthrough",
+          "description": "Equipment walkthrough when we finish."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "label": "Conroe pool questions",
+      "title": "Questions about building a pool in Conroe, TX",
+      "titleEm": "",
+      "questions": [
+        {
+          "question": "Do I need a permit to build a pool in Conroe, TX?",
+          "answer": "Yes. Inside city limits, the City of Conroe requires a building permit for every pool. Applications go through the city’s OpenGov portal, and we guide you through permitting."
+        },
+        {
+          "question": "What inspections does Conroe require for a pool?",
+          "answer": "The city checks the stakeout, the steel before gunite, the deck steel before a concrete pour, and a final that checks the alarm inside the house and the equipment. Plumbing and electrical, including the bonding ring, get their own inspections."
+        },
+        {
+          "question": "Is the $58,000 pool package available in Conroe?",
+          "answer": "Yes. Conroe is in our service area. You get a 30' x 15' gunite pool, mini pebble finish, travertine coping, LED lighting, automation and 400 sq ft of decking.",
+          "linkLabel": "See financing options",
+          "linkHref": "/financing/"
+        },
+        {
+          "question": "How long does it take to build a pool in Conroe?",
+          "answer": "Our $58,000 package takes about 5 to 6 weeks to build. Larger custom pools take longer, and we talk through timing at your free design consult."
+        },
+        {
+          "question": "Can I see my Conroe pool before it’s built?",
+          "answer": "Yes. Your free design consult leads to a 3D model of your pool and backyard, so you can make changes before we dig.",
+          "linkLabel": "See the 3D design software in action",
+          "linkHref": "/gallery/#3d-design"
+        }
+      ],
+      "cta": "Request a free quote",
+      "ctaHref": "#quote"
+    },
+    {
+      "_template": "callToAction",
+      "label": "",
+      "title": "Request a free quote",
+      "titleEm": "for your Conroe pool",
+      "text": "Tell us what you’re picturing for your Conroe backyard. Every quote comes with a free design consult.",
+      "button": "Request a free quote",
+      "buttonHref": "#quote",
+      "callLabel": "Prefer to talk?"
+    },
+    {
+      "_template": "quoteForm",
+      "anchor": "quote"
+    }
+  ]
+}
