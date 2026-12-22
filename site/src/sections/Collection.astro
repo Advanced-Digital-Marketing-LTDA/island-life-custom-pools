@@ -44,7 +44,7 @@ const sizes = compact ? '(min-width: 768px) 33vw, 100vw' : '(min-width: 1024px) 
               </div>
               <figcaption>
                 {item.category && !compact && <p class="gallery-item__category">{item.category}</p>}
-                <h3>{linkCards && item.href ? <a class="gallery-item__link" href={item.href}>{item.title}</a> : item.title}</h3>
+                <h3>{linkCards ? <a class="gallery-item__link" href={item.href}>{item.title}</a> : item.title}</h3>
               </figcaption>
             </figure>
           </li>

@@ -113,6 +113,7 @@ for (const page of pages) {
   // Linked cards are real links, one per photo, to pages that were built, and never open the lightbox.
   const linkedSections = [...html.matchAll(/<section class="[^"]*gallery-collection--linked[\s\S]*?<\/section>/g)].map(([section]) => section);
   const linkedBlocks = visible.filter((block) => block._template === 'collection' && block.linkCards);
+  if (page.slug === 'portfolio') assert.ok(linkedBlocks.some((block) => block.photos?.length), 'The portfolio page should have cards that open the project pages');
   assert.equal(linkedSections.length, linkedBlocks.length, `Wrong number of linked photo collections on ${where}`);
   for (const [i, block] of linkedBlocks.entries()) {
     const cards = [...linkedSections[i].matchAll(/<a class="gallery-item__link" href="([^"]+)"/g)].map(([, href]) => href);
