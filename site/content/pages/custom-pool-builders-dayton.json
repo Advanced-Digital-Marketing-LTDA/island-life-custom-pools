@@ -1,0 +1,116 @@
+{
+  "seoTitle": "Pool Builders in Dayton, TX | Island Life Custom Pools",
+  "seoDescription": "Owner-led pool builders serving Dayton, TX. Custom gunite pools from $58,000, designed in 3D before we dig. Request a free quote.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Pool builders in Dayton",
+      "title": "Pool builders",
+      "italicTitle": "in Dayton, TX",
+      "introduction": "Custom gunite pools start at $58,000, and you see yours in 3D before we dig. Island Life Custom Pools builds pools, spas, patios and outdoor kitchens for homes in and around Dayton, TX. We’re owner-led pool builders based in Tomball.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "#quote",
+      "image": "/images/portfolio-travertine-fire-pit-pool-1.webp",
+      "imageAlt": "Pool, raised spa, and covered patio",
+      "scrollLabel": "",
+      "scrollHref": ""
+    },
+    {
+      "_template": "overview",
+      "anchor": "cost",
+      "label": "",
+      "title": "What a pool costs in Dayton",
+      "lede": "Custom gunite pools start at $58,000 with our pool package, which takes about 5 to 6 weeks to build. The package includes:",
+      "checklist": [
+        "A 30' x 15' gunite pool",
+        "Mini pebble finish",
+        "Travertine coping",
+        "LED lighting",
+        "Automation",
+        "400 sq ft of decking"
+      ],
+      "ctaLabel": "See the $58,000 pool package",
+      "ctaHref": "/58k-pool-package/"
+    },
+    {
+      "_template": "feature",
+      "image": "/images/portfolio-cabana-outdoor-kitchen-pool-1.webp",
+      "imageAlt": "Pool, raised spa, and cabana",
+      "eyebrow": "",
+      "title": "Financing for your Dayton pool",
+      "text": "Your final price depends on size, shape, features and the rest of the backyard. We offer financing to qualified buyers. Use our payment estimator to see a monthly number before you call.",
+      "linkLabel": "See financing options",
+      "linkHref": "/financing/"
+    },
+    {
+      "_template": "process",
+      "anchor": "process",
+      "label": "Our process",
+      "title": "How a Dayton pool build works",
+      "titleEm": "",
+      "intro": "",
+      "cta": "See the build, step by step",
+      "ctaHref": "/custom-pools/#process",
+      "layout": "list",
+      "steps": [
+        {
+          "title": "Design consult",
+          "description": "Free design consult at your home."
+        },
+        {
+          "title": "3D design",
+          "description": "3D design of your pool and backyard."
+        },
+        {
+          "title": "Build",
+          "description": "Build, with weekly updates from the owner and crew lead."
+        },
+        {
+          "title": "Walkthrough",
+          "description": "Equipment walkthrough when we finish."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "label": "Dayton pool questions",
+      "title": "Questions about building a pool in Dayton, TX",
+      "titleEm": "",
+      "questions": [
+        {
+          "question": "Is the $58,000 pool package available in Dayton?",
+          "answer": "Yes. You get a 30' x 15' gunite pool, mini pebble finish, travertine coping, LED lighting, automation and 400 sq ft of decking.",
+          "linkLabel": "See financing options",
+          "linkHref": "/financing/"
+        },
+        {
+          "question": "How long does it take to build a pool in Dayton?",
+          "answer": "Our $58,000 package takes about 5 to 6 weeks to build. Larger custom pools take longer, and we talk through timing at your free design consult."
+        },
+        {
+          "question": "Can I see my Dayton pool before it’s built?",
+          "answer": "Yes. Your free design consult leads to a 3D model of your pool and backyard, so you can make changes before we dig.",
+          "linkLabel": "See the 3D design software in action",
+          "linkHref": "/gallery/#3d-design"
+        }
+      ],
+      "cta": "Request a free quote",
+      "ctaHref": "#quote"
+    },
+    {
+      "_template": "callToAction",
+      "label": "",
+      "title": "Request a free quote",
+      "titleEm": "for your Dayton pool",
+      "text": "Tell us about your Dayton backyard, and we’ll set up a free design consult.",
+      "button": "Request a free quote",
+      "buttonHref": "#quote",
+      "callLabel": "Prefer to talk?"
+    },
+    {
+      "_template": "quoteForm",
+      "anchor": "quote"
+    }
+  ]
+}
