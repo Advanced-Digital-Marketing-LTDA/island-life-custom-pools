@@ -17,7 +17,7 @@ const quoteHref = hasQuote ? '#quote' : `${homePrefix}#quote`;
 // The menu item for the service areas page gets the cities that have their own page as a submenu,
 // taken from Site settings (the same list as the footer), so a new city page shows up here with no extra step.
 const cityPages = settings.footer.areas.filter((area) => area.href).map((area) => ({ label: area.name, target: area.href as string }));
-const hasCities = (item: { href: string }) => cityPages.length > 0 && item.href === '/service-areas/';
+const hasCities = (item: { href: string }) => cityPages.length > 0 && item.href.replace(/\/$/, '') === '/service-areas';
 const isCurrent = (target: string) => pathname === (target.replace(/\/$/, '') || '/');
 ---
 <header class:list={['site-header', { 'site-header--solid': solid }]}>
