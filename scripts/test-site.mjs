@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { once } from 'node:events';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 
 // Checks the built site (run `npm run build` in site/ first). Expectations come from the page documents in
@@ -19,7 +21,7 @@ const pagesCollection = lock.schema.collections.find((collection) => collection.
 const templates = pagesCollection.fields.find((field) => field.name === 'blocks').templates.map((template) => template.name);
 assert.deepEqual([...templates].sort(), [...blockNames].sort(), 'Tina section types and the renderer differ (rebuild tina-lock.json: npx tinacms build --local --skip-cloud-checks)');
 
-const pages = readdirSync(new URL('content/pages/', site)).filter((f) => f.endsWith('.json')).map((f) => {
+const pages = readdirSync(new URL('content/pages/', site), { recursive: true }).filter((f) => f.endsWith('.json')).map((f) => {
   const slug = f.slice(0, -5);
   return { slug, path: slug === 'home' ? '' : slug, ...json(`content/pages/${f}`) };
 });
@@ -176,7 +178,7 @@ assert.equal([...blogIndex.matchAll(/class="blog-card"/g)].length, postSlugs.len
 // Old addresses go to pages that exist.
 for (const [from, to] of Object.entries(redirects)) assert.ok(outputExists(to), `${from} redirects to ${to}, which is not built`);
 // The Central Houston page moved to the inside-the-Loop page.
-assert.equal(redirects['/custom-pool-builders-central-houston'], '/custom-pool-builders-inside-the-loop/', 'The old Central Houston address should redirect to the inside-the-Loop page');
+assert.equal(redirects['/custom-pool-builders-central-houston'], '/service-areas/custom-pool-builders-inside-the-loop/', 'The old Central Houston address should redirect to the inside-the-Loop page');
 
 // Both menus only link to pages that exist, and the current page marks itself.
 const navTargets = [...settings.nav, ...settings.footer.nav].map((item) => item.href).filter((href) => href.startsWith('/') && !href.startsWith('/#'));
@@ -246,8 +248,8 @@ const heroTrust = (pages.find((page) => page.slug === 'home').blocks.find((block
 for (const item of heroTrust) assert.ok(front.includes(escapeHtml(item.text)), `The hero trust bar is missing: ${item.text}`);
 assert.match(front, /id="mobile-menu"[^>]*aria-hidden="true"[^>]*inert/);
 
-// The list of cities is on the home page only.
-for (const page of pages.filter((item) => item.slug !== 'home')) assert.ok(!(page.blocks ?? []).some((block) => block._template === 'areas'), `/${page.path} should not carry the service areas band`);
+// The list of cities is on the home page and the service areas page only.
+for (const page of pages.filter((item) => !['home', 'service-areas'].includes(item.slug))) assert.ok(!(page.blocks ?? []).some((block) => block._template === 'areas'), `/${page.path} should not carry the service areas band`);
 
 // The home page puts the calculator and the quote form side by side under the hero, then the warranties, and ends with the
 // service areas. The gallery, 3D design and FAQ sections live on their own pages; the home page only links to portfolio projects.
@@ -269,6 +271,28 @@ if (gallery) {
   const html = pageHtml('gallery');
   assert.ok(html.includes(`href="${settings.phoneHref}"`), 'Gallery call to action should offer the phone number');
   assert.match(html, /href="\/#quote"/, 'Gallery call to action should reach the home page quote form');
+}
+
+// The city pages moved from the root to /service-areas/. On the running server each old address, with and without the final slash,
+// answers with one permanent redirect straight to a page that opens.
+const cityMoves = [
+  ...['baytown', 'bellville', 'conroe', 'cypress', 'dayton', 'houston', 'inside-the-loop', 'jersey-village', 'katy', 'magnolia', 'spring', 'tomball', 'woodlands'].map((city) => [city, city]),
+  ['central-houston', 'inside-the-loop'],
+];
+const port = 4399;
+const server = spawn(process.execPath, ['server.mjs'], { cwd: site, env: { ...process.env, HOST: '127.0.0.1', PORT: String(port) }, stdio: ['ignore', 'pipe', 'inherit'] });
+try {
+  await Promise.race([once(server.stdout, 'data'), once(server, 'exit').then(([code]) => { throw new Error(`The site server stopped with code ${code}`); })]);
+  for (const [from, to] of cityMoves) for (const slash of ['', '/']) {
+    const old = `/custom-pool-builders-${from}${slash}`;
+    const target = `/service-areas/custom-pool-builders-${to}/`;
+    const moved = await fetch(`http://127.0.0.1:${port}${old}`, { redirect: 'manual' });
+    assert.equal(moved.status, 301, `${old} should redirect permanently`);
+    assert.equal(moved.headers.get('location'), target, `${old} should redirect to ${target}`);
+    assert.equal((await fetch(`http://127.0.0.1:${port}${target}`, { redirect: 'manual' })).status, 200, `${target} should open`);
+  }
+} finally {
+  server.kill();
 }
 
 console.log('site checks passed');

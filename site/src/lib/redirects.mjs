@@ -6,11 +6,15 @@ const oldPosts = [
   'dive-in-prepared-5-essential-considerations-before-installing-a-pool',
   'making-a-splash-in-real-estate-how-a-pool-can-increase-your-property-value',
 ];
+// The city pages lived at the root of the site before they moved under /service-areas/.
+const cityPages = ['baytown', 'bellville', 'conroe', 'cypress', 'dayton', 'houston', 'inside-the-loop', 'jersey-village', 'katy', 'magnolia', 'spring', 'tomball', 'woodlands']
+  .map((city) => `custom-pool-builders-${city}`);
 export const redirects = {
   ...Object.fromEntries(oldPosts.map((slug) => [`/${slug}`, `/blog/${slug}/`])),
+  ...Object.fromEntries(cityPages.map((slug) => [`/${slug}`, `/service-areas/${slug}/`])),
   '/category/blog': '/blog/',
   // The Central Houston page became the inside-the-Loop page.
-  '/custom-pool-builders-central-houston': '/custom-pool-builders-inside-the-loop/',
+  '/custom-pool-builders-central-houston': '/service-areas/custom-pool-builders-inside-the-loop/',
   // The old WordPress author page (a Hostinger preview name) is not worth a page of its own: the posts are in the blog.
   '/author/lightslategray-oryx-550081-hostingersite-com': '/blog/',
 };

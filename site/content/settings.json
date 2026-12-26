@@ -51,7 +51,7 @@
     },
     {
       "label": "Service areas",
-      "href": "/#areas"
+      "href": "/service-areas/"
     },
     {
       "label": "Blog",
@@ -102,7 +102,7 @@
       },
       {
         "label": "Service areas",
-        "href": "/#areas"
+        "href": "/service-areas/"
       },
       {
         "label": "Hayward equipment",
@@ -126,56 +126,56 @@
     "areas": [
       {
         "name": "Tomball",
-        "href": "/custom-pool-builders-tomball/"
+        "href": "/service-areas/custom-pool-builders-tomball/"
       },
       {
         "name": "Cypress",
-        "href": "/custom-pool-builders-cypress/"
+        "href": "/service-areas/custom-pool-builders-cypress/"
       },
       {
         "name": "The Woodlands",
-        "href": "/custom-pool-builders-woodlands/"
+        "href": "/service-areas/custom-pool-builders-woodlands/"
       },
       {
         "name": "Houston",
-        "href": "/custom-pool-builders-houston/"
+        "href": "/service-areas/custom-pool-builders-houston/"
       },
       {
         "name": "Katy",
-        "href": "/custom-pool-builders-katy/"
+        "href": "/service-areas/custom-pool-builders-katy/"
       },
       {
         "name": "Spring",
-        "href": "/custom-pool-builders-spring/"
+        "href": "/service-areas/custom-pool-builders-spring/"
       },
       {
         "name": "Magnolia",
-        "href": "/custom-pool-builders-magnolia/"
+        "href": "/service-areas/custom-pool-builders-magnolia/"
       },
       {
         "name": "Jersey Village",
-        "href": "/custom-pool-builders-jersey-village/"
+        "href": "/service-areas/custom-pool-builders-jersey-village/"
       },
       {
         "name": "Baytown",
-        "href": "/custom-pool-builders-baytown/"
+        "href": "/service-areas/custom-pool-builders-baytown/"
       },
       {
         "name": "Bellville",
-        "href": "/custom-pool-builders-bellville/"
+        "href": "/service-areas/custom-pool-builders-bellville/"
       },
       {
         "name": "Inside the Loop",
         "city": "Houston",
-        "href": "/custom-pool-builders-inside-the-loop/"
+        "href": "/service-areas/custom-pool-builders-inside-the-loop/"
       },
       {
         "name": "Conroe",
-        "href": "/custom-pool-builders-conroe/"
+        "href": "/service-areas/custom-pool-builders-conroe/"
       },
       {
         "name": "Dayton",
-        "href": "/custom-pool-builders-dayton/"
+        "href": "/service-areas/custom-pool-builders-dayton/"
       },
       {
         "name": "Cleveland"

@@ -11,7 +11,7 @@ const { label = '', title = '', lede = '', checklist = [], ctaLabel = '', ctaHre
       <h2 id={headingId}>{title}</h2>
     </div>
     <div class="inner-overview__content">
-      <p class="inner-overview__lede">{lede}</p>
+      {lede && <p class="inner-overview__lede">{lede}</p>}
       {checklist.length > 0 && (
         <ul class="inner-considerations">
           {checklist.map((item) => (

@@ -1,0 +1,42 @@
+{
+  "seoTitle": "Pool Builder Service Areas in Greater Houston | Island Life",
+  "seoDescription": "Island Life Custom Pools builds pools, patios and outdoor kitchens across Greater Houston. Find your city and request a free quote with a design consult.",
+  "blocks": [
+    {
+      "_template": "pageHero",
+      "homeLabel": "Home",
+      "eyebrow": "Service areas",
+      "title": "Our service areas",
+      "italicTitle": "in Greater Houston",
+      "introduction": "Island Life Custom Pools is an owner-led pool builder based in Tomball. We design and build custom pools, patios and outdoor kitchens throughout the Greater Houston area. Choose your city to see its page, or request a free quote.",
+      "ctaLabel": "Request a free quote",
+      "ctaHref": "#quote",
+      "image": "/images/gallery-patio-dining.webp",
+      "imageAlt": "Covered patio, pool, and raised spa",
+      "scrollLabel": "",
+      "scrollHref": ""
+    },
+    {
+      "_template": "areas",
+      "anchor": "areas"
+    },
+    {
+      "_template": "overview",
+      "anchor": "overview",
+      "label": "",
+      "title": "What you get with your project",
+      "lede": "",
+      "checklist": [
+        "A free design consult with your quote",
+        "A 3D design of your pool and backyard before we build",
+        "Lifetime warranty on gunite, 15 years on plaster and 3 years on craftsmanship"
+      ],
+      "ctaLabel": "See the build, step by step",
+      "ctaHref": "/custom-pools/#process"
+    },
+    {
+      "_template": "quoteForm",
+      "anchor": "quote"
+    }
+  ]
+}

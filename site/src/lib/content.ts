@@ -19,16 +19,17 @@ export const settings = withAssetUrls({
 });
 export const blog = { ...rawBlog, author: rawBlog.author ?? ({} as Partial<typeof rawBlog.author>) };
 
-// Every page is a document in content/pages: its file name is its URL ("home" is the front page) and its
+// Every page is a document in content/pages: its file name is its URL ("home" is the front page; a file in a folder
+// is a page under the page of that name, such as service-areas/custom-pool-builders-katy) and its
 // blocks are the sections, in order. Anything an editor could get wrong fails the build with a clear message
 // instead of publishing a broken page.
 export interface Page { slug: string; seoTitle: string; seoDescription: string; noindex: boolean; blocks: Block[] }
 const reserved = new Set(['404', 'api', 'healthz', 'build.json', ...Object.keys(redirects).map((path) => path.slice(1))]);
-const pageFiles = import.meta.glob<{ seoTitle?: string; seoDescription?: string; noindex?: boolean; blocks?: Block[] }>('../../content/pages/*.json', { eager: true, import: 'default' });
+const pageFiles = import.meta.glob<{ seoTitle?: string; seoDescription?: string; noindex?: boolean; blocks?: Block[] }>('../../content/pages/**/*.json', { eager: true, import: 'default' });
 const loaded: Page[] = Object.entries(pageFiles).map(([file, doc]) => {
-  const name = file.split('/').pop()!.replace(/\.json$/, '');
+  const name = file.replace('../../content/pages/', '').replace(/\.json$/, '');
   const where = `content/pages/${name}.json`;
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(name)) throw new Error(`${where}: page file names use lowercase letters, numbers and single dashes.`);
+  if (!name.split('/').every((part) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(part))) throw new Error(`${where}: page file names use lowercase letters, numbers and single dashes.`);
   if (reserved.has(name)) throw new Error(`${where}: "${name}" is reserved for the site (an API route, an old URL redirect or the 404 page).`);
   const blocks = doc.blocks ?? [];
   const anchors = new Set<string>(['top']);
@@ -48,6 +49,12 @@ const loaded: Page[] = Object.entries(pageFiles).map(([file, doc]) => {
 // Tina lets an editor delete any page, so make sure the front page cannot quietly disappear from a published build.
 if (!loaded.some((page) => page.slug === '')) {
   throw new Error('content/pages/home.json is missing: the page named "home" is the front page, and the site cannot be built without it. Restore it (in Tina, or from Git history) and build again.');
+}
+// A page in a folder sits under the page of that name, which its breadcrumbs link to.
+export const parentSlug = (slug: string) => slug.split('/').slice(0, -1).join('/');
+for (const { slug } of loaded) {
+  const parent = parentSlug(slug);
+  if (parent && !loaded.some((page) => page.slug === parent)) throw new Error(`content/pages/${parent}.json is missing: content/pages/${slug}.json is a page under it.`);
 }
 export const pages: Page[] = loaded;
 
