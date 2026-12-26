@@ -24,7 +24,7 @@ The company models the pool and outdoor space in 3D so the homeowner sees the de
 
 ## Operating Context
 
-Free design consult, then 3D design, excavation, structure, start-up. Hours Mon–Fri 8am–7pm, Sat 8am–12pm, Sunday closed. Phones: (832) 304-4092 and (281) 305-8711, both active. Discount for military, first responders, and teachers. Financing through partners. The old site's pages are recreated at the same addresses (see `README.md`): the three service pages, one pool-builders page per served city, Hayward equipment, gallery, blog, financing, about, contact, thank-you and the privacy policy.
+Free design consult, then 3D design, excavation, structure, start-up. Hours Mon–Fri 8am–7pm, Sat 8am–12pm, Sunday closed. Phones: (832) 304-4092 and (281) 305-8711, both active. Discount for military, first responders, and teachers. Financing through partners. The old site's pages are recreated at the same addresses (see `README.md`): the three service pages, one pool-builders page per served city (now under `/service-areas/`, with redirects), Hayward equipment, gallery, blog, financing, about, contact, thank-you and the privacy policy.
 
 ## Capabilities and Constraints
 

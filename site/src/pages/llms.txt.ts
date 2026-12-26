@@ -14,7 +14,7 @@ export const GET: APIRoute = ({ site }) => {
   const listed = pages.filter((page) => !page.noindex);
   const home = pages.find((page) => page.slug === '');
   if (!home?.seoDescription) throw new Error('content/pages/home.json needs an SEO description: llms.txt uses it as the site summary.');
-  const isArea = (slug: string) => slug.startsWith('custom-pool-builders-');
+  const isArea = (slug: string) => slug.startsWith('service-areas/');
   const isOptional = (slug: string) => slug === 'gdpr-privacy-policy';
   const pageEntry = (page: (typeof pages)[number]) => entry(page.slug ? name(page.seoTitle) || page.slug : 'Home', page.slug ? `/${page.slug}/` : '/', page.seoDescription);
   const { street, city, region, postalCode } = settings.address;
