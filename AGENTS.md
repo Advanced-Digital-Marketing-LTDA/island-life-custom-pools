@@ -23,6 +23,10 @@ node scripts/test-toolkit.mjs
 
 For Docker or serving changes, also build the image and check the home page, assets, 404, health endpoint and build marker. Keep private values out of client settings and template defaults. Honor the user's authorization for publication and server changes.
 
+## Tests
+
+Test core mechanics, not scenarios. Test each mechanic in isolation with invariants (rules that always hold) and metamorphic properties (change one input, check the direction of the result) over generated inputs. Never assert on one named scenario, date, seed or exact outcome. Every test must fail when its mechanic is broken.
+
 ## License
 
 The `LICENSE` file (PolyForm Shield 1.0.0) is the only license. There is no commercial license, reseller or other deal, so do not add commercial licensing text or contact details.
