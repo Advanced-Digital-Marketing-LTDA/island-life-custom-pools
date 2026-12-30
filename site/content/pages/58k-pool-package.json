@@ -1,6 +1,6 @@
 {
-  "seoTitle": "$58,000 Custom Gunite Pool Package in Houston | Island Life Custom Pools",
-  "seoDescription": "A custom gunite pool package starting at $58,000: 30' x 15' pool, mini pebble finish, travertine coping, LED lighting and more. About 5–6 weeks. Request a free consultation.",
+  "seoTitle": "$58,000 Gunite Pool Package in Houston | Island Life",
+  "seoDescription": "Custom gunite pool packages from $58,000: a 30' x 15' pool, mini pebble finish, travertine coping and LED lighting in about 5–6 weeks. Request a free quote.",
   "blocks": [
     {
       "_template": "pageHero",
@@ -81,6 +81,46 @@
           "name": "Jasmine H.",
           "detail": "Pool · Spa · Fire pit",
           "quote": "Tim and Jose were in constant communication with us with a weekly calendar to keep us updated every step of the way."
+        }
+      ],
+      "cta": "Request a free quote",
+      "ctaHref": "#quote"
+    },
+    {
+      "_template": "faq",
+      "label": "Package questions",
+      "title": "Before you choose",
+      "titleEm": "the $58,000 package.",
+      "questions": [
+        {
+          "question": "How big is the pool in the $58,000 package?",
+          "answer": "The pool is 30' x 15', with built-in entry steps and a relaxation bench. The package also includes 400 sq. ft. of concrete decking with a spray deck finish."
+        },
+        {
+          "question": "What equipment is included?",
+          "answer": "The package includes a variable-speed pump, pool automation, multi-color LED lighting, an automatic water level system, and complete filtration and chlorination equipment. We walk you through all of it when the pool is ready."
+        },
+        {
+          "question": "How long does the pool take to build?",
+          "answer": "About 5–6 weeks to complete.",
+          "linkLabel": "See the build, step by step",
+          "linkHref": "/custom-pools/#process"
+        },
+        {
+          "question": "Can I change the design or add to it?",
+          "answer": "Yes. Packages start at $58,000 and have customization options. Tell us what you want to add, such as a spa, a patio cover, or an outdoor kitchen, and we will quote it with the pool.",
+          "linkLabel": "See finished projects",
+          "linkHref": "/portfolio/"
+        },
+        {
+          "question": "What warranty comes with the pool?",
+          "answer": "The gunite carries a lifetime warranty. Plaster is covered for 15 years and craftsmanship for 3 years."
+        },
+        {
+          "question": "Can I finance the package?",
+          "answer": "Yes. Flexible financing is available for qualified buyers through third-party lenders. The calculator on this page starts at $58,000, so you can see an estimated monthly payment.",
+          "linkLabel": "See our financing partners",
+          "linkHref": "/financing/"
         }
       ],
       "cta": "Request a free quote",

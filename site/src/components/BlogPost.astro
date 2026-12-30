@@ -5,21 +5,27 @@ import Header from './Header.astro';
 import Icon from './Icon.astro';
 import TableOfContents from './TableOfContents.astro';
 import AuthorBox from './AuthorBox.astro';
+import ArticleText from './ArticleText.astro';
 import Estimate from '../sections/Estimate.astro';
 import Footer from '../sections/Footer.astro';
 import { blog, type Post } from '../lib/content';
+import { longDate, readingMinutes } from '../lib/article';
 
 interface Props { post: Post }
 const { post } = Astro.props;
-const words = post.sections.flatMap((section) => [...section.paragraphs.map((paragraph) => paragraph.text), ...(section.bullets ?? [])]).join(' ').split(/\s+/).length;
-const readingTime = Math.max(1, Math.ceil(words / 220));
+const readingTime = readingMinutes([
+  post.excerpt, ...post.takeaways,
+  ...post.sections.flatMap((section) => [section.title, ...section.paragraphs.map((paragraph) => paragraph.text), ...(section.bullets ?? [])]),
+  ...post.questions.flatMap((item) => [item.question, item.answer]),
+]);
+const contents = [...post.sections, ...(post.questions.length ? [{ id: 'article-questions', title: blog.questionsLabel }] : [])];
 const postUrl = new URL(`/blog/${post.slug}/`, Astro.site).href;
 const business = { '@id': `${Astro.site?.href}#business` };
 const extraLd = [
   {
     '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': `${postUrl}#post`, mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
     headline: post.title, description: post.seoDescription, articleSection: post.category, image: new URL(post.image, Astro.site).href,
-    datePublished: post.date, dateModified: post.date, author: business, publisher: business,
+    datePublished: post.date, dateModified: post.updated, author: business, publisher: business,
   },
   {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -41,6 +47,7 @@ const heroImage = await lcpImage(post.image);
           <p class="article-hero__breadcrumb"><a href="/blog/"><Icon name="arrow-left" size={17} />{blog.backLabel}</a></p>
           <p class="section-label">{post.category} · {readingTime} min read</p>
           <h1>{post.title}</h1>
+          <p class="article-hero__byline">By {blog.author.name} · {blog.updatedLabel} <time datetime={post.updated.slice(0, 10)}>{longDate(post.updated)}</time></p>
         </div>
         <figure class="article-hero__visual">
           <img {...heroImage} alt={post.imageAlt} fetchpriority="high" />
@@ -48,16 +55,29 @@ const heroImage = await lcpImage(post.image);
       </header>
 
       <div class="page-shell article-layout">
-        <aside class="article-layout__aside"><TableOfContents sections={post.sections} /></aside>
+        <aside class="article-layout__aside"><TableOfContents sections={contents} /></aside>
         <div class="article-body">
+          <p class="section-label">{blog.summaryLabel}</p>
           <p class="article-body__intro">{post.excerpt}</p>
+          {post.takeaways.length > 0 && (
+            <section class="article-section article-takeaways" aria-labelledby="article-takeaways-title">
+              <h2 id="article-takeaways-title">{blog.takeawaysLabel}</h2>
+              <ul>{post.takeaways.map((takeaway) => <li>{takeaway}</li>)}</ul>
+            </section>
+          )}
           {post.sections.map((section) => (
             <section class="article-section" id={section.id} aria-labelledby={`${section.id}-title`}>
               <h2 id={`${section.id}-title`}>{section.title}</h2>
-              {section.paragraphs.map((paragraph) => <p>{paragraph.text}</p>)}
-              {section.bullets?.length ? <ul>{section.bullets.map((bullet) => <li>{bullet}</li>)}</ul> : null}
+              {section.paragraphs.map((paragraph) => <p><ArticleText text={paragraph.text} /></p>)}
+              {section.bullets?.length ? <ul>{section.bullets.map((bullet) => <li><ArticleText text={bullet} /></li>)}</ul> : null}
             </section>
           ))}
+          {post.questions.length > 0 && (
+            <section class="article-section" id="article-questions" aria-labelledby="article-questions-title">
+              <h2 id="article-questions-title">{blog.questionsLabel}</h2>
+              {post.questions.map((item) => <Fragment><h3>{item.question}</h3><p><ArticleText text={item.answer} /></p></Fragment>)}
+            </section>
+          )}
           <AuthorBox />
         </div>
       </div>

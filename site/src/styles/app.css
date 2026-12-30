@@ -481,6 +481,12 @@
 .article-section p { margin-top: var(--space-heading); font-size: var(--fs-body); line-height: var(--lh-body); }
 .article-section ul { display: grid; gap: 12px; margin: 28px 0 0; padding-left: 24px; }
 .article-section li { padding-left: 6px; line-height: 1.65; }
+.article-section h3 { margin-top: 28px; font-size: var(--fs-body); line-height: var(--lh-body); }
+.article-section h3 + p { margin-top: 8px; }
+.article-section :is(p, li) a { text-decoration: underline; text-underline-offset: 3px; }
+.article-takeaways { margin-bottom: 64px; }
+.article-body > .section-label { margin-bottom: 12px; }
+.article-hero__byline { margin-top: 16px; }
 .author-box { display: grid; gap: 24px; margin-top: 80px; border-block: 1px solid var(--primitive-line); padding-block: 32px; }
 .author-box__avatar { display: flex; width: 104px; height: 104px; align-items: center; justify-content: center; overflow: hidden; border-radius: 50%; background: var(--primitive-paper-light); }
 .author-box__avatar .brand img { width: 90px; }

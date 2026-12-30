@@ -63,6 +63,12 @@
           "linkHref": "/gallery/"
         },
         {
+          "question": "What outdoor kitchens have you built?",
+          "answer": "One finished cabana has a built-in grill, a stone fireplace, and a TV, so whoever is cooking can talk to the people in the spa. Another backyard has an outdoor kitchen with a granite counter, and a third has a built-in grill under a round pavilion.",
+          "linkLabel": "See the cabana and outdoor kitchen",
+          "linkHref": "/portfolio-cabana-outdoor-kitchen-pool/"
+        },
+        {
           "question": "Can the kitchen be planned with my pool and patio?",
           "answer": "Yes. We design the kitchen together with the pool, spa, patio, fire pit, and fireplace, so cooking, dining, and conversation all happen in the same place.",
           "linkLabel": "See custom pools",
@@ -86,7 +92,9 @@
         },
         {
           "question": "Can I see the layout before construction starts?",
-          "answer": "Yes. We create a 3D model of your outdoor space, so you can see the kitchen, the seating, and the space around them before construction begins."
+          "answer": "Yes. We create a 3D model of your outdoor space, so you can see the kitchen, the seating, and the space around them before construction begins.",
+          "linkLabel": "See the 3D design software in action",
+          "linkHref": "/gallery/#3d-design"
         }
       ],
       "cta": "Request a free quote",

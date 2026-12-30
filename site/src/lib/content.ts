@@ -62,6 +62,7 @@ export interface BlogSection { id: string; title: string; paragraphs: { text: st
 export interface Post {
   slug: string;
   date: string;
+  updated: string;
   category: string;
   title: string;
   excerpt: string;
@@ -69,18 +70,26 @@ export interface Post {
   imageAlt: string;
   seoTitle: string;
   seoDescription: string;
+  takeaways: string[];
   sections: BlogSection[];
+  questions: { question: string; answer: string }[];
 }
 
 // One JSON file per post in content/posts; the file name is the URL slug. Newest first.
 const files = import.meta.glob<Omit<Post, 'slug'>>('../../content/posts/*.json', { eager: true, import: 'default' });
 export const posts: Post[] = withAssetUrls(Object.entries(files)
-  .map(([path, post]) => ({
-    ...post,
-    date: post.date ?? '',
-    slug: path.split('/').pop()!.replace(/\.json$/, ''),
-    sections: (post.sections ?? []).map((section) => ({ ...section, paragraphs: section.paragraphs ?? [] })),
-  }))
+  .map(([path, post]) => {
+    const slug = path.split('/').pop()!.replace(/\.json$/, '');
+    if (!post.updated || post.updated < (post.date ?? '')) throw new Error(`content/posts/${slug}.json: set "Last updated" to the day the article last changed, on or after its date.`);
+    return {
+      ...post,
+      date: post.date ?? '',
+      slug,
+      takeaways: post.takeaways ?? [],
+      sections: (post.sections ?? []).map((section) => ({ ...section, paragraphs: section.paragraphs ?? [] })),
+      questions: post.questions ?? [],
+    };
+  })
   .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug)));
 
 // "#section" links point at the home page, so other pages need the "/" in front; "/page" links stay as written.

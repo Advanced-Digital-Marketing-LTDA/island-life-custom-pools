@@ -1,12 +1,19 @@
 {
   "date": "2025-04-02",
+  "updated": "2026-12-30",
   "category": "Building a pool",
-  "title": "The Step by Step Process of Building an In Ground Swimming Pool",
-  "excerpt": "Building an inground pool with Island Life Custom Pools is a multi-step process that requires careful planning, excavation, and installation. Here’s an overview of the typical process:",
+  "title": "The Step-by-Step Process of Building an Inground Swimming Pool",
+  "excerpt": "Inground pool installation starts with a design and a permit. Then the crew excavates, builds the shell, runs the plumbing and electrical, adds the coping and decking, and finishes the interior. The pool is filled, tested and inspected before you swim.",
   "image": "/images/freeform-pool-cabana.webp",
   "imageAlt": "Freeform pool, rock waterfall, and cedar cabana",
-  "seoTitle": "How an In-Ground Pool Is Built, Step by Step | Island Life",
-  "seoDescription": "An overview of the typical steps in building an in-ground pool, from planning and design through excavation, structure, decking, finishing and inspection.",
+  "seoTitle": "Inground Pool Installation, Step by Step | Island Life",
+  "seoDescription": "How an inground pool is built, step by step: planning and permits, excavation, the shell, plumbing, coping and decking, the interior finish and inspection.",
+  "takeaways": [
+    "Settle the size, shape and material first, then get the permit before anyone digs.",
+    "Concrete pools can take almost any shape. Vinyl liner pools cost less, and fiberglass pools install quickly in set shapes and sizes.",
+    "Plumbing and electrical go in with the pool structure, before the decking.",
+    "A local authority typically inspects the finished pool."
+  ],
   "sections": [
     {
       "id": "planning-design",
@@ -33,7 +40,7 @@
       "title": "3. Installing Pool Structure",
       "paragraphs": [],
       "bullets": [
-        "Pool Shell Installation: For concrete pools, the shell is created with reinforced steel bars (rebar), and the entire structure is poured with concrete. For vinyl liner pools, the structure is built with a frame, often made from steel or polymer, and the vinyl liner is then installed. For fiberglass pools, a pre-fabricated fiberglass shell is delivered to the site and lowered into the excavation.",
+        "Pool Shell Installation: For concrete pools, the shell is created with reinforced steel bars (rebar), and concrete is sprayed or poured over it. For vinyl liner pools, the structure is built with a frame, often made from steel or polymer, and the vinyl liner is then installed. For fiberglass pools, a pre-fabricated fiberglass shell is delivered to the site and lowered into the excavation.",
         "Plumbing & Electrical: Install the plumbing for water circulation (skimmers, drains, jets) and the electrical system for lighting, pumps, and heaters. This step may also involve running electrical lines to the pool equipment pad."
       ]
     },
@@ -105,6 +112,24 @@
         "Budgeting: Be sure to factor in not just the pool itself but also costs for landscaping, permits, fencing, pool covers, and ongoing maintenance.",
         "Timing: The entire process can take anywhere from 6 to 12 weeks, depending on the size and complexity of the pool, weather conditions, and other factors."
       ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "What kind of inground pool does Island Life build?",
+      "answer": "We build custom gunite pools. Gunite is concrete sprayed over a steel frame, so the shell can follow the shape you want. See [each stage of our build](/custom-pools/#process)."
+    },
+    {
+      "question": "Do I need a permit to build an inground pool?",
+      "answer": "Most places require one, and the office depends on your address. Our [service area pages](/service-areas/) explain who issues it in the towns we build in."
+    },
+    {
+      "question": "Can I see the pool before you dig?",
+      "answer": "Yes. We make a [3D model of your pool and backyard](/gallery/#3d-design) before construction begins."
+    },
+    {
+      "question": "How much does an inground pool cost?",
+      "answer": "Our custom gunite pool packages start at [$58,000](/58k-pool-package/) for a 30' x 15' pool."
     }
   ]
 }

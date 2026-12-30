@@ -88,6 +88,12 @@
           "linkHref": "/outdoor-kitchens/"
         },
         {
+          "question": "What patio covers and cabanas have you built?",
+          "answer": "One finished project has a stone cabana with a fireplace and TV, beside a pool that looks out over a lake. Another has a covered cabana with a white brick fireplace, a chandelier, and wicker seating under a wood ceiling. Each project page shows the photos and lists what went into the yard.",
+          "linkLabel": "See finished projects",
+          "linkHref": "/portfolio/"
+        },
+        {
           "question": "Can you design the patio together with a pool?",
           "answer": "Yes. A patio cover is an important part of our pool builds, so we design the shade, the seating, and the view together with the pool and spa.",
           "linkLabel": "See custom pools",
@@ -109,7 +115,9 @@
         },
         {
           "question": "Can I see the patio before it is built?",
-          "answer": "Yes. We create a 3D model of your outdoor space, so you can see the shade, the seating, and the fire features in place before construction begins."
+          "answer": "Yes. We create a 3D model of your outdoor space, so you can see the shade, the seating, and the fire features in place before construction begins.",
+          "linkLabel": "See the 3D design software in action",
+          "linkHref": "/gallery/#3d-design"
         }
       ],
       "cta": "Request a free quote",

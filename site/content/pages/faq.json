@@ -36,7 +36,7 @@
         },
         {
           "question": "How do I get started?",
-          "answer": "Request a quote with the quote form on the Island Life Custom Pools home page, or call (832) 304-4092 (Monday–Friday 8am–7pm, Saturday 8am–12pm). Every quote request includes a free design consultation, where we talk through your property, your priorities, and the next steps.",
+          "answer": "Request a quote with the form on this page, or call (832) 304-4092 (Monday–Friday 8am–7pm, Saturday 8am–12pm). Every quote request includes a free design consultation, where we talk through your property, your priorities, and the next steps.",
           "linkLabel": "Request a free quote",
           "linkHref": "#quote"
         },
@@ -48,15 +48,25 @@
         },
         {
           "question": "How much does a custom pool cost?",
-          "answer": "Every project is custom, so the cost depends on the size and shape of the pool, the features you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project. To plan a monthly payment, try the financing estimator.",
-          "linkLabel": "Estimate a monthly payment",
-          "linkHref": "/financing/#payment-estimator"
+          "answer": "Our custom gunite pool packages start at $58,000 for a 30' x 15' pool. The size and shape, the features, the equipment, and the rest of the backyard change the price. After your free design consultation we provide a quote for your project.",
+          "linkLabel": "See the $58,000 pool package",
+          "linkHref": "/58k-pool-package/"
+        },
+        {
+          "question": "How long does it take to build a pool?",
+          "answer": "Our $58,000 pool package takes about 5–6 weeks to complete. The schedule for a custom design depends on your property and the features you choose.",
+          "linkLabel": "See the build, step by step",
+          "linkHref": "/custom-pools/#process"
+        },
+        {
+          "question": "What warranty do you offer?",
+          "answer": "The gunite carries a lifetime warranty. Plaster is covered for 15 years and craftsmanship for 3 years."
         },
         {
           "question": "Do you offer financing?",
           "answer": "We work with third-party lenders, including Lyon Financial, HFS Financial, Frost Banking, and Viking Capital. You apply with the lender, which provides the final rates and terms.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "linkLabel": "Estimate a monthly payment",
+          "linkHref": "/financing/#payment-estimator"
         },
         {
           "question": "Do you offer discounts?",

@@ -69,6 +69,12 @@
           "answer": "We work with third-party lenders, including Lyon Financial, HFS Financial, Frost Banking, and Viking Capital. You can visit any of them directly to learn about its current loan programs and application process. Rates and terms come from the lender."
         },
         {
+          "question": "What loan amount should I start with?",
+          "answer": "Our custom gunite pool packages start at $58,000. Enter that amount in the estimator, then raise it to see what a spa, patio, or outdoor kitchen would do to the monthly payment.",
+          "linkLabel": "See the $58,000 pool package",
+          "linkHref": "/58k-pool-package/"
+        },
+        {
           "question": "Can I finance a patio or outdoor kitchen?",
           "answer": "The estimator works for a pool, patio, or outdoor kitchen project. Whether a lender will finance a particular project is the lender’s decision, so ask us about your project during the free design consultation.",
           "linkLabel": "See custom patios & covers",

@@ -1,6 +1,10 @@
 {
   "backLabel": "Back to blog",
   "tocLabel": "On this page",
+  "updatedLabel": "Last updated",
+  "summaryLabel": "Summary",
+  "takeawaysLabel": "Key takeaways",
+  "questionsLabel": "Common questions",
   "ctaPrompt": "Have a backyard in mind?",
   "ctaLink": "Bring your ideas to a free design consult",
   "author": {

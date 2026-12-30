@@ -121,10 +121,22 @@
           "answer": "The company began in 2016. We are native Houstonians."
         },
         {
+          "question": "Who runs Island Life Custom Pools?",
+          "answer": "Tim, the owner. Clients name him in their reviews for clear communication and for walking them through each step of the build.",
+          "linkLabel": "Read the reviews",
+          "linkHref": "#reviews"
+        },
+        {
           "question": "What do clients say about working with Island Life?",
           "answer": "Clients repeatedly mention clear communication, from the first design conversation through start-up. Their reviews are on this page.",
           "linkLabel": "Read the reviews",
           "linkHref": "#reviews"
+        },
+        {
+          "question": "Where can I see pools you have built?",
+          "answer": "Our portfolio has a page for each project, with photos and a list of what went into the pool, spa, and patio.",
+          "linkLabel": "See our projects",
+          "linkHref": "/portfolio/"
         }
       ],
       "cta": "Request a free quote",
