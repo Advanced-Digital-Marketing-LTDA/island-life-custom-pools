@@ -35,6 +35,40 @@
       "ctaHref": "/custom-pools/#process"
     },
     {
+      "_template": "faq",
+      "label": "Service area questions",
+      "title": "Building in",
+      "titleEm": "your city.",
+      "questions": [
+        {
+          "question": "Which towns are close to your office?",
+          "answer": "Our office is on Lake Stone Ct in Tomball. Cypress is about 13 miles away.",
+          "linkLabel": "See the Tomball page",
+          "linkHref": "/service-areas/custom-pool-builders-tomball/"
+        },
+        {
+          "question": "What if my city has no page of its own?",
+          "answer": "We build throughout the Greater Houston area. Fill in the quote form with your address, or call (832) 304-4092, and we will talk through your property during the free design consult.",
+          "linkLabel": "Request a free quote",
+          "linkHref": "#quote"
+        },
+        {
+          "question": "Who issues the pool permit for my address?",
+          "answer": "It depends on whether your home is inside city limits. Tomball, Houston and Baytown issue their own pool permits. In Cypress and the rest of unincorporated Harris County, the county issues them. We guide you through the permit.",
+          "linkLabel": "See the Houston permit steps",
+          "linkHref": "/service-areas/custom-pool-builders-houston/"
+        },
+        {
+          "question": "Where is the $58,000 pool package available?",
+          "answer": "The package serves Cypress, Tomball, Magnolia, Montgomery, Conroe, Spring and nearby Northwest Houston communities.",
+          "linkLabel": "See the $58,000 pool package",
+          "linkHref": "/58k-pool-package/"
+        }
+      ],
+      "cta": "Request a free quote",
+      "ctaHref": "#quote"
+    },
+    {
       "_template": "quoteForm",
       "anchor": "quote"
     }

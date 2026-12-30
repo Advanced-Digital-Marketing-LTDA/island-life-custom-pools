@@ -1,24 +1,35 @@
 {
   "date": "2025-04-07",
+  "updated": "2026-12-30",
   "category": "Pool care",
   "title": "Maintaining Pool Water Chemistry",
-  "excerpt": "Maintaining proper pool water chemistry is key to keeping your water clean, safe, and crystal clear. Here’s a simple breakdown of what to check and how to keep it balanced:",
+  "excerpt": "Balanced water keeps a pool clear and safe to swim in and protects the equipment. Check chlorine and pH most often, then alkalinity, calcium hardness and stabilizer. Each one has a target range and a simple way to correct it.",
   "image": "/images/gallery-lawn-cabana-pool.webp",
   "imageAlt": "Pool and cabana",
   "seoTitle": "Maintaining Pool Water Chemistry | Island Life Custom Pools",
-  "seoDescription": "A simple breakdown of the pool water chemistry to check each week, the ideal ranges, and how to adjust chlorine, pH, alkalinity, hardness and stabilizer.",
+  "seoDescription": "The pool water chemistry to check, the ideal ranges, and how to adjust chlorine, pH, alkalinity, hardness and stabilizer.",
+  "takeaways": [
+    "Keep chlorine at 1.0 – 3.0 ppm, and at least 2 ppm if you use cyanuric acid.",
+    "Keep pH at 7.2 – 7.6.",
+    "Test chlorine and pH at least twice a day.",
+    "Add chemicals to water, never water to chemicals."
+  ],
   "sections": [
     {
       "id": "key-elements-to-monitor",
       "title": "Key Elements to Monitor",
-      "paragraphs": []
+      "paragraphs": [
+        {
+          "text": "These are the readings to check, what each one does, and how to correct it."
+        }
+      ]
     },
     {
       "id": "chlorine-sanitizer",
       "title": "1. Chlorine (Sanitizer)",
       "paragraphs": [],
       "bullets": [
-        "Ideal range: 1.0 – 3.0 ppm",
+        "Ideal range: 1.0 – 3.0 ppm. If you use cyanuric acid, keep it at [2 ppm or higher](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html)",
         "Purpose: Kills bacteria, viruses, and algae",
         "How to adjust: Use chlorine tablets, liquid chlorine, or granular chlorine"
       ]
@@ -91,9 +102,31 @@
       "bullets": [
         "Always add chemicals to water, never water to chemicals.",
         "Wait at least 4–6 hours (or as directed) after adding chemicals before swimming.",
-        "Test your water at least twice a week, more often in hot weather or after a storm.",
+        "[Test chlorine and pH at least twice a day](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html), and more often in hot weather, after a storm or when the pool is busy.",
         "Keep a logbook or app to track chemical adjustments over time."
       ]
+    }
+  ],
+  "questions": [
+    {
+      "question": "How often should I test my pool water?",
+      "answer": "The CDC says to [test chlorine and pH at least twice a day](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html), and more often when a lot of people are using the pool."
+    },
+    {
+      "question": "How much chlorine do I need if I use stabilizer?",
+      "answer": "Stabilizer is cyanuric acid. The CDC recommends [at least 2 ppm of chlorine](https://www.cdc.gov/healthy-swimming/about/home-pool-and-hot-tub-water-treatment-and-testing.html) in a pool that uses it, compared with at least 1 ppm in one that does not."
+    },
+    {
+      "question": "How do I lower a high pH?",
+      "answer": "Add muriatic acid or sodium bisulfate, then test again."
+    },
+    {
+      "question": "How long should I wait to swim after adding chemicals?",
+      "answer": "Wait at least 4–6 hours, or as directed on the label."
+    },
+    {
+      "question": "Will you show me how to care for a new pool?",
+      "answer": "Yes. We call it pool school. We fill the pool, test the plumbing and filtration, and show you how to run it. It is the last step of [our build process](/custom-pools/#process)."
     }
   ]
 }

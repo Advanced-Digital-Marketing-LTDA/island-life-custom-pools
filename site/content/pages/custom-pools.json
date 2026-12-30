@@ -1,5 +1,5 @@
 {
-  "seoTitle": "Custom Pool Design & Construction | Island Life Custom Pools",
+  "seoTitle": "Custom Pool Design & Construction in Houston | Island Life",
   "seoDescription": "Custom pool and spa design and construction for homes across the Houston area. See your pool in 3D before we build, and request a free design consultation.",
   "blocks": [
     {
@@ -155,19 +155,29 @@
         },
         {
           "question": "What pool features can I add?",
-          "answer": "Features in our projects include rock waterfalls and slides, raised spas, water blades and wall waterfalls, scuppers and bubbler jets, color lighting, and fire pits. Tell us what you picture and we will plan it into your design.",
-          "linkLabel": "See the gallery",
-          "linkHref": "/gallery/"
+          "answer": "Features in our projects include rock waterfalls and slides, raised spas, water blades and wall waterfalls, scuppers and bubbler jets, color lighting, and fire pits. Our project pages list what went into each pool, so you can point to the ones you like.",
+          "linkLabel": "See finished pool projects",
+          "linkHref": "/portfolio/"
         },
         {
           "question": "How much does a custom pool cost in Houston?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and what else is built around it. After your free design consultation we provide a quote for your project. To plan a monthly payment first, use our financing estimator.",
+          "answer": "Our custom gunite pool packages start at $58,000, which includes a 30' x 15' pool with a mini pebble finish, travertine coping, LED lighting, and 400 sq. ft. of decking. The size, shape, features, finishes, and equipment you choose change the price, and so does anything built around the pool. You get a quote for your project after the free design consultation.",
+          "linkLabel": "See the $58,000 pool package",
+          "linkHref": "/58k-pool-package/"
+        },
+        {
+          "question": "Can I finance a custom pool?",
+          "answer": "Yes. We work with third-party lenders, including Lyon Financial, HFS Financial, Frost Banking, and Viking Capital. Use the estimator to see a monthly payment for the amount you have in mind.",
           "linkLabel": "Estimate a monthly payment",
           "linkHref": "/financing/#payment-estimator"
         },
         {
           "question": "How long does it take to build a pool?",
-          "answer": "The schedule depends on your design, your property, and the features you choose. The build moves through design, excavation, structure, and start-up, and we keep you informed about what is happening and what comes next. We can talk through timing for your project during the consultation."
+          "answer": "Our $58,000 pool package takes about 5–6 weeks to complete. For a custom design, the schedule depends on your property and the features you choose. We keep you informed about what is happening and what comes next."
+        },
+        {
+          "question": "What warranty comes with a new pool?",
+          "answer": "The gunite carries a lifetime warranty. Plaster is covered for 15 years and craftsmanship for 3 years."
         },
         {
           "question": "How do I compare pool quotes?",

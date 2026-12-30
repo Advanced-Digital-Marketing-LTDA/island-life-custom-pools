@@ -275,6 +275,10 @@ export default defineConfig({
       singleton('blog', 'Blog article text', [
         str('backLabel', 'Back link label'),
         str('tocLabel', 'Contents heading'),
+        str('updatedLabel', 'Words before the last updated date'),
+        str('summaryLabel', 'Summary heading'),
+        str('takeawaysLabel', 'Key takeaways heading'),
+        str('questionsLabel', 'Questions heading'),
         str('ctaPrompt', 'Closing question'),
         str('ctaLink', 'Closing link label'),
         group('author', 'Author box', [
@@ -293,7 +297,8 @@ export default defineConfig({
         format: 'json',
         ui: { filename: { slugify: slugifyFrom('title') } },
         fields: [
-          { type: 'datetime', name: 'date', label: 'Date', required: true, description: 'Only used to put the newest article first.' },
+          { type: 'datetime', name: 'date', label: 'Date', required: true, description: 'The day the article was first published. The newest article comes first.' },
+          { type: 'datetime', name: 'updated', label: 'Last updated', required: true, description: 'The day the text last changed. Shown under the title.' },
           str('category', 'Category'),
           { ...str('title', 'Title'), isTitle: true, required: true },
           text('excerpt', 'Summary'),
@@ -301,12 +306,14 @@ export default defineConfig({
           str('imageAlt', 'Photo description'),
           str('seoTitle', 'Search title'),
           text('seoDescription', 'Search description'),
+          strings('takeaways', 'Key takeaways'),
           items('sections', 'Sections', 'title', [
             str('id', 'Link name', 'Lowercase letters and dashes, unique in this article. Used by the contents list.'),
             str('title', 'Heading'),
             items('paragraphs', 'Paragraphs', 'text', [text('text', 'Paragraph')]),
             strings('bullets', 'Bullet list (optional)'),
           ]),
+          items('questions', 'Questions and answers', 'question', [str('question', 'Question'), text('answer', 'Answer', 'Write a link as [words](address). This also works in paragraphs and bullet lists.')]),
         ],
       },
     ],

@@ -1,7 +1,7 @@
 ---
-import { blog, type BlogSection } from '../lib/content';
+import { blog } from '../lib/content';
 
-interface Props { sections: BlogSection[] }
+interface Props { sections: { id: string; title: string }[] }
 const { sections } = Astro.props;
 ---
 <nav class="article-toc" aria-labelledby="article-toc-title">

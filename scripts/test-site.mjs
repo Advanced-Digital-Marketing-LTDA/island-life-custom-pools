@@ -11,6 +11,7 @@ const read = (path) => readFileSync(new URL(path, site), 'utf8');
 const json = (path) => JSON.parse(read(path));
 const escapeHtml = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const { blockNames, defaultAnchors, overlayBlocks, quoteBlocks } = await import(new URL('src/lib/blocks.ts', site));
+const { textParts, readingMinutes } = await import(new URL('src/lib/article.ts', site));
 const { redirects } = await import(new URL('src/lib/redirects.mjs', site));
 const settings = json('content/settings.json');
 const { quote: { interests } } = settings;
@@ -159,6 +160,28 @@ for (const [, href, description] of llmsEntries) {
   assert.ok(existsSync(new URL(`dist/client${pathname}index.html`, site)), `llms.txt links to ${pathname}, which was not built`);
 }
 
+// Links and reading time in article text, over generated text.
+const pick = (list) => list[Math.floor(Math.random() * list.length)];
+const words = (count) => Array.from({ length: count }, () => pick(['pool', 'spa', '(deck)', 'a [b] c', '58,000', 'x*y'])).join(' ');
+for (let run = 0; run < 500; run += 1) {
+  const label = pick(['our gallery', 'the CDC', '58,000']);
+  const inside = pick(['/gallery/', '#quote', '/custom-pools/#process']);
+  const outside = pick(['https://example.com/a?b=c', 'http://example.org/']);
+  const unsafe = pick(['javascript:alert(1)', '//example.com', 'data:text/html,x', 'gallery']);
+  const [before, after] = [words(1 + run % 7), words(1 + run % 5)];
+  for (const [href, external] of [[inside, false], [outside, true]]) {
+    const text = `${before} [${label}](${href}) ${after}`;
+    const parts = textParts(text);
+    assert.deepEqual(parts.filter((part) => part.href), [{ text: label, href, external }], `Wrong link in: ${text}`);
+    assert.equal(parts.map((part) => part.text).join(''), `${before} ${label} ${after}`, `Text lost around the link in: ${text}`);
+  }
+  const plain = `${before} [${label}](${unsafe}) ${after}`;
+  assert.deepEqual(textParts(plain), [{ text: plain }], `This should stay as text: ${plain}`);
+  const count = 1 + Math.floor(Math.random() * 3000);
+  const minutes = readingMinutes([Array(count).fill('pool').join(' ')]);
+  assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
+}
+
 // Posts, and the 404 page.
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
   const slug = f.slice(0, -5);
@@ -166,6 +189,14 @@ for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => na
   const html = pageHtml(`blog/${slug}`);
   assert.ok(html.includes(`<title>${escapeHtml(post.seoTitle)}</title>`), `Wrong title on /blog/${slug}`);
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1, `/blog/${slug} needs exactly one h1`);
+  // Everything an editor writes for the article is on its page, and the date it last changed is shown, described and in the sitemap.
+  const shown = (text) => textParts(text).every((part) => html.includes(escapeHtml(part.text).replace(/'/g, '&#39;')) && (!part.href || html.includes(`href="${escapeHtml(part.href)}"`)));
+  for (const text of [post.excerpt, ...(post.takeaways ?? []), ...(post.questions ?? []).flatMap((item) => [item.question, item.answer]), ...post.sections.flatMap((section) => [...(section.paragraphs ?? []).map((paragraph) => paragraph.text), ...(section.bullets ?? [])])]) {
+    assert.ok(shown(text), `/blog/${slug} does not show: ${text}`);
+  }
+  const day = post.updated.slice(0, 10);
+  assert.ok(html.includes(`<time datetime="${day}">`) && html.includes(`"dateModified":"${post.updated}"`), `/blog/${slug} should show and describe the day it was last updated`);
+  assert.ok(postSitemap.includes(`/blog/${slug}/</loc><lastmod>${post.updated}</lastmod>`), `The sitemap should give the day /blog/${slug} was last updated`);
 }
 assert.match(read('dist/client/404.html'), /Page not found/);
 

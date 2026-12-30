@@ -1,0 +1,9 @@
+---
+import { textParts } from '../lib/article';
+
+interface Props { text: string }
+const { text } = Astro.props;
+---
+{textParts(text).map((part) => (part.href
+  ? <a href={part.href} target={part.external ? '_blank' : undefined} rel={part.external ? 'noopener' : undefined}>{part.text}{part.external && <span class="sr-only"> (opens in a new tab)</span>}</a>
+  : part.text))}
