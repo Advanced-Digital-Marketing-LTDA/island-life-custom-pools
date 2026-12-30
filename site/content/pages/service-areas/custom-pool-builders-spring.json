@@ -1,14 +1,14 @@
 {
-  "seoTitle": "Custom Pool Builder in Spring, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Spring, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoTitle": "Pool Builder in Spring, TX | Custom Pools by Island Life",
+  "seoDescription": "Custom pool builder 14 miles from Spring, TX. See how Harris County treats pools inside and outside the floodplain, and get a free quote with a 3D design.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Spring",
+      "eyebrow": "Pool builder near Spring",
       "title": "Custom pool builder",
-      "italicTitle": "in Spring, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Spring, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "italicTitle": "in Spring, TX",
+      "introduction": "We’ve built in Spring, and our Tomball office is only about 14 miles away. Island Life Custom Pools designs and builds gunite pools, raised spas, cabanas and outdoor living spaces for Spring homes.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-blue-pool-cabana.webp",
@@ -19,59 +19,87 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Spring",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Spring home.",
+      "label": "Quality you can check",
+      "title": "What to ask before you hire a pool builder.",
+      "lede": "Harris County doesn’t inspect a pool that sits outside the floodplain. That puts more weight on the builder you pick, so ask each one these questions.",
       "checklist": [
-        "Pool and spa design planned around your Spring property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "Who sends updates during the build? Our owner and crew lead do, weekly",
+        "How long is the shell covered? Our gunite warranty is for life",
+        "What about the finish? We cover plaster for 15 years",
+        "And the workmanship? 3 years"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/covered-patio-lakeside.webp",
       "imageAlt": "Covered patio with fireplace",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "A place to sit",
+      "title": "Bring the living room outside.",
+      "text": "A covered patio with a fireplace gives you somewhere to go when nobody’s swimming. We can design it with your pool, down to where the TV and seating go, and show you both in 3D.",
+      "linkLabel": "See custom patios and covers",
+      "linkHref": "/custom-patios/"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Two sets of pool rules in Spring",
+          "lines": [
+            "Spring isn’t an incorporated city, so the Harris County Office of the County Engineer handles pool permits. What you need depends on the floodplain."
+          ]
+        },
+        {
+          "title": "If your lot is outside the floodplain",
+          "lines": [
+            "- A site plan",
+            "- A residential swimming pool application",
+            "- No county inspection"
+          ]
+        },
+        {
+          "title": "If your lot is in the floodplain",
+          "lines": [
+            "- The same site plan and application",
+            "- A pool electric disconnect drawing",
+            "- Plan review in the field by county inspectors",
+            "- An As-Built Certificate when the pool is done"
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Spring pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "Pool building in Spring,",
+      "titleEm": "answered",
       "questions": [
         {
-          "question": "Do you build custom pools in Spring?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Spring, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Spring is about 14 miles from Tomball, where we are based, and our portfolio includes a backyard project we built in Spring.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "Have you built pools in Spring, TX?",
+          "answer": "Yes. Our portfolio includes a backyard project in Spring.",
+          "linkLabel": "Browse the gallery",
+          "linkHref": "/gallery/"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Will Harris County inspect my pool in Spring?",
+          "answer": "Only if it’s in the floodplain. The county says pools outside the floodplain don’t need an inspection.",
+          "linkLabel": "See the county’s pool permit page",
+          "linkHref": "https://oce.harriscountytx.gov/Services/Permits/Permits-A-to-Z/Swimming-Pool"
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "What is a pool electric disconnect drawing?",
+          "answer": "It’s a drawing Harris County asks for when a pool is in the floodplain. It goes in with the site plan and the pool application."
         },
         {
-          "question": "How much does a pool cost in Spring?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Does the $58,000 package cover Spring?",
+          "answer": "Yes. Spring is in the package’s service area. You get a 30' x 15' gunite pool, automation, LED lighting and concrete decking.",
+          "linkLabel": "See what’s included",
+          "linkHref": "/58k-pool-package/"
         },
         {
-          "question": "Who issues the pool permit in Spring?",
-          "answer": "Spring is not an incorporated city, so most homes there get their pool permit from the Harris County Office of the County Engineer. The county needs a site plan and a pool permit application. If the lot is in the floodplain, it also needs a pool electric disconnect drawing and an As-Built Certificate, and excavated soil must be hauled off or permitted. Pools outside the floodplain need no county inspection."
+          "question": "Do you also build in The Woodlands?",
+          "answer": "Yes. The Woodlands has its own design standards for pools, so its rules differ from Spring’s.",
+          "linkLabel": "Read about pools in The Woodlands",
+          "linkHref": "/service-areas/custom-pool-builders-woodlands/"
         }
       ],
       "cta": "Request a free quote",

@@ -1,14 +1,14 @@
 {
   "seoTitle": "Pool Builders in Dayton, TX | Island Life Custom Pools",
-  "seoDescription": "Owner-led pool builders serving Dayton, TX. Custom gunite pools from $58,000, designed in 3D before we dig. Request a free quote.",
+  "seoDescription": "Custom gunite pools in Dayton, TX from $58,000. See who handles permits in the city and in Liberty County, then request a free quote and 3D design.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
       "eyebrow": "Pool builders in Dayton",
-      "title": "Pool builders",
+      "title": "Gunite pool builders",
       "italicTitle": "in Dayton, TX",
-      "introduction": "Custom gunite pools start at $58,000, and you see yours in 3D before we dig. Island Life Custom Pools builds pools, spas, patios and outdoor kitchens for homes in and around Dayton, TX. We’re owner-led pool builders based in Tomball.",
+      "introduction": "Island Life Custom Pools builds gunite pools, spas and outdoor kitchens in Dayton and nearby Liberty County. Pools start at $58,000. You approve a 3D design before any digging.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/portfolio-travertine-fire-pit-pool-1.webp",
@@ -20,15 +20,15 @@
       "_template": "overview",
       "anchor": "cost",
       "label": "",
-      "title": "What a pool costs in Dayton",
-      "lede": "Custom gunite pools start at $58,000 with our pool package, which takes about 5 to 6 weeks to build. The package includes:",
+      "title": "The $58,000 pool, piece by piece",
+      "lede": "The starting price covers the pool, the equipment and the deck. The build takes about 5 to 6 weeks.",
       "checklist": [
-        "A 30' x 15' gunite pool",
-        "Mini pebble finish",
-        "Travertine coping",
-        "LED lighting",
-        "Automation",
-        "400 sq ft of decking"
+        "Gunite shell, 30' x 15', warrantied for life",
+        "Mini pebble interior and travertine edge",
+        "Entry steps and a bench to sit on",
+        "Pump, filter and chlorination equipment",
+        "Automatic water level system and automation",
+        "LED lights and 400 sq ft of concrete deck"
       ],
       "ctaLabel": "See the $58,000 pool package",
       "ctaHref": "/58k-pool-package/"
@@ -38,16 +38,34 @@
       "image": "/images/portfolio-cabana-outdoor-kitchen-pool-1.webp",
       "imageAlt": "Pool, raised spa, and cabana",
       "eyebrow": "",
-      "title": "Financing for your Dayton pool",
-      "text": "Your final price depends on size, shape, features and the rest of the backyard. We offer financing to qualified buyers. Use our payment estimator to see a monthly number before you call.",
-      "linkLabel": "See financing options",
-      "linkHref": "/financing/"
+      "title": "A cabana across from the spa",
+      "text": "This backyard has a built-in grill, a stone fireplace and a TV under one roof, all facing the water. Whoever’s cooking can still talk to the people in the spa.",
+      "linkLabel": "See this project",
+      "linkHref": "/portfolio-cabana-outdoor-kitchen-pool/"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Inside the City of Dayton",
+          "lines": [
+            "Dayton’s Planning and Development Services office, at 111 N Church Street, reviews plans and inspects building work. The city has separate application forms for building, electrical and plumbing or gas, and a pool can involve all three trades."
+          ]
+        },
+        {
+          "title": "Outside the city, in Liberty County",
+          "lines": [
+            "The Liberty County Permit and Inspection Department asks property owners to call before work begins and confirm which permits the project needs. The number is (936) 336-4560.",
+            "In June 2026 the county adopted a policy that doubles the fee for work started without a required permit."
+          ]
+        }
+      ]
     },
     {
       "_template": "process",
       "anchor": "process",
       "label": "Our process",
-      "title": "How a Dayton pool build works",
+      "title": "How your Dayton pool gets built",
       "titleEm": "",
       "intro": "",
       "cta": "See the build, step by step",
@@ -55,20 +73,20 @@
       "layout": "list",
       "steps": [
         {
-          "title": "Design consult",
-          "description": "Free design consult at your home."
+          "title": "Visit",
+          "description": "A free design consult at your home."
         },
         {
-          "title": "3D design",
-          "description": "3D design of your pool and backyard."
+          "title": "Model",
+          "description": "A 3D design of the pool and yard for you to approve."
         },
         {
-          "title": "Build",
-          "description": "Build, with weekly updates from the owner and crew lead."
+          "title": "Construction",
+          "description": "Gunite, tile, deck and plaster, with weekly news from the owner and crew lead."
         },
         {
-          "title": "Walkthrough",
-          "description": "Equipment walkthrough when we finish."
+          "title": "Handover",
+          "description": "A walkthrough of the equipment."
         }
       ]
     },
@@ -79,20 +97,26 @@
       "titleEm": "",
       "questions": [
         {
-          "question": "Is the $58,000 pool package available in Dayton?",
-          "answer": "Yes. You get a 30' x 15' gunite pool, mini pebble finish, travertine coping, LED lighting, automation and 400 sq ft of decking.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Who do I call about a pool permit in Dayton, TX?",
+          "answer": "Inside the city, call Planning and Development Services at (936) 258-2642. Outside it, call Liberty County’s Permit and Inspection Department at (936) 336-4560.",
+          "linkLabel": "See Dayton building permits",
+          "linkHref": "https://www.cityofdaytontx.com/government/departments/planning-and-development-services/building-permits-inspections"
         },
         {
-          "question": "How long does it take to build a pool in Dayton?",
-          "answer": "Our $58,000 package takes about 5 to 6 weeks to build. Larger custom pools take longer, and we talk through timing at your free design consult."
+          "question": "What if work starts before the permit?",
+          "answer": "In Liberty County, you pay double. The policy covers each permit the county’s department handles.",
+          "linkLabel": "See Liberty County permits",
+          "linkHref": "https://www.co.liberty.tx.us/page/Permits.Floodplain"
         },
         {
-          "question": "Can I see my Dayton pool before it’s built?",
-          "answer": "Yes. Your free design consult leads to a 3D model of your pool and backyard, so you can make changes before we dig.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "My home is on septic. Does that affect the pool?",
+          "answer": "It affects where the pool can go. Have the tank and drain field located before your design consult so we can plan around them."
+        },
+        {
+          "question": "What does the $58,000 package leave out?",
+          "answer": "A spa, water features, a cabana and an outdoor kitchen are additions. We price them in your quote.",
+          "linkLabel": "See the full package",
+          "linkHref": "/58k-pool-package/"
         }
       ],
       "cta": "Request a free quote",
@@ -101,9 +125,9 @@
     {
       "_template": "callToAction",
       "label": "",
-      "title": "Request a free quote",
-      "titleEm": "for your Dayton pool",
-      "text": "Tell us about your Dayton backyard, and we’ll set up a free design consult.",
+      "title": "Talk to us",
+      "titleEm": "about your Dayton backyard",
+      "text": "Ask for a free quote and we’ll include the design consult.",
       "button": "Request a free quote",
       "buttonHref": "#quote",
       "callLabel": "Prefer to talk?"

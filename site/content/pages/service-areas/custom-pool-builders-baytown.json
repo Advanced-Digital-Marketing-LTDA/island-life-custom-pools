@@ -1,14 +1,14 @@
 {
-  "seoTitle": "Custom Pool Builder in Baytown, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Baytown, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoTitle": "Baytown Pool Builders | Custom Pool & Spa Contractor",
+  "seoDescription": "Pool and spa contractor for Baytown, TX. Know the city’s 24-inch permit rule, pool lighting rule and floodplain requirements before you design your new pool.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Baytown",
+      "eyebrow": "Pool and spa contractor for Baytown",
       "title": "Custom pool builder",
-      "italicTitle": "in Baytown, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Baytown, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "italicTitle": "in Baytown, TX",
+      "introduction": "Goose Creek and Cedar Bayou put parts of Baytown in the floodplain, so check the map before you pick a pool shape. We design and build custom pools, spas and patios in Baytown, and we show you the plan in 3D before construction.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-sunset-spa.webp",
@@ -19,53 +19,74 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Baytown",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Baytown home.",
+      "label": "Before you design",
+      "title": "Start with your flood zone.",
+      "lede": "Baytown reviews any development in a mapped flood hazard area. Look up your address on the FEMA map first, because the answer affects where equipment can go and what the city will ask for.",
       "checklist": [
-        "Pool and spa design planned around your Baytown property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "Pool placement drawn on your lot",
+        "Spas, waterfalls and deck jets",
+        "Lighting aimed away from the neighbors",
+        "Covered patios and outdoor kitchens"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/gallery-cedar-bar.webp",
       "imageAlt": "Cedar cabana outdoor bar",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "Light the water, not the fence line",
+      "title": "See the pool after dark in your 3D plan.",
+      "text": "Baytown requires pool lighting to be shielded or directed away from neighboring homes. We work out the pool, patio and lights in one design so you can judge the evening view before we build.",
+      "linkLabel": "See custom pool design",
+      "linkHref": "/custom-pools/"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "When Baytown requires a pool permit",
+          "lines": [
+            "The city requires a permit for pools 24 inches or deeper, above ground or in ground, and for hot tubs and spas. Its land development code says no pool can be built until the building permit is issued.",
+            "Replacing half or more of a fence takes a permit as well. Count that in if your pool barrier needs a new fence."
+          ]
+        },
+        {
+          "title": "Building near Goose Creek or Cedar Bayou",
+          "lines": [
+            "All development in Baytown’s floodplain needs a permit. In special and moderate flood hazard areas, the city’s residential standards call for electrical, mechanical and plumbing systems at the 500-year flood elevation or 24 inches above the base flood elevation, whichever is higher.",
+            "Harris County’s Flood Warning System tracks Goose Creek and Cedar Bayou and sends text alerts when they rise."
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Baytown pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "Before you dig",
+      "titleEm": "in Baytown",
       "questions": [
         {
-          "question": "Do you build custom pools in Baytown?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Baytown, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Baytown is about 58 miles from Tomball, where we are based.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "Does a hot tub need a permit in Baytown?",
+          "answer": "Yes. The city lists hot tubs and spas with pools 24 inches or deeper as projects that need a residential permit.",
+          "linkLabel": "See Baytown’s residential permit list",
+          "linkHref": "https://www.baytown.org/970/When-is-a-Residential-Permit-Required"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Can I build a pool in a Baytown flood zone?",
+          "answer": "Baytown reviews and permits development in the floodplain. Its residential standards set a minimum elevation for electrical, mechanical and plumbing systems, so the equipment location belongs in the first design.",
+          "linkLabel": "See Baytown floodplain rules",
+          "linkHref": "https://www.baytown.org/1321/Floodplain-Protection"
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "What fence does a Baytown pool need?",
+          "answer": "In residential districts, the enclosure has to meet the city’s adopted building code for residential pools, spas and hot tubs."
         },
         {
-          "question": "How much does a pool cost in Baytown?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
+          "question": "How far does Island Life travel to Baytown?",
+          "answer": "About 58 miles from our office in Tomball. The owner and crew lead send updates every week during the build."
+        },
+        {
+          "question": "How do I get a price for a pool in Baytown?",
+          "answer": "Ask for a free quote. It comes with a design consult, and the price follows your pool’s size, features, equipment and decking.",
           "linkLabel": "See financing options",
           "linkHref": "/financing/"
         }

@@ -1,14 +1,14 @@
 {
   "seoTitle": "Custom Pool Builder in Tomball, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Tomball, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoDescription": "Tomball is our home base. We design custom gunite pools in 3D, guide you through the city’s SmartGov permits and build with weekly updates from the owner.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Tomball",
-      "title": "Custom pool builder",
-      "italicTitle": "in Tomball, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Tomball, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "eyebrow": "Tomball pool builder",
+      "title": "Custom pools",
+      "italicTitle": "in Tomball, TX",
+      "introduction": "Island Life Custom Pools started here in 2016, and our office is still on Lake Stone Court. We design and build gunite pools, spas, patios and outdoor kitchens for our neighbors in Tomball, and you see yours in 3D before we dig.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/pool-spa-cabana-dusk.webp",
@@ -19,59 +19,74 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Tomball",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Tomball home.",
+      "label": "Local and owner-led",
+      "title": "A pool builder from down the road.",
+      "lede": "You deal with the owner. During the build, the owner and crew lead send you an update each week.",
       "checklist": [
-        "Pool and spa design planned around your Tomball property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "In business in Tomball since 2016",
+        "Best of Tomball Pool Builders Award, 2018 to 2020",
+        "Google Guaranteed",
+        "Lifetime warranty on the gunite shell"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/pavilion-dusk.webp",
       "imageAlt": "Pavilion, raised spa, and pool",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "Start with the design",
+      "title": "Walk through your yard in 3D.",
+      "text": "At your free design consult we talk about how you want to use the yard. Then we model the pool, patio and kitchen together so you can move things around while they’re still on a screen.",
+      "linkLabel": "See the 3D design software",
+      "linkHref": "/gallery/#3d-design"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Pool permits inside Tomball city limits",
+          "lines": [
+            "The City of Tomball Building Division, at 501 James Street, reviews swimming pool plans. The city uses the 2021 International Swimming Pool and Spa Code and the 2023 National Electrical Code.",
+            "Applications, plans and inspection requests all go through the city’s SmartGov portal. We guide you through that process."
+          ]
+        },
+        {
+          "title": "Tomball addresses outside the city",
+          "lines": [
+            "Lots in unincorporated Harris County get a pool permit from the Harris County Office of the County Engineer instead. The county asks for a site plan and a residential pool application, and it lists 10 business days for processing.",
+            "We’ve built out that way too. Our portfolio includes a project in the Decker Prairie and Rosehill area."
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Tomball pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "Building a pool",
+      "titleEm": "in Tomball",
       "questions": [
         {
-          "question": "Do you build custom pools in Tomball?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Tomball, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Tomball is our home base, and our portfolio includes a project in the Decker Prairie and Rosehill area.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "Where in Tomball is Island Life Custom Pools?",
+          "answer": "Our office is at 19723 Lake Stone Ct, Tomball, TX 77377. We’re open Monday to Friday from 8am to 7pm and Saturday from 8am to noon.",
+          "linkLabel": "Contact us",
+          "linkHref": "/contact/"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Which pool code does the City of Tomball use?",
+          "answer": "The 2021 International Swimming Pool and Spa Code. The city’s Building Division reviews the pool plans and inspects the work.",
+          "linkLabel": "See the Tomball Building Division",
+          "linkHref": "https://tomballtx.gov/197/Building-Division"
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "Is the $58,000 pool package available in Tomball?",
+          "answer": "Yes. It’s a 30' x 15' gunite pool with travertine coping, a mini pebble finish, LED lighting and 400 sq ft of concrete decking. It takes about 5 to 6 weeks to build.",
+          "linkLabel": "See the $58,000 pool package",
+          "linkHref": "/58k-pool-package/"
         },
         {
-          "question": "How much does a pool cost in Tomball?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
-        },
-        {
-          "question": "Who issues the pool permit in Tomball?",
-          "answer": "Inside Tomball city limits, the City of Tomball Building Division reviews swimming pool plans. The city has adopted the 2021 International Swimming Pool and Spa Code. Plans are submitted, and inspections booked, through the city's online portal."
+          "question": "What warranty comes with a Tomball pool?",
+          "answer": "The gunite carries a lifetime warranty. Plaster is covered for 15 years and craftsmanship for 3 years.",
+          "linkLabel": "See how we build",
+          "linkHref": "/custom-pools/#process"
         }
       ],
       "cta": "Request a free quote",
