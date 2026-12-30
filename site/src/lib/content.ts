@@ -2,6 +2,7 @@ import rawSettings from '../../content/settings.json';
 import rawBlog from '../../content/blog.json';
 import { homePrefix } from './nav';
 import { blockNames, defaultAnchors, type Block } from './blocks';
+import { isUpdateDay } from './article';
 import { withAssetUrls } from './assets';
 import { redirects } from './redirects.mjs';
 
@@ -80,7 +81,7 @@ const files = import.meta.glob<Omit<Post, 'slug'>>('../../content/posts/*.json',
 export const posts: Post[] = withAssetUrls(Object.entries(files)
   .map(([path, post]) => {
     const slug = path.split('/').pop()!.replace(/\.json$/, '');
-    if (!post.updated || post.updated < (post.date ?? '')) throw new Error(`content/posts/${slug}.json: set "Last updated" to the day the article last changed, on or after its date.`);
+    if (!isUpdateDay(post.updated, post.date)) throw new Error(`content/posts/${slug}.json: set "Last updated" to the day the article last changed, on or after its date.`);
     return {
       ...post,
       date: post.date ?? '',
