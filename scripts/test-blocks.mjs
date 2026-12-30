@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 // Stress test for the page builder: builds the site with extra temporary pages that every editor mistake we can
 // think of could produce (each section type with no content at all, every page with its sections reversed, every
@@ -11,6 +12,9 @@ const pagesDir = new URL('content/pages/', site);
 const postsDir = new URL('content/posts/', site);
 const outDir = 'dist-test';
 const { blockNames } = await import(new URL('src/lib/blocks.ts', site));
+// Runs the site's own copy of Astro with this copy of Node.
+const astro = fileURLToPath(new URL('node_modules/astro/bin/astro.mjs', site));
+const build = (out) => spawnSync(process.execPath, [astro, 'build', '--outDir', out], { cwd: site, encoding: 'utf8', env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' } });
 const temp = [];
 const write = (name, doc) => {
   writeFileSync(new URL(`${name}.json`, pagesDir), JSON.stringify(doc, null, 2));
@@ -84,8 +88,8 @@ try {
 
   for (let i = 0; i < 25; i += 1) writePost(`zz-test-post-${i}`, makePost());
 
-  const build = spawnSync('npx', ['astro', 'build', '--outDir', outDir], { cwd: site, encoding: 'utf8', env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' } });
-  assert.equal(build.status, 0, `Build failed:\n${(build.stdout + build.stderr).slice(-2500)}`);
+  const built = build(outDir);
+  assert.equal(built.status, 0, `Build failed:\n${(built.stdout + built.stderr).slice(-2500)}`);
 
   for (const name of temp) {
     const html = readFileSync(new URL(`${outDir}/client/${name}/index.html`, site), 'utf8');
@@ -115,13 +119,13 @@ try {
   // Mistakes that must stop the build: a post updated before it was published, and two sections with the same link name.
   const late = makePost();
   writePost('zz-test-post-late', { ...late, doc: { ...late.doc, date: '2099-01-01' } });
-  const early = spawnSync('npx', ['astro', 'build', '--outDir', `${outDir}-fail`], { cwd: site, encoding: 'utf8' });
+  const early = build(`${outDir}-fail`);
   assert.notEqual(early.status, 0, 'A post updated before it was published should stop the build');
   assert.match(early.stdout + early.stderr, /zz-test-post-late\.json/);
   rmSync(new URL('zz-test-post-late.json', postsDir));
 
   write('zz-test-dupe', { seoTitle: 'Dupe', blocks: [{ _template: 'overview', anchor: 'same' }, { _template: 'feature', anchor: 'same' }] });
-  const dupe = spawnSync('npx', ['astro', 'build', '--outDir', `${outDir}-fail`], { cwd: site, encoding: 'utf8' });
+  const dupe = build(`${outDir}-fail`);
   assert.notEqual(dupe.status, 0, 'A duplicate link name should stop the build');
   assert.match(dupe.stdout + dupe.stderr, /link name "same" is used by more than one section/);
 
