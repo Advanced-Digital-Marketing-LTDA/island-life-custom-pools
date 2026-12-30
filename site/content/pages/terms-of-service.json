@@ -1,0 +1,61 @@
+{
+  "seoTitle": "Terms of Service | Island Life Custom Pools",
+  "seoDescription": "The terms for using the Island Life Custom Pools website: quote requests, the payment calculator, photos and links to other websites.",
+  "blocks": [
+    {
+      "_template": "heading",
+      "label": "Terms",
+      "title": "Terms of",
+      "titleEm": "service.",
+      "intro": "These terms cover your use of islandlifecustompools.com, the website of Island Life Custom Pools, LLC (“we”, “us”)."
+    },
+    {
+      "_template": "prose",
+      "updated": "Last updated: December 30, 2026",
+      "sections": [
+        {
+          "title": "Quotes",
+          "lines": [
+            "Sending a quote request does not commit you or us to a project. The price, scope and schedule of your project are set in your written contract with us."
+          ]
+        },
+        {
+          "title": "Payment calculator",
+          "lines": [
+            "The calculator estimates a monthly payment from the numbers you enter. The lender sets your actual rate and payment."
+          ]
+        },
+        {
+          "title": "Photos and text",
+          "lines": [
+            "The photos and videos on this site are used with permission. Ask us before you reuse them or our text."
+          ]
+        },
+        {
+          "title": "Other websites",
+          "lines": [
+            "We link to lenders, city offices and social media. Their own terms apply on their sites."
+          ]
+        },
+        {
+          "title": "Your information",
+          "lines": [
+            "Our privacy policy, linked at the bottom of every page, explains what we collect and how we use it."
+          ]
+        },
+        {
+          "title": "Changes to these terms",
+          "lines": [
+            "When we change these terms, we post the new version here and update the date at the bottom."
+          ]
+        },
+        {
+          "title": "How to contact us",
+          "lines": [
+            "Call (832) 304-4092, use the contact page on this website, or write to Island Life Custom Pools, LLC, 19723 Lake Stone Ct, Tomball, TX 77377."
+          ]
+        }
+      ]
+    }
+  ]
+}
