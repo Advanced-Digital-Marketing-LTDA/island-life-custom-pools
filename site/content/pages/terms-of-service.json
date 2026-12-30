@@ -1,6 +1,7 @@
 {
   "seoTitle": "Terms of Service | Island Life Custom Pools",
   "seoDescription": "The terms for using the Island Life Custom Pools website: quote requests, the payment calculator, photos and links to other websites.",
+  "legal": true,
   "blocks": [
     {
       "_template": "heading",

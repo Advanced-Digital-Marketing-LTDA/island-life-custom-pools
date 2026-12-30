@@ -23,7 +23,8 @@ export const readingMinutes = (texts: string[]) => {
 };
 
 // A real day, written "2026-12-30" or in the longer form with a time that the editor saves.
-const isDay = (date = '') => {
+const isDay = (date?: string): date is string => {
+  if (!date) return false;
   const time = new Date(date);
   return /^\d{4}-\d{2}-\d{2}(T\S+)?$/.test(date) && !Number.isNaN(time.getTime())
     && new Date(`${date.slice(0, 10)}T00:00:00Z`).toISOString().startsWith(date.slice(0, 10));
@@ -31,7 +32,7 @@ const isDay = (date = '') => {
 
 // A post is updated on or after the day it was published. Only the days are compared, because the two forms can be mixed.
 export const isUpdateDay = (updated?: string, published?: string) =>
-  isDay(published) && isDay(updated) && updated!.slice(0, 10) >= published!.slice(0, 10);
+  isDay(published) && isDay(updated) && updated.slice(0, 10) >= published.slice(0, 10);
 
 // "2026-12-30" (or the longer form the editor saves) as "December 30, 2026".
 export const longDate = (date: string) => new Date(`${date.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { dateStyle: 'long', timeZone: 'UTC' });

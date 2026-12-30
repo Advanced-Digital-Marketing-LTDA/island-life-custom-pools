@@ -260,6 +260,7 @@ export default defineConfig({
           { ...str('seoTitle', 'Page title', 'Also the title in search results and browser tabs. The file name becomes the page address: "custom-patios" is /custom-patios/. The page named "home" is the front page: never delete it, or the site stops building.'), isTitle: true, required: true },
           text('seoDescription', 'Search description'),
           { type: 'boolean', name: 'noindex', label: 'Keep out of search results', description: 'For pages such as the thank-you page: search engines skip the page and it is left out of the sitemap.' },
+          { type: 'boolean', name: 'legal', label: 'Legal page', description: 'For the privacy policy and the terms: the footer link sits in the bottom line, beside the copyright.' },
           {
             type: 'object',
             name: 'blocks',
