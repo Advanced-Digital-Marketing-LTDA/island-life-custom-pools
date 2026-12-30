@@ -11,7 +11,7 @@ const read = (path) => readFileSync(new URL(path, site), 'utf8');
 const json = (path) => JSON.parse(read(path));
 const escapeHtml = (text) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const { blockNames, defaultAnchors, overlayBlocks, quoteBlocks } = await import(new URL('src/lib/blocks.ts', site));
-const { textParts, readingMinutes } = await import(new URL('src/lib/article.ts', site));
+const { isUpdateDay, longDate, readingMinutes, textParts } = await import(new URL('src/lib/article.ts', site));
 const { redirects } = await import(new URL('src/lib/redirects.mjs', site));
 const settings = json('content/settings.json');
 const { quote: { interests } } = settings;
@@ -167,7 +167,7 @@ for (let run = 0; run < 500; run += 1) {
   const label = pick(['our gallery', 'the CDC', '58,000']);
   const inside = pick(['/gallery/', '#quote', '/custom-pools/#process']);
   const outside = pick(['https://example.com/a?b=c', 'http://example.org/']);
-  const unsafe = pick(['javascript:alert(1)', '//example.com', 'data:text/html,x', 'gallery']);
+  const unsafe = pick(['javascript:alert(1)', '//example.com', '/\\example.com', 'data:text/html,x', 'gallery']);
   const [before, after] = [words(1 + run % 7), words(1 + run % 5)];
   for (const [href, external] of [[inside, false], [outside, true]]) {
     const text = `${before} [${label}](${href}) ${after}`;
@@ -177,9 +177,25 @@ for (let run = 0; run < 500; run += 1) {
   }
   const plain = `${before} [${label}](${unsafe}) ${after}`;
   assert.deepEqual(textParts(plain), [{ text: plain }], `This should stay as text: ${plain}`);
-  const count = 1 + Math.floor(Math.random() * 3000);
-  const minutes = readingMinutes([new Array(count).fill('pool').join(' ')]);
+  // Extra spaces do not count as words, and the words add up over several texts. Lengths sit where one word more or less changes the answer.
+  const seen = Array.from({ length: 200 * (1 + run % 9) + pick([-1, 0, 1]) }, () => pick(['pool', `[pool](${inside})`, `[pool](${outside})`]));
+  const cut = Math.floor(Math.random() * seen.length);
+  const count = seen.length;
+  const minutes = readingMinutes([seen.slice(0, cut), seen.slice(cut)].map((list) => ` ${list.join(pick([' ', '  ', '\n']))} `));
   assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
+}
+
+// Dates, over generated days: a post cannot be updated before it was published, whichever form the dates are saved in.
+for (let run = 0; run < 500; run += 1) {
+  const published = new Date(Date.UTC(2000 + Math.floor(Math.random() * 60), Math.floor(Math.random() * 12), 1 + Math.floor(Math.random() * 28)));
+  const shift = (days) => new Date(published.getTime() + days * 86_400_000).toISOString();
+  const form = (iso) => pick([iso, iso.slice(0, 10)]);
+  const gap = 1 + Math.floor(Math.random() * 900);
+  for (const days of [0, gap]) assert.ok(isUpdateDay(form(shift(days)), form(shift(0))), `An update ${days} days after ${shift(0)} should be accepted`);
+  assert.ok(!isUpdateDay(form(shift(-gap)), form(shift(0))), `An update ${gap} days before ${shift(0)} should be refused`);
+  for (const bad of [undefined, '', words(2), `${2000 + run}-13-01`, `${2000 + run}-02-30`]) assert.ok(!isUpdateDay(bad, ''), `This is not a day: ${bad}`);
+  const [, month, day, year] = longDate(form(shift(0))).match(/^(\w+) (\d+), (\d+)$/) ?? [];
+  assert.equal(new Date(`${month} ${day}, ${year} UTC`).getTime(), published.getTime(), `${shift(0)} is written as the wrong day`);
 }
 
 // Posts, and the 404 page.
@@ -190,12 +206,17 @@ for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => na
   assert.ok(html.includes(`<title>${escapeHtml(post.seoTitle)}</title>`), `Wrong title on /blog/${slug}`);
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1, `/blog/${slug} needs exactly one h1`);
   // Everything an editor writes for the article is on its page, and the date it last changed is shown, described and in the sitemap.
-  const shown = (text) => textParts(text).every((part) => html.includes(escapeHtml(part.text).replaceAll("'", '&#39;')) && (!part.href || html.includes(`href="${escapeHtml(part.href)}"`)));
-  for (const text of [post.excerpt, ...(post.takeaways ?? []), ...(post.questions ?? []).flatMap((item) => [item.question, item.answer]), ...post.sections.flatMap((section) => [...(section.paragraphs ?? []).map((paragraph) => paragraph.text), ...(section.bullets ?? [])])]) {
-    assert.ok(shown(text), `/blog/${slug} does not show: ${text}`);
-  }
+  // Titles, the summary, takeaways and questions are plain text; paragraphs, bullets and answers can hold links.
+  const written = (text) => escapeHtml(text).replaceAll("'", '&#39;');
+  const linked = (text) => textParts(text).map((part) => (!part.href ? written(part.text)
+    : `<a href="${escapeHtml(part.href)}"${part.external ? ' target="_blank" rel="noopener"' : ''}>${written(part.text)}${part.external ? '<span class="sr-only"> (opens in a new tab)</span>' : ''}</a>`)).join('');
+  const [sections, questions] = [post.sections, post.questions ?? []];
+  const plainTexts = [post.excerpt, ...(post.takeaways ?? []), ...sections.map((section) => section.title), ...questions.map((item) => item.question)];
+  const linkTexts = [...questions.map((item) => item.answer), ...sections.flatMap((section) => [...(section.paragraphs ?? []).map((paragraph) => paragraph.text), ...(section.bullets ?? [])])];
+  for (const text of plainTexts) assert.equal(textParts(text).some((part) => part.href), false, `/blog/${slug} has a link where links do not work: ${text}`);
+  for (const text of [...plainTexts.map(written), ...linkTexts.map(linked)]) assert.ok(html.includes(`>${text}<`), `/blog/${slug} does not show: ${text}`);
   const day = post.updated.slice(0, 10);
-  assert.ok(html.includes(`<time datetime="${day}">`) && html.includes(`"dateModified":"${post.updated}"`), `/blog/${slug} should show and describe the day it was last updated`);
+  assert.ok(html.includes(`<time datetime="${day}">${longDate(day)}</time>`) && html.includes(`"dateModified":"${post.updated}"`), `/blog/${slug} should show and describe the day it was last updated`);
   assert.ok(postSitemap.includes(`/blog/${slug}/</loc><lastmod>${post.updated}</lastmod>`), `The sitemap should give the day /blog/${slug} was last updated`);
 }
 assert.match(read('dist/client/404.html'), /Page not found/);
