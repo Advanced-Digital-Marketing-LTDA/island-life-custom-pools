@@ -1,14 +1,14 @@
 {
-  "seoTitle": "Pool Builders in Cypress, TX | Island Life Custom Pools",
-  "seoDescription": "Owner-led pool builders in Cypress, TX. Custom gunite pools from $58,000, a 3D design before we dig, and guidance through Harris County permits. Get a free quote.",
+  "seoTitle": "Cypress Pool Builders | Custom Pools in Cypress, TX",
+  "seoDescription": "Cypress pool builders 13 miles away in Tomball. Custom gunite pools from $58,000, a 3D design and help with your Harris County pool permit. Get a free quote.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builders in Cypress",
+      "eyebrow": "Cypress pool builders",
       "title": "Pool builders",
       "italicTitle": "in Cypress, TX",
-      "introduction": "Custom gunite pools start at $58,000, and you see yours in a 3D design before we break ground. Island Life Custom Pools builds pools, spas, patios and outdoor kitchens for Cypress homeowners. We’re owner-led pool builders based in Tomball, about 13 miles from Cypress.",
+      "introduction": "From our Tomball office it’s about 13 miles to Cypress. Our custom gunite pools start at $58,000. Add a waterfall, slide, spa or patio and see it all in 3D before we dig.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-sunset-reflections.webp",
@@ -20,13 +20,17 @@
       "_template": "prose",
       "sections": [
         {
-          "title": "Pool permits and local rules in Cypress, TX",
+          "title": "How the permit fits your schedule",
           "lines": [
-            "Cypress is not an incorporated city, so the Harris County Office of the County Engineer issues pool permits for most homes.",
-            "- Outside the floodplain: the county asks for a site plan and a pool permit application. No inspection is required.",
-            "- Inside the floodplain: the county also needs a pool electric disconnect drawing and an As-Built Certificate. The soil we dig out has to be hauled off or permitted.",
-            "- Timing: the county lists 10 business days to process a pool permit, and the permit is valid for 6 months.",
-            "If your home sits inside a city’s limits, that city’s permit office handles the pool instead."
+            "Cypress isn’t an incorporated city, so Harris County issues the pool permit for homes in the unincorporated area. The county lists 10 business days to process it, and the permit is valid for 6 months.",
+            "Our package build takes about 5 to 6 weeks, which fits inside that window with room for weather."
+          ]
+        },
+        {
+          "title": "What happens to the dirt",
+          "lines": [
+            "A pool dig leaves a pile of soil. Harris County requires that soil to leave the site or be permitted under its floodplain regulations. Spreading it around the yard without a permit isn’t allowed.",
+            "Ask any builder you’re comparing where the dirt goes and whether hauling is in the price."
           ]
         }
       ]
@@ -36,14 +40,14 @@
       "anchor": "cost",
       "label": "",
       "title": "What a pool costs in Cypress",
-      "lede": "Custom gunite pools start at $58,000 with our pool package, which takes about 5 to 6 weeks to build. The package includes:",
+      "lede": "Our $58,000 package takes about 5 to 6 weeks to build. It includes:",
       "checklist": [
-        "A 30' x 15' gunite pool",
+        "A 30' x 15' gunite pool with steps and a bench",
+        "Travertine coping and porcelain waterline tile",
         "Mini pebble finish",
-        "Travertine coping",
-        "LED lighting",
-        "Automation",
-        "400 sq ft of decking"
+        "Multi-color LED lighting and automation",
+        "Variable-speed pump and automatic water level",
+        "400 sq ft of concrete decking"
       ],
       "ctaLabel": "See the $58,000 pool package",
       "ctaHref": "/58k-pool-package/"
@@ -53,8 +57,8 @@
       "image": "/images/gallery-rock-slide-glow.webp",
       "imageAlt": "Rock waterfall and slide",
       "eyebrow": "",
-      "title": "Financing for your Cypress pool",
-      "text": "Your final price depends on size, shape, features and the rest of the backyard. We offer financing to qualified buyers. Use our payment estimator to see a monthly number before you call.",
+      "title": "Add a slide or a rock waterfall",
+      "text": "Extras like these move the price above the package. Financing for qualified buyers spreads the cost, and the payment estimator shows what a month looks like.",
       "linkLabel": "See financing options",
       "linkHref": "/financing/"
     },
@@ -62,7 +66,7 @@
       "_template": "process",
       "anchor": "process",
       "label": "Our process",
-      "title": "How a Cypress pool build works",
+      "title": "Your Cypress pool, step by step",
       "titleEm": "",
       "intro": "",
       "cta": "See the build, step by step",
@@ -70,24 +74,24 @@
       "layout": "list",
       "steps": [
         {
-          "title": "Design consult",
-          "description": "Free design consult at your home."
+          "title": "Consult at your home",
+          "description": "We look at the yard and hear what you want. No charge."
         },
         {
-          "title": "3D design",
-          "description": "3D design of your pool and backyard."
+          "title": "3D model",
+          "description": "You see the pool and yard together and make changes."
         },
         {
-          "title": "Permitting",
-          "description": "Permitting with Harris County (or your city) and your HOA."
+          "title": "County and HOA",
+          "description": "We guide you through the Harris County permit and your HOA’s approval."
         },
         {
-          "title": "Build",
-          "description": "Build, with weekly updates from the owner and crew lead."
+          "title": "Dig to plaster",
+          "description": "Excavation, plumbing, steel, gunite, tile, decking and plaster, with an update each week."
         },
         {
-          "title": "Walkthrough",
-          "description": "Equipment walkthrough when we finish."
+          "title": "Pool school",
+          "description": "We teach you the equipment before we leave."
         }
       ]
     },
@@ -99,27 +103,27 @@
       "questions": [
         {
           "question": "Who issues pool permits in Cypress, TX?",
-          "answer": "For most Cypress homes, the Harris County Office of the County Engineer issues the permit, because Cypress is not an incorporated city. If your home is inside a city’s limits, that city issues it."
+          "answer": "The Harris County Office of the County Engineer, for homes in the unincorporated area. You submit a site plan and a residential pool application.",
+          "linkLabel": "See the Harris County pool permit",
+          "linkHref": "https://oce.harriscountytx.gov/Services/Permits/Permits-A-to-Z/Swimming-Pool"
         },
         {
-          "question": "How long does a Harris County pool permit take?",
-          "answer": "The county lists 10 business days to process a residential pool permit, and the permit is valid for 6 months. Floodplain lots also need a pool electric disconnect drawing and an As-Built Certificate."
+          "question": "Can I use the dug-out soil to raise my yard?",
+          "answer": "Only with a permit. Harris County says excavated soil has to be removed from the site or permitted under its floodplain regulations."
         },
         {
-          "question": "Can you build a pool in the floodplain in Cypress?",
-          "answer": "Yes. Harris County allows pools in the floodplain with a pool electric disconnect drawing and an As-Built Certificate. The soil we dig out has to leave the site or be permitted."
+          "question": "Can you build a pool on a Cypress floodplain lot?",
+          "answer": "Yes. The county allows it with a pool electric disconnect drawing up front and an As-Built Certificate at the end."
         },
         {
-          "question": "Is the $58,000 pool package available in Cypress?",
-          "answer": "Yes. Cypress is in our service area. You get a 30' x 15' gunite pool, mini pebble finish, travertine coping, LED lighting, automation and 400 sq ft of decking.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Do you work with HOAs in Cypress?",
+          "answer": "Yes. HOA approval is part of the permitting step, and we guide you through it alongside the county permit."
         },
         {
-          "question": "Can I see my Cypress pool before it’s built?",
-          "answer": "Yes. Your free design consult leads to a 3D model of your pool and backyard, so you can make changes before we dig.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "What does a rock waterfall with a slide look like?",
+          "answer": "We built one with a waterslide curving down the side of a rock grotto and a waterfall down the front.",
+          "linkLabel": "See the grotto and waterslide",
+          "linkHref": "/portfolio-rock-grotto-waterslide/"
         }
       ],
       "cta": "Request a free quote",
@@ -128,9 +132,9 @@
     {
       "_template": "callToAction",
       "label": "",
-      "title": "Request a free quote",
-      "titleEm": "for your Cypress pool",
-      "text": "Tell us what you’re picturing for your Cypress backyard. Every quote comes with a free design consult.",
+      "title": "Start your Cypress pool",
+      "titleEm": "with a free quote",
+      "text": "Send us your ZIP code and a few lines about the yard. We’ll set up your design consult.",
       "button": "Request a free quote",
       "buttonHref": "#quote",
       "callLabel": "Prefer to talk?"

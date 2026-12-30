@@ -1,14 +1,14 @@
 {
-  "seoTitle": "Custom Pool Builder Inside the Loop, Houston, TX | Island Life",
-  "seoDescription": "Custom pool builder for homes inside the Loop in Houston, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoTitle": "Pool Builder Inside the Loop, Houston | Island Life",
+  "seoDescription": "Planning a pool inside Loop 610? See Houston’s 15-day review, deed restriction checks and West University Place’s separate rules. Free 3D design consult.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder inside the Loop",
-      "title": "Custom pool builder",
-      "italicTitle": "inside the Loop, Houston.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes inside the Loop in Houston, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "eyebrow": "Inner Loop pool builder",
+      "title": "Custom pools",
+      "italicTitle": "inside the Loop",
+      "introduction": "Inner Loop projects start with paperwork: a city permit, a deed restriction check and sometimes a floodplain permit. Island Life Custom Pools guides you through it, then builds the pool, spa and patio you approved in 3D.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-patio-dining.webp",
@@ -19,92 +19,94 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder inside the Loop",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your home inside the Loop.",
+      "label": "Small-yard ideas",
+      "title": "Make a compact yard do more.",
+      "lede": "When space is tight, each piece should earn its spot. These work well together on a city lot.",
       "checklist": [
-        "Pool and spa design planned around your inside-the-Loop property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "A long, narrow pool along the fence",
+        "A raised spa that spills into the pool",
+        "Water features set into a wall",
+        "A covered patio that opens to the water"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/fireplace-kitchen-stone.webp",
       "imageAlt": "Fireplace and kitchen cabinets",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "Indoor comfort, outdoors",
+      "title": "Put the kitchen by the pool.",
+      "text": "A fireplace and built-in cabinets under cover turn a small patio into a second living room. We draw them with the pool so the doors, seating and water line up.",
+      "linkLabel": "See outdoor kitchens",
+      "linkHref": "/outdoor-kitchens/"
     },
     {
       "_template": "prose",
       "sections": [
         {
-          "title": "Pool permits inside the Loop",
+          "title": "City of Houston permit, step by step",
           "lines": [
-            "Most homes inside the Loop are in the City of Houston, so a new pool needs a City of Houston residential pool permit under Chapter 43 of the city code. Plans are filed online through iPermits and ProjectDox.",
-            "Plan review takes about 15 business days, and the permit is valid for 6 months. The Houston Health Department inspects the pool separately.",
-            "West University Place sits inside the Loop but is its own city, with its own permit office."
+            "Chapter 43 of the city code covers swimming pools. For a home in Houston city limits:",
+            "- Apply in the iPermits portal and pay the plan review fee",
+            "- Upload the full set of plans to ProjectDox",
+            "- Allow about 15 business days for processing",
+            "- Keep the plans and permit on site for each inspection",
+            "The permit is valid for 6 months. Health Department inspections are booked by phone, apart from the city’s online system."
           ]
         },
         {
-          "title": "Pools on floodplain lots",
+          "title": "West University Place has its own rules",
           "lines": [
-            "In the City of Houston, a lot in a mapped floodplain needs a separate floodplain permit for the pool. The application includes:",
-            "- A mitigation plan",
-            "- A topographic survey",
-            "- Pool cross sections",
-            "- A conveyance analysis, when the lot is in a conveyance zone",
-            "Inspections include elevation certificates and a Pre-Fill Mitigation Certificate before the pool is filled."
+            "West U is a separate city inside the Loop. Its pool packet asks for:",
+            "- An on-ground staked survey sealed by a licensed surveyor",
+            "- Pool plans and calculations sealed by a professional engineer",
+            "- An electrical load analysis",
+            "- Signed and sealed drainage plans, with as-built drainage plans before you use the pool",
+            "- Letters to eight neighbors, which the city mails before it issues the permit"
           ]
         },
         {
-          "title": "Deed restrictions",
+          "title": "Check your deed restrictions",
           "lines": [
-            "Many Houston neighborhoods have recorded deed restrictions. They are private agreements that bind every owner in the subdivision, and they can limit how a property is used.",
-            "Copies come from the county clerk. For homes inside the Loop, that is the Harris County Clerk."
+            "Many Houston subdivisions have recorded deed restrictions that bind each owner. For homes inside the Loop, the Harris County Clerk keeps the copies. Read yours before the design starts."
           ]
         }
       ]
     },
     {
       "_template": "faq",
-      "label": "Inside-the-Loop pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "label": "Inner Loop pool questions",
+      "title": "Paperwork first,",
+      "titleEm": "then the pool",
       "questions": [
         {
-          "question": "Do you build custom pools inside the Loop?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes inside the Loop in Houston, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Downtown Houston is about 31 miles from Tomball, where we are based.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
-        },
-        {
-          "question": "Do I need a permit for a pool inside the Loop?",
-          "answer": "Yes. Homes in the City of Houston need a residential pool permit under Chapter 43, filed through iPermits and ProjectDox. Review takes about 15 business days, the permit is valid for 6 months, and the Houston Health Department inspects the pool separately. West University Place issues its own permits.",
+          "question": "How long does a Houston pool permit take?",
+          "answer": "The city lists 15 business days for processing, and the permit is valid for 6 months.",
           "linkLabel": "See the City of Houston pool permit",
           "linkHref": "https://www.houstonpermittingcenter.org/hpwcode1141"
         },
         {
-          "question": "What if my lot is in the floodplain?",
-          "answer": "In the City of Houston, the pool needs a separate floodplain permit. It calls for a mitigation plan, a topographic survey and pool cross sections, plus a conveyance analysis in a conveyance zone. A Pre-Fill Mitigation Certificate comes before the pool is filled.",
+          "question": "What if my Inner Loop lot is in the floodplain?",
+          "answer": "You need a floodplain permit too. The city asks for a mitigation plan, a topographic survey and pool cross sections, plus a conveyance analysis if the lot is in a conveyance zone. If you bring in fill dirt, a Pre-Fill Mitigation Certificate and inspection come first.",
           "linkLabel": "See the floodplain pool permit",
           "linkHref": "https://www.houstonpermittingcenter.org/hpwfmo1026"
         },
         {
-          "question": "Do deed restrictions affect my pool?",
-          "answer": "They can. Deed restrictions are private agreements recorded for a subdivision, and they bind every owner in it. Copies come from the Harris County Clerk, so check yours before the design starts.",
+          "question": "Can deed restrictions affect my pool?",
+          "answer": "Yes. They’re private agreements that limit how property in a subdivision is used, and they pass from owner to owner.",
           "linkLabel": "Read about Houston deed restrictions",
           "linkHref": "https://www.houstontx.gov/planning/Neighborhood/deed_restr.html"
         },
         {
-          "question": "How much does a pool cost inside the Loop?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Which pool code does West University Place use?",
+          "answer": "The 2021 International Swimming Pool and Spa Code and the 2020 National Electrical Code.",
+          "linkLabel": "See West U’s pool packet",
+          "linkHref": "https://westutx.gov/DocumentCenter/View/253/Swimming-Pool-Packet-PDF"
+        },
+        {
+          "question": "Do you have an example of a narrow pool?",
+          "answer": "Yes. One of our projects pairs a long, narrow pool with a round raised spa and three sheets of water from a stone wall.",
+          "linkLabel": "See the narrow pool",
+          "linkHref": "/portfolio-round-spa-sheer-descents/"
         }
       ],
       "cta": "Request a free quote",

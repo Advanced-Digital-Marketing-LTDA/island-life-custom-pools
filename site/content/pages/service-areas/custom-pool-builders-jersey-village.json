@@ -1,14 +1,14 @@
 {
-  "seoTitle": "Custom Pool Builder in Jersey Village, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Jersey Village, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoTitle": "Jersey Village Pool Builder | Custom Pools & Spas",
+  "seoDescription": "Custom pool builder for Jersey Village, TX. Learn about the city’s 90-day pool permit, 2024 pool code and drainage rule, and see your pool in 3D first.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Jersey Village",
-      "title": "Custom pool builder",
-      "italicTitle": "in Jersey Village, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Jersey Village, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "eyebrow": "Jersey Village pool builder",
+      "title": "Custom pools and spas",
+      "italicTitle": "in Jersey Village, TX",
+      "introduction": "A Jersey Village pool permit is good for 90 days, so the design should be settled before the clock starts. Island Life Custom Pools works that out with you in 3D, then builds the pool, spa and patio.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-green-light-terrace.webp",
@@ -19,59 +19,82 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Jersey Village",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Jersey Village home.",
+      "label": "Decide it up front",
+      "title": "Four choices to make before the permit.",
+      "lede": "Changing your mind on screen is easy. Settle these at the design stage and the permit days go to building.",
       "checklist": [
-        "Pool and spa design planned around your Jersey Village property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "Pool shape, depth and where the steps go",
+        "Spa, water wall or both",
+        "Deck material and how far it runs",
+        "Where the equipment sits and drains"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/gallery-water-wall.webp",
       "imageAlt": "Stone water wall",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "Water you can hear",
+      "title": "A stone wall with water running down it.",
+      "text": "A water wall adds sound and movement without taking up much of the yard. We show you its height and stone in the 3D design, next to the pool and spa.",
+      "linkLabel": "See custom pool design",
+      "linkHref": "/custom-pools/"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "The city’s pool permit",
+          "lines": [
+            "Jersey Village runs its own permits through an online portal. The city has adopted the 2024 International Swimming Pool and Spa Code.",
+            "First reviews usually get a response in 3 to 5 days. A pool or spa permit of any size is then valid for 90 days."
+          ]
+        },
+        {
+          "title": "Where pool water can drain",
+          "lines": [
+            "Jersey Village doesn’t allow a pool to be drained into the storm sewer or the street. The water goes to the sanitary sewer, and that includes saltwater pools.",
+            "Rain from the deck is different. The city directs deck drains to the storm sewer."
+          ]
+        },
+        {
+          "title": "Lots in a flood hazard area",
+          "lines": [
+            "Properties in a FEMA special flood hazard area go through a development review on top of the pool permit."
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Jersey Village pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "Good to know",
+      "titleEm": "before you build here",
       "questions": [
         {
-          "question": "Do you build custom pools in Jersey Village?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Jersey Village, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Jersey Village is about 19 miles from Tomball, where we are based.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "How long is a pool permit valid in Jersey Village?",
+          "answer": "90 days, for a pool or spa of any size.",
+          "linkLabel": "See Jersey Village residential permits",
+          "linkHref": "https://www.jerseyvillage.gov/389/Residential-Building-Permits"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Which pool code applies in Jersey Village?",
+          "answer": "The 2024 International Swimming Pool and Spa Code. Electrical work follows the 2017 National Electrical Code.",
+          "linkLabel": "See the city’s adopted codes",
+          "linkHref": "https://www.jerseyvillage.gov/343/Applicable-Codes-and-Permit-Applications"
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "Can I drain my pool into the street?",
+          "answer": "No. The city’s pool drainage agreement sends pool water to a sanitary sewer cleanout, never the street or storm sewer."
         },
         {
-          "question": "How much does a pool cost in Jersey Village?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Will a new fence or driveway need its own permit?",
+          "answer": "Jersey Village requires a permit to replace more than 25 feet of fence and to change a driveway or sidewalk. Plan for both if they’re part of your backyard project."
         },
         {
-          "question": "Who issues the pool permit in Jersey Village?",
-          "answer": "The City of Jersey Village issues pool permits and has adopted the 2018 International Swimming Pool and Spa Code. The city inspects a pool at three stages: belly steel, deck and final. A lot in a FEMA special flood hazard area also goes through a development review on top of the permit."
+          "question": "How far is Island Life from Jersey Village?",
+          "answer": "About 19 miles. Our office is in Tomball, and your design consult is free with a quote request.",
+          "linkLabel": "Contact us",
+          "linkHref": "/contact/"
         }
       ],
       "cta": "Request a free quote",

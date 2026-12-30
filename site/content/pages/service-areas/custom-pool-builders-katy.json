@@ -1,14 +1,14 @@
 {
   "seoTitle": "Custom Pool Builder in Katy, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Katy, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoDescription": "Your Katy address could be in the city, Harris County or Fort Bend County, and each has its own pool rules. See which apply and get a free 3D design consult.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Katy",
+      "eyebrow": "Katy pool builder",
       "title": "Custom pool builder",
-      "italicTitle": "in Katy, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Katy, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "italicTitle": "in Katy, TX",
+      "introduction": "We built a family pool in Katy, and we’d like to build yours. Island Life Custom Pools designs pools with tanning ledges, spas, water features and shaded places to sit, all planned in 3D.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/gallery-house-pool-loungers.webp",
@@ -19,59 +19,88 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Katy",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Katy home.",
+      "label": "Family pools",
+      "title": "A pool the whole family will use.",
+      "lede": "Start with who’s swimming. Small kids, teenagers and grandparents each want something different, and one gunite pool can handle all three.",
       "checklist": [
-        "Pool and spa design planned around your Katy property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "Tanning ledge for little ones and loungers",
+        "Entry steps and a built-in bench",
+        "Raised spa within sight of the pool",
+        "Water blades, bubblers and color lighting"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/gallery-purple-water-blade.webp",
       "imageAlt": "Water blade and pool",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "Built around your evenings",
+      "title": "Color in the water, a sheet of water off the wall.",
+      "text": "A water blade drops a thin sheet of water into the pool, and LED lights change its color at night. Your 3D design shows where each one goes before you commit.",
+      "linkLabel": "See our gallery",
+      "linkHref": "/gallery/"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "Katy pool permits depend on your address",
+          "lines": [
+            "Many homes with a Katy address, including those in Cinco Ranch, are outside the city limits. Find your jurisdiction first."
+          ]
+        },
+        {
+          "title": "City of Katy",
+          "lines": [
+            "The city requires a permit for in-ground pools, above-ground pools and hot tubs, and it uses the 2021 International Swimming Pool and Spa Code. Work can’t begin until the fees are paid and the permit is posted at the job site."
+          ]
+        },
+        {
+          "title": "Unincorporated Fort Bend County",
+          "lines": [
+            "A residential pool outside the special flood hazard area doesn’t need a county development permit. Inside it, you need the permit before work starts."
+          ]
+        },
+        {
+          "title": "Unincorporated Harris County",
+          "lines": [
+            "The county requires a permit for in-ground pools, in or out of the floodplain. It asks for a site plan and application, plus an electric disconnect drawing and As-Built Certificate in the floodplain."
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Katy pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "City, Harris or Fort Bend?",
+      "titleEm": "Katy pool answers",
       "questions": [
         {
-          "question": "Do you build custom pools in Katy?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Katy, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Katy is about 33 miles from Tomball, where we are based, and our portfolio includes a family pool we built in Katy.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "Do I need a pool permit in Cinco Ranch?",
+          "answer": "Cinco Ranch is outside Katy city limits, so the county’s rules apply. In Fort Bend County, a residential pool outside the special flood hazard area doesn’t need a development permit. Harris County requires a permit for in-ground pools.",
+          "linkLabel": "See Fort Bend County permits",
+          "linkHref": "https://www.fortbendcountytx.gov/government/departments/county-services/engineering/permits"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Does the City of Katy require a permit for a hot tub?",
+          "answer": "Yes. Hot tubs are on the city’s permit list along with in-ground and above-ground pools.",
+          "linkLabel": "See City of Katy permits",
+          "linkHref": "https://www.cityofkaty.com/government/city-departments/building-permits"
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "Can we get a shallow area for small children?",
+          "answer": "Yes. A tanning ledge gives kids shallow water to play in, and it holds loungers for the adults.",
+          "linkLabel": "See a pool with a tanning ledge",
+          "linkHref": "/portfolio-round-spa-sheer-descents/"
         },
         {
-          "question": "How much does a pool cost in Katy?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
+          "question": "Do you come to Katy for the design consult?",
+          "answer": "Yes. Katy is about 33 miles from our Tomball office, and the consult is free with your quote."
+        },
+        {
+          "question": "What will change the price of a Katy pool?",
+          "answer": "The pool’s size comes first, then the spa, water features, finish and decking. Your quote covers the design you approve in 3D.",
           "linkLabel": "See financing options",
           "linkHref": "/financing/"
-        },
-        {
-          "question": "Who issues the pool permit in Katy?",
-          "answer": "Inside Katy city limits, the City of Katy requires a permit for in-ground and above-ground pools and for hot tubs. Many homes with a Katy address, such as those in Cinco Ranch, are outside city limits in unincorporated Harris or Fort Bend County. The permit office depends on where the home sits."
         }
       ],
       "cta": "Request a free quote",

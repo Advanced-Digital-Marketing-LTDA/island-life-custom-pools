@@ -1,14 +1,14 @@
 {
   "seoTitle": "Custom Pool Builder in Houston, TX | Island Life",
-  "seoDescription": "Custom pool builder serving Houston, TX. See your pool in 3D before we build, and request a free design consultation from Island Life Custom Pools.",
+  "seoDescription": "Houston custom pool builder for homes and commercial sites. Learn the city’s 18-inch permit rule and floodplain steps, then see your pool in 3D before we dig.",
   "blocks": [
     {
       "_template": "pageHero",
       "homeLabel": "Home",
-      "eyebrow": "Pool builder in Houston",
+      "eyebrow": "Houston pool builder",
       "title": "Custom pool builder",
-      "italicTitle": "in Houston, TX.",
-      "introduction": "Island Life Custom Pools designs and builds custom pools and spas for homes in Houston, Texas, with patios, covers, and outdoor kitchens planned around them. See your pool in a custom 3D model before construction begins.",
+      "italicTitle": "in Houston, TX",
+      "introduction": "Island Life Custom Pools is run by native Houstonians. We design and build pools, spas, patios and outdoor kitchens across the city, and our work includes a commercial pool on Post Oak near the Galleria.",
       "ctaLabel": "Request a free quote",
       "ctaHref": "#quote",
       "image": "/images/freeform-pool-cabana.webp",
@@ -19,59 +19,85 @@
     {
       "_template": "overview",
       "anchor": "overview",
-      "label": "Pool builder in Houston",
-      "title": "Your pool, planned with your yard.",
-      "lede": "Whether you want a pool and spa, a covered patio, an outdoor kitchen, or all three, we plan them together for your Houston home.",
+      "label": "Homes and commercial sites",
+      "title": "Designed for a big, busy city.",
+      "lede": "A Houston project can mean a compact patio pool, a large family backyard or a commercial pool. We start each one with a 3D design.",
       "checklist": [
-        "Pool and spa design planned around your Houston property",
-        "Water features and lighting",
-        "Patios and patio covers planned with the pool",
-        "Outdoor kitchens, fire pits, and fireplaces"
+        "Freeform and geometric gunite pools",
+        "Raised spas and rock waterfalls",
+        "Cabanas, patio covers and outdoor kitchens",
+        "Commercial pool construction"
       ]
     },
     {
       "_template": "feature",
       "image": "/images/travertine-pool-loungers.webp",
       "imageAlt": "Pool and travertine deck",
-      "eyebrow": "See it before we build it",
-      "title": "Planned in 3D, then built.",
-      "text": "Your free design consult leads into a custom 3D design of your pool and outdoor space, so you can see it come to life before construction begins. We keep you informed about what comes next.",
-      "linkLabel": "Request a free design consult",
-      "linkHref": "#quote"
+      "eyebrow": "See it first",
+      "title": "Travertine or concrete? Look at both.",
+      "text": "Deck material changes the look of a pool and the price. In your 3D design you can compare finishes and layouts for your own yard, then decide.",
+      "linkLabel": "See the 3D design software",
+      "linkHref": "/gallery/#3d-design"
+    },
+    {
+      "_template": "prose",
+      "sections": [
+        {
+          "title": "What counts as a pool in Houston",
+          "lines": [
+            "The City of Houston defines a swimming pool as anything that holds water for swimming or bathing and is more than 18 inches deep at any point. That covers above-ground and indoor pools too.",
+            "A new pool at a home or a commercial building needs a city swimming pool permit. The Houston Health Department inspects it as well as the building inspectors."
+          ]
+        },
+        {
+          "title": "If the lot is in a floodplain",
+          "lines": [
+            "A new residential pool in the floodplain also needs a floodplain development permit from the Floodplain Management Office:",
+            "- The city lists 1 to 3 business days for processing",
+            "- The permit is valid for 5 years",
+            "- It has to be paid before construction and posted where it can be seen from the street",
+            "- Inspectors visit before construction and at the end"
+          ]
+        },
+        {
+          "title": "Houston address, county permit",
+          "lines": [
+            "Some homes with a Houston mailing address are outside the city limits. In unincorporated Harris County, the Office of the County Engineer issues the pool permit instead."
+          ]
+        }
+      ]
     },
     {
       "_template": "faq",
       "label": "Houston pool questions",
-      "title": "Before you build",
-      "titleEm": "a custom pool.",
+      "title": "Pool permits and projects",
+      "titleEm": "in Houston",
       "questions": [
         {
-          "question": "Do you build custom pools in Houston?",
-          "answer": "Yes. Island Life Custom Pools designs and builds custom pools and spas for homes in Houston, Texas, along with patios, patio covers, and outdoor kitchens. Your free design consultation comes with every quote request. Downtown Houston is about 31 miles from Tomball, where we are based, and our portfolio includes a commercial pool on Post Oak near the Galleria.",
-          "linkLabel": "See custom pool design",
-          "linkHref": "/custom-pools/"
+          "question": "How deep can a pool be in Houston without a permit?",
+          "answer": "The city’s definition of a swimming pool starts at more than 18 inches deep. Anything deeper falls under the pool rules.",
+          "linkLabel": "See Houston’s pool definition",
+          "linkHref": "https://www.houstonpermittingcenter.org/hpwfmo1026"
         },
         {
-          "question": "What can I build with my pool?",
-          "answer": "We plan the pool, spa, patio, outdoor kitchen, and fire features together as one backyard. That can include water features, lighting, a patio cover, and seating.",
-          "linkLabel": "See custom patios & covers",
-          "linkHref": "/custom-patios/"
+          "question": "Do you build commercial pools in Houston?",
+          "answer": "Yes. Our portfolio includes a commercial pool on Post Oak near the Galleria."
         },
         {
-          "question": "Can I see my pool before it is built?",
-          "answer": "Yes. We create a 3D model of your pool and outdoor space, so you can see your vision come to life before construction begins.",
-          "linkLabel": "See the 3D design software in action",
-          "linkHref": "/gallery/#3d-design"
+          "question": "I live inside 610. Is there anything else to know?",
+          "answer": "Yes. Deed restrictions and separate cities such as West University Place come into play there, so we wrote a page for it.",
+          "linkLabel": "Read about pools inside the Loop",
+          "linkHref": "/service-areas/custom-pool-builders-inside-the-loop/"
         },
         {
-          "question": "How much does a pool cost in Houston?",
-          "answer": "The cost depends on the size and shape of the pool, the features and finishes you choose, the equipment, and the rest of the backyard around it. After your free design consultation we provide a quote for your project.",
-          "linkLabel": "See financing options",
-          "linkHref": "/financing/"
+          "question": "Do you offer discounts?",
+          "answer": "Yes. We offer one to military members, first responders and teachers. Mention it when you ask for your quote."
         },
         {
-          "question": "Who issues the pool permit in Houston?",
-          "answer": "Inside Houston city limits, the Houston Permitting Center issues the permit for any pool deeper than 18 inches. The permit must be paid for before construction starts and posted on site where it can be seen from the street. A lot in the floodplain also needs a floodplain development permit, with a mitigation plan, a topographic survey and pool cross-sections, plus Elevation Certificate inspections during the build. Homes with a Houston address outside city limits get their permit from their county instead."
+          "question": "How do people pay for a pool in Houston?",
+          "answer": "Qualified buyers can finance through lenders including Lyon Financial and HFS Financial. The estimator on our financing page shows a monthly payment.",
+          "linkLabel": "Estimate your payment",
+          "linkHref": "/financing/#payment-estimator"
         }
       ],
       "cta": "Request a free quote",
