@@ -1,82 +1,89 @@
 {
-  "seoTitle": "GDPR Privacy Policy | Island Life Custom Pools",
-  "seoDescription": "Read the Island Life Custom Pools privacy policy to see how we collect, store, and use your personal data.",
+  "seoTitle": "Privacy Policy | Island Life Custom Pools",
+  "seoDescription": "How Island Life Custom Pools collects, uses and shares the information you give us through this website, and how to ask us to correct or delete it.",
   "blocks": [
     {
       "_template": "heading",
       "label": "Privacy",
-      "title": "GDPR privacy",
+      "title": "Privacy",
       "titleEm": "policy.",
-      "intro": "My Company Island Life Custom Pools (“us”, “we”, or “our”) My Website https://islandlifecustompools.com is committed to respecting your privacy. This privacy policy informs you about how our organization collects, stores and uses your personal data that you provide when you use our website."
+      "intro": "This policy covers islandlifecustompools.com, the website of Island Life Custom Pools in Tomball, Texas (“we”, “us”). It explains what we collect when you use the site, what we do with it and who else receives it."
     },
     {
       "_template": "prose",
-      "updated": "Last Updated: November 13, 2023",
+      "updated": "Last updated: December 30, 2026",
       "sections": [
         {
-          "title": "What data do we collect?",
+          "title": "What we collect",
           "lines": [
-            "We collect your personal information. Personal information is any data that relates to an individual to use as identification like:",
-            "- Personal identification information – This data is provided by you for registration and for using other services – name, email address, phone number, country, state, etc.",
-            "- Browser and visit information – This data is provided by your browser and visits you made on our website – browser type, operating system, IP address, demographics, etc.",
-            "- Cookie-related information – See cookie policy for cookie-related details.",
-            "However, you can browse our website without providing your personal information."
+            "What you send us in a quote request:",
+            "- Your name, email address, phone number and ZIP code",
+            "- The type of project you choose",
+            "- Anything you write in the message box",
+            "What your browser sends when you visit:",
+            "- Your IP address, browser and device type",
+            "- The pages you view, how far you scroll, the links you click and the page or ad that brought you here",
+            "- When you start or send a quote form, or tap our phone number",
+            "You can read every page without filling in a form."
           ]
         },
         {
-          "title": "How do we collect and use your personal information?",
+          "title": "How we use it",
           "lines": [
-            "Collection of personal information",
-            "We collect your data in the following forms:",
-            "Use of personal information",
-            "- Register online or place an order for any products or services",
-            "- Complete a survey or provide feedback on our products or services or via emails",
-            "- Visit our website using your browser’s cookies",
-            "We use your personal information for the following purposes:",
-            "- To create and manage your account on our website",
-            "- To process details related to your orders and refunds",
-            "- To identify you once you register on our website",
-            "- To provide you better usability and service",
-            "- To contact you and respond to your queries and feedbacks",
-            "- To understand which sections of the website are visited and how frequently"
+            "- To answer your request, prepare a quote and talk with you about your project",
+            "- To see which pages and ads people use",
+            "- To show our ads to people who have visited the site",
+            "- To keep spam out of the quote form",
+            "If we email you about our services or offers, you can tell us to stop at any time."
           ]
         },
         {
-          "title": "Data used for marketing or shared with third parties",
+          "title": "Cookies and the tools we use",
           "lines": [
-            "Data used for marketing",
-            "Based on your preference, our organization would like to send you marketing emails for products, services, and offers that you might like. You have the right at any time to stop our organization from contacting you. You can anytime opt-out of our marketing-related emails at a later date.",
-            "Data sharing with third-party sites",
-            "Our organization will never share your personal information with third-party sites without taking prior permission from you. Though, we share your personal information within the organization, business partners, authorized third-party services."
+            "Cookies are small files a website saves in your browser. These tools run on our site and may save cookies or similar data:",
+            "- Google Tag Manager loads the Google and Meta tools below.",
+            "- Google Analytics counts visits and shows us how people use the site.",
+            "- Google Ads measures which ads lead to a call or a quote request, and helps us show ads to past visitors. If you came from one of our ads, the phone number on the page can be a Google forwarding number that tells us so.",
+            "- Meta Pixel does the same for ads on Facebook and Instagram.",
+            "- Google reCAPTCHA checks that a quote request comes from a person. It loads when you start filling in the form, and Google’s own privacy policy and terms apply to it.",
+            "You can block or delete cookies in your browser settings."
           ]
         },
         {
-          "title": "What are your data protection rights?",
+          "title": "Who receives your information",
           "lines": [
-            "We would like to make sure that you are fully aware of your data protection rights. Every user is entitled to the following rights:",
-            "- The right to access – You have the right to ask for copies of your personal information provided to us.",
-            "- The right to rectification – You have the right to tell us to correct the personal information that you believe needs correction. You also have the right to complete the information you believe is incomplete.",
-            "- The right to erase – You have the right to ask us to erase all your personal data at any time.",
-            "- The right to object – You have the right to object to our organization’s processing of your personal data, under certain conditions.",
-            "- The right to data portability – You can anytime ask us to transfer your personal information to any other organization or directly to you, under certain conditions."
+            "- Our team, who receive your quote request by email",
+            "- The companies that run our website, deliver its photos and videos, and carry our email",
+            "- Google and Meta, through the tools listed above"
           ]
         },
         {
-          "title": "Privacy policies for other linked websites",
+          "title": "Your choices",
           "lines": [
-            "Our website contains links from and to other websites. However, our privacy policy applies to only our website and not other linked websites. So, if you click on a link to other websites, you can read their privacy policy."
+            "You can ask us to:",
+            "- Give you a copy of the personal information you sent us, or send it to another company",
+            "- Correct or complete it",
+            "- Delete it",
+            "- Stop using it",
+            "Call us or use our contact page, and tell us the name, email address and phone number you used."
           ]
         },
         {
-          "title": "Changes to our privacy policy",
+          "title": "Links to other websites",
           "lines": [
-            "Our organization reviews and updates its privacy policy on a regular basis. We may change our data privacy practices and place any updates on this privacy policy page."
+            "We link to other websites, such as financing companies, city permit offices and social media. Their own privacy policies apply once you leave our site."
           ]
         },
         {
-          "title": "How to contact us?",
+          "title": "Changes to this policy",
           "lines": [
-            "If you have any queries related to our data privacy practices or this privacy policy, feel free to contact us at (832) 304-4092 or through the contact page on this website."
+            "When we change this policy, we post the new version here and update the date at the bottom."
+          ]
+        },
+        {
+          "title": "How to contact us",
+          "lines": [
+            "Call (832) 304-4092, use the contact page on this website, or write to Island Life Custom Pools, 19723 Lake Stone Ct, Tomball, TX 77377."
           ]
         }
       ]

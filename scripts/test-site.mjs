@@ -178,7 +178,7 @@ for (let run = 0; run < 500; run += 1) {
   const plain = `${before} [${label}](${unsafe}) ${after}`;
   assert.deepEqual(textParts(plain), [{ text: plain }], `This should stay as text: ${plain}`);
   const count = 1 + Math.floor(Math.random() * 3000);
-  const minutes = readingMinutes([Array(count).fill('pool').join(' ')]);
+  const minutes = readingMinutes([new Array(count).fill('pool').join(' ')]);
   assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
 }
 
@@ -190,7 +190,7 @@ for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => na
   assert.ok(html.includes(`<title>${escapeHtml(post.seoTitle)}</title>`), `Wrong title on /blog/${slug}`);
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1, `/blog/${slug} needs exactly one h1`);
   // Everything an editor writes for the article is on its page, and the date it last changed is shown, described and in the sitemap.
-  const shown = (text) => textParts(text).every((part) => html.includes(escapeHtml(part.text).replace(/'/g, '&#39;')) && (!part.href || html.includes(`href="${escapeHtml(part.href)}"`)));
+  const shown = (text) => textParts(text).every((part) => html.includes(escapeHtml(part.text).replaceAll("'", '&#39;')) && (!part.href || html.includes(`href="${escapeHtml(part.href)}"`)));
   for (const text of [post.excerpt, ...(post.takeaways ?? []), ...(post.questions ?? []).flatMap((item) => [item.question, item.answer]), ...post.sections.flatMap((section) => [...(section.paragraphs ?? []).map((paragraph) => paragraph.text), ...(section.bullets ?? [])])]) {
     assert.ok(shown(text), `/blog/${slug} does not show: ${text}`);
   }
