@@ -81,7 +81,7 @@ const files = import.meta.glob<Omit<Post, 'slug'>>('../../content/posts/*.json',
 export const posts: Post[] = withAssetUrls(Object.entries(files)
   .map(([path, post]) => {
     const slug = path.split('/').pop()!.replace(/\.json$/, '');
-    if (!isUpdateDay(post.updated, post.date)) throw new Error(`content/posts/${slug}.json: set "Last updated" to the day the article last changed, on or after its date.`);
+    if (!isUpdateDay(post.updated, post.date)) throw new Error(`content/posts/${slug}.json: set the date, and set "Last updated" to the day the article last changed, on or after it.`);
     return {
       ...post,
       date: post.date ?? '',

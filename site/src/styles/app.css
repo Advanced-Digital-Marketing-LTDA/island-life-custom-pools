@@ -393,7 +393,8 @@
 .footer__top nav, .footer__hours { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .footer__top nav a { display: inline-flex; min-height: 44px; align-items: center; font-size: var(--type-detail); }
 .footer__top nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.footer__legal { text-decoration: underline; text-underline-offset: 4px; }
+.footer__legal { display: inline-flex; flex-wrap: wrap; gap: 6px 16px; }
+.footer__legal a { text-decoration: underline; text-underline-offset: 4px; }
 .footer__hours > span { margin-bottom: 8px; font-size: var(--type-label); font-weight: 400; letter-spacing: var(--tracking-label); text-transform: uppercase; }
 .footer__hours p { font-size: var(--type-detail); line-height: 1.8; }
 .footer__hours strong { display: inline-block; min-width: 76px; font-weight: 400; text-align: right; }

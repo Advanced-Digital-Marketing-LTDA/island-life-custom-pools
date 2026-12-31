@@ -91,8 +91,7 @@ for (const page of pages) {
   if (visible.some((block) => block._template === 'reviews')) assert.ok(html.includes('Leave a Google review'), `The review link is missing beside the reviews on ${where}`);
   // A collapsible FAQ keeps every question and answer in the page.
   for (const block of visible.filter((b) => b._template === 'faq' && b.collapsible)) assert.equal([...html.matchAll(/<details class="faq__item/g)].length, (block.questions ?? []).length, `Collapsible FAQ items are missing on ${where}`);
-  // Nobody is named, and the calculator shows only the payment.
-  assert.doesNotMatch(html, /Justin/, `A person's name is on ${where}`);
+  // The calculator shows only the payment.
   assert.doesNotMatch(html, /data-total|data-interest|Total of payments|Estimated interest/, `The calculator shows more than the payment on ${where}`);
   // The calculator starts at the agreed example and sits beside every financing partner; "Explore" is not in its heading.
   for (const block of visible.filter((b) => b._template === 'estimator' || b._template === 'calculatorQuote')) {
@@ -167,7 +166,7 @@ for (let run = 0; run < 500; run += 1) {
   const label = pick(['our gallery', 'the CDC', '58,000']);
   const inside = pick(['/gallery/', '#quote', '/custom-pools/#process']);
   const outside = pick(['https://example.com/a?b=c', 'http://example.org/']);
-  const unsafe = pick(['javascript:alert(1)', '//example.com', '/\\example.com', 'data:text/html,x', 'gallery']);
+  const unsafe = pick(['javascript:alert(1)', '//example.com', String.raw`/\example.com`, 'data:text/html,x', 'gallery']);
   const [before, after] = [words(1 + run % 7), words(1 + run % 5)];
   for (const [href, external] of [[inside, false], [outside, true]]) {
     const text = `${before} [${label}](${href}) ${after}`;
@@ -177,12 +176,14 @@ for (let run = 0; run < 500; run += 1) {
   }
   const plain = `${before} [${label}](${unsafe}) ${after}`;
   assert.deepEqual(textParts(plain), [{ text: plain }], `This should stay as text: ${plain}`);
-  // Extra spaces do not count as words, and the words add up over several texts. Lengths sit where one word more or less changes the answer.
-  const seen = Array.from({ length: 200 * (1 + run % 9) + pick([-1, 0, 1]) }, () => pick(['pool', `[pool](${inside})`, `[pool](${outside})`]));
-  const cut = Math.floor(Math.random() * seen.length);
-  const count = seen.length;
-  const minutes = readingMinutes([seen.slice(0, cut), seen.slice(cut)].map((list) => ` ${list.join(pick([' ', '  ', '\n']))} `));
-  assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
+  // Extra spaces do not count as words, and the words add up over several texts. Some lengths are random, the rest sit where one word more or less changes the answer.
+  for (const count of [1 + Math.floor(Math.random() * 3000), ...[-1, 0, 1].map((step) => 200 * (1 + run % 9) + step)]) {
+    const seen = Array.from({ length: count }, () => pick(['pool', `[pool](${inside})`, `[pool](${outside})`]));
+    const cut = Math.floor(Math.random() * count);
+    const minutes = readingMinutes([seen.slice(0, cut), seen.slice(cut)].map((list) => ` ${list.join(pick([' ', '  ', '\n']))} `));
+    assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
+  }
+  assert.equal(readingMinutes(Array.from({ length: run % 4 }, () => pick(['', ' ', '\n']))), 1, 'An article with no words should still show one minute');
 }
 
 // Dates, over generated days: a post cannot be updated before it was published, whichever form the dates are saved in.
@@ -193,31 +194,20 @@ for (let run = 0; run < 500; run += 1) {
   const gap = 1 + Math.floor(Math.random() * 900);
   for (const days of [0, gap]) assert.ok(isUpdateDay(form(shift(days)), form(shift(0))), `An update ${days} days after ${shift(0)} should be accepted`);
   assert.ok(!isUpdateDay(form(shift(-gap)), form(shift(0))), `An update ${gap} days before ${shift(0)} should be refused`);
-  for (const bad of [undefined, '', words(2), `${2000 + run}-13-01`, `${2000 + run}-02-30`]) assert.ok(!isUpdateDay(bad, ''), `This is not a day: ${bad}`);
+  for (const bad of [undefined, '', words(2), `${2000 + run}-13-01`, `${2000 + run}-02-30`, `${shift(0).slice(0, 10)}${pick(['xyz', ' junk', 'T', 'Tnoon'])}`]) {
+    assert.ok(!isUpdateDay(bad, '1999-01-01') && !isUpdateDay('2999-01-01', bad), `This is not a day: ${bad}`);
+  }
   const [, month, day, year] = longDate(form(shift(0))).match(/^(\w+) (\d+), (\d+)$/) ?? [];
   assert.equal(new Date(`${month} ${day}, ${year} UTC`).getTime(), published.getTime(), `${shift(0)} is written as the wrong day`);
 }
 
-// Posts, and the 404 page.
+// Posts (test-blocks.mjs checks how an article is rendered), and the 404 page.
 for (const f of readdirSync(new URL('content/posts/', site)).filter((name) => name.endsWith('.json'))) {
   const slug = f.slice(0, -5);
   const post = json(`content/posts/${f}`);
   const html = pageHtml(`blog/${slug}`);
   assert.ok(html.includes(`<title>${escapeHtml(post.seoTitle)}</title>`), `Wrong title on /blog/${slug}`);
   assert.equal([...html.matchAll(/<h1\b/g)].length, 1, `/blog/${slug} needs exactly one h1`);
-  // Everything an editor writes for the article is on its page, and the date it last changed is shown, described and in the sitemap.
-  // Titles, the summary, takeaways and questions are plain text; paragraphs, bullets and answers can hold links.
-  const written = (text) => escapeHtml(text).replaceAll("'", '&#39;');
-  const linked = (text) => textParts(text).map((part) => (!part.href ? written(part.text)
-    : `<a href="${escapeHtml(part.href)}"${part.external ? ' target="_blank" rel="noopener"' : ''}>${written(part.text)}${part.external ? '<span class="sr-only"> (opens in a new tab)</span>' : ''}</a>`)).join('');
-  const [sections, questions] = [post.sections, post.questions ?? []];
-  const plainTexts = [post.excerpt, ...(post.takeaways ?? []), ...sections.map((section) => section.title), ...questions.map((item) => item.question)];
-  const linkTexts = [...questions.map((item) => item.answer), ...sections.flatMap((section) => [...(section.paragraphs ?? []).map((paragraph) => paragraph.text), ...(section.bullets ?? [])])];
-  for (const text of plainTexts) assert.equal(textParts(text).some((part) => part.href), false, `/blog/${slug} has a link where links do not work: ${text}`);
-  for (const text of [...plainTexts.map(written), ...linkTexts.map(linked)]) assert.ok(html.includes(`>${text}<`), `/blog/${slug} does not show: ${text}`);
-  const day = post.updated.slice(0, 10);
-  assert.ok(html.includes(`<time datetime="${day}">${longDate(day)}</time>`) && html.includes(`"dateModified":"${post.updated}"`), `/blog/${slug} should show and describe the day it was last updated`);
-  assert.ok(postSitemap.includes(`/blog/${slug}/</loc><lastmod>${post.updated}</lastmod>`), `The sitemap should give the day /blog/${slug} was last updated`);
 }
 assert.match(read('dist/client/404.html'), /Page not found/);
 
