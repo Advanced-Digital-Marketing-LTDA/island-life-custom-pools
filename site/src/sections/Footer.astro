@@ -2,16 +2,15 @@
 import Brand from '../components/Brand.astro';
 import BrandIcon from '../components/BrandIcon.astro';
 import Icon from '../components/Icon.astro';
-import { pages, settings, linkTo, mapUrl, socialLinks } from '../lib/content';
+import { settings, linkTo, mapUrl, socialLinks } from '../lib/content';
 import { homePrefix } from '../lib/nav';
 
 interface Props { hasQuote?: boolean }
 const { hasQuote = false } = Astro.props;
 const { phone, phoneHref, footer, address } = settings;
 const prefix = homePrefix(Astro.url);
-// Pages marked "legal" (the privacy policy and the terms) sit in the bottom line beside the copyright.
-const legalPaths = new Set(pages.filter((page) => page.legal).map((page) => `/${page.slug}/`));
-const legal = footer.nav.filter((item) => legalPaths.has(item.href));
+// The privacy policy and the terms sit in the bottom line beside the copyright.
+const legal = footer.nav.filter((item) => /privacy|terms/i.test(item.href));
 const links = footer.nav.filter((item) => !legal.includes(item));
 // On a page with its own quote form, "#quote" stays on the page.
 const target = (href: string) => (hasQuote && href === '#quote' ? href : linkTo(Astro.url, href));

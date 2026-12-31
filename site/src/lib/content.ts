@@ -24,9 +24,9 @@ export const blog = { ...rawBlog, author: rawBlog.author ?? ({} as Partial<typeo
 // is a page under the page of that name, such as service-areas/custom-pool-builders-katy) and its
 // blocks are the sections, in order. Anything an editor could get wrong fails the build with a clear message
 // instead of publishing a broken page.
-export interface Page { slug: string; seoTitle: string; seoDescription: string; noindex: boolean; legal: boolean; blocks: Block[] }
+export interface Page { slug: string; seoTitle: string; seoDescription: string; noindex: boolean; blocks: Block[] }
 const reserved = new Set(['404', 'api', 'healthz', 'build.json', ...Object.keys(redirects).map((path) => path.slice(1))]);
-const pageFiles = import.meta.glob<{ seoTitle?: string; seoDescription?: string; noindex?: boolean; legal?: boolean; blocks?: Block[] }>('../../content/pages/**/*.json', { eager: true, import: 'default' });
+const pageFiles = import.meta.glob<{ seoTitle?: string; seoDescription?: string; noindex?: boolean; blocks?: Block[] }>('../../content/pages/**/*.json', { eager: true, import: 'default' });
 const loaded: Page[] = Object.entries(pageFiles).map(([file, doc]) => {
   const name = file.replace('../../content/pages/', '').replace(/\.json$/, '');
   const where = `content/pages/${name}.json`;
@@ -45,7 +45,7 @@ const loaded: Page[] = Object.entries(pageFiles).map(([file, doc]) => {
     if (anchors.has(anchor)) throw new Error(`${where}: the link name "${anchor}" is used by more than one section (section ${index + 1}). Link names must be unique on a page.`);
     anchors.add(anchor);
   });
-  return { slug: name === 'home' ? '' : name, seoTitle: doc.seoTitle ?? '', seoDescription: doc.seoDescription ?? '', noindex: !!doc.noindex, legal: !!doc.legal, blocks: withAssetUrls(blocks) };
+  return { slug: name === 'home' ? '' : name, seoTitle: doc.seoTitle ?? '', seoDescription: doc.seoDescription ?? '', noindex: !!doc.noindex, blocks: withAssetUrls(blocks) };
 });
 // Tina lets an editor delete any page, so make sure the front page cannot quietly disappear from a published build.
 if (!loaded.some((page) => page.slug === '')) {

@@ -16,9 +16,7 @@ const { blockNames } = await import(new URL('src/lib/blocks.ts', site));
 const astro = fileURLToPath(new URL('node_modules/astro/bin/astro.mjs', site));
 const build = (out) => spawnSync(process.execPath, [astro, 'build', '--outDir', out], { cwd: site, encoding: 'utf8', env: { ...process.env, ASTRO_TELEMETRY_DISABLED: '1' } });
 const temp = [];
-const legalPages = new Set();
 const write = (name, doc) => {
-  if (doc.legal) legalPages.add(name);
   writeFileSync(new URL(`${name}.json`, pagesDir), JSON.stringify(doc, null, 2));
   temp.push(name);
 };
@@ -80,7 +78,7 @@ try {
   write('zz-test-bare', { seoTitle: 'Bare', seoDescription: 'Every section with no content', blocks: blockNames.map((_template) => (_template === 'calculatorQuote' ? { _template, anchor: 'calculator-quote' } : { _template })) });
   write('zz-test-empty', { seoTitle: 'Empty', blocks: [] });
   write('zz-test-nothing', {});
-  write('zz-test-hidden', { seoTitle: 'Hidden', legal: true, blocks: real[0].blocks.map((block) => ({ ...block, hidden: true })) });
+  write('zz-test-hidden', { seoTitle: 'Hidden', blocks: real[0].blocks.map((block) => ({ ...block, hidden: true })) });
   for (const page of real) {
     const { slug: path, ...doc } = page;
     const slug = path.replaceAll('/', '-');
@@ -103,10 +101,6 @@ try {
       for (const [, href] of html.matchAll(/<a\b[^>]*href="(#[^"]+)"/g)) assert.ok(ids.includes(href.slice(1)), `Dead in-page link ${href} on /${name}`);
     }
   }
-
-  // Pages marked legal, and no others, are listed under Optional in llms.txt.
-  const optional = readFileSync(new URL(`${outDir}/client/llms.txt`, site), 'utf8').split('## Optional')[1];
-  for (const name of temp) assert.equal(optional.includes(`/${name}/)`), legalPages.has(name), `/${name} should be under Optional in llms.txt only if it is a legal page`);
 
   const postSitemap = readFileSync(new URL(`${outDir}/client/post-sitemap.xml`, site), 'utf8');
   for (const [slug, post] of tempPosts) {
