@@ -176,12 +176,14 @@ for (let run = 0; run < 500; run += 1) {
   }
   const plain = `${before} [${label}](${unsafe}) ${after}`;
   assert.deepEqual(textParts(plain), [{ text: plain }], `This should stay as text: ${plain}`);
-  // Extra spaces do not count as words, and the words add up over several texts. Lengths sit where one word more or less changes the answer.
-  const seen = Array.from({ length: pick([Math.floor(Math.random() * 3000), 200 * (run % 9) + pick([0, 1])]) }, () => pick(['pool', `[pool](${inside})`, `[pool](${outside})`]));
-  const cut = Math.floor(Math.random() * seen.length);
-  const count = seen.length;
-  const minutes = readingMinutes([seen.slice(0, cut), seen.slice(cut)].map((list) => ` ${list.join(pick([' ', '  ', '\n']))} `));
-  assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes === 1 || (minutes - 1) * 200 < count), `${count} words should not take ${minutes} minutes`);
+  // Extra spaces do not count as words, and the words add up over several texts. Some lengths are random, the rest sit where one word more or less changes the answer.
+  for (const count of [1 + Math.floor(Math.random() * 3000), ...[-1, 0, 1].map((step) => 200 * (1 + run % 9) + step)]) {
+    const seen = Array.from({ length: count }, () => pick(['pool', `[pool](${inside})`, `[pool](${outside})`]));
+    const cut = Math.floor(Math.random() * count);
+    const minutes = readingMinutes([seen.slice(0, cut), seen.slice(cut)].map((list) => ` ${list.join(pick([' ', '  ', '\n']))} `));
+    assert.ok(minutes >= 1 && minutes * 200 >= count && (minutes - 1) * 200 < count, `${count} words should not take ${minutes} minutes`);
+  }
+  assert.equal(readingMinutes(Array.from({ length: run % 4 }, () => pick(['', ' ', '\n']))), 1, 'An article with no words should still show one minute');
 }
 
 // Dates, over generated days: a post cannot be updated before it was published, whichever form the dates are saved in.
