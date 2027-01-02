@@ -35,4 +35,4 @@ Test core behavior, not examples.
 
 ## License
 
-The `LICENSE` file (PolyForm Shield 1.0.0) is the only license. There is no commercial license, reseller or other deal, so do not add commercial licensing text or contact details.
+The `LICENSE` file (PolyForm Noncommercial 1.0.0) is the only license. There is no commercial license, reseller or other deal, so do not add commercial licensing text or contact details.
